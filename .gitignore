@@ -1,0 +1,21 @@
+# Build artifacts
+audio/
+*.apkg
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+errors.log
+
+# Intermediate data files
+word_data_1.json
+word_data_2.json
+word_data_3.json
+word_data_4.json
+word_data_5.json
+word_list.json
+
+# Environment
+.env

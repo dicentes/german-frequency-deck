@@ -1,0 +1,4812 @@
+{
+ "ich": {
+  "def": "First person singular pronoun, meaning 'I'.",
+  "ex": "Ich gehe morgen in die Schule.",
+  "tr": "I am going to school tomorrow."
+ },
+ "ist": {
+  "def": "Third person singular form of 'sein' (to be), meaning 'is'.",
+  "ex": "Das Wetter ist heute wirklich schön.",
+  "tr": "The weather is really nice today."
+ },
+ "nicht": {
+  "def": "Adverb meaning 'not', used to negate verbs, adjectives, and adverbs.",
+  "ex": "Ich verstehe das nicht.",
+  "tr": "I don't understand that."
+ },
+ "sie": {
+  "def": "Pronoun meaning 'she', 'her', 'they', or 'them'. Capitalized 'Sie' is the formal 'you'.",
+  "ex": "Sie kommt heute Abend zu uns.",
+  "tr": "She is coming to our place this evening."
+ },
+ "du": {
+  "def": "Second person singular informal pronoun, meaning 'you'.",
+  "ex": "Du bist mein bester Freund.",
+  "tr": "You are my best friend."
+ },
+ "das": {
+  "def": "Neuter definite article meaning 'the', or demonstrative/relative pronoun meaning 'that/which'.",
+  "ex": "Das Buch auf dem Tisch gehört mir.",
+  "tr": "The book on the table belongs to me."
+ },
+ "die": {
+  "def": "Feminine and plural definite article meaning 'the', or relative pronoun meaning 'who/which'.",
+  "ex": "Die Kinder spielen draußen im Garten.",
+  "tr": "The children are playing outside in the garden."
+ },
+ "es": {
+  "def": "Neuter third person singular pronoun, meaning 'it'.",
+  "ex": "Es regnet schon den ganzen Tag.",
+  "tr": "It has been raining all day."
+ },
+ "und": {
+  "def": "Coordinating conjunction meaning 'and'.",
+  "ex": "Ich kaufe Brot und Milch ein.",
+  "tr": "I am buying bread and milk."
+ },
+ "der": {
+  "def": "Masculine definite article meaning 'the', or relative pronoun meaning 'who/which'.",
+  "ex": "Der Zug kommt in zehn Minuten.",
+  "tr": "The train arrives in ten minutes."
+ },
+ "zu": {
+  "def": "Preposition meaning 'to' or 'too', also used with infinitives.",
+  "ex": "Ich gehe heute zu meiner Großmutter.",
+  "tr": "I am going to my grandmother's today."
+ },
+ "ein": {
+  "def": "Masculine/neuter indefinite article meaning 'a' or 'an'.",
+  "ex": "Ein Freund von mir kommt heute vorbei.",
+  "tr": "A friend of mine is coming by today."
+ },
+ "in": {
+  "def": "Preposition meaning 'in', 'into', or 'within'.",
+  "ex": "Wir wohnen in einer kleinen Stadt.",
+  "tr": "We live in a small town."
+ },
+ "wir": {
+  "def": "First person plural pronoun, meaning 'we'.",
+  "ex": "Wir fahren nächste Woche in den Urlaub.",
+  "tr": "We are going on vacation next week."
+ },
+ "mir": {
+  "def": "Dative form of 'ich', meaning 'me' or 'to me'.",
+  "ex": "Kannst du mir bitte helfen?",
+  "tr": "Can you please help me?"
+ },
+ "mit": {
+  "def": "Preposition meaning 'with', always takes the dative case.",
+  "ex": "Ich fahre mit dem Bus zur Arbeit.",
+  "tr": "I take the bus to work."
+ },
+ "was": {
+  "def": "Interrogative pronoun meaning 'what'.",
+  "ex": "Was machst du heute Abend?",
+  "tr": "What are you doing this evening?"
+ },
+ "den": {
+  "def": "Masculine accusative definite article, or dative plural article, meaning 'the'.",
+  "ex": "Ich sehe den Mann auf der Straße.",
+  "tr": "I see the man on the street."
+ },
+ "mich": {
+  "def": "Accusative form of 'ich', meaning 'me' or 'myself'.",
+  "ex": "Er hat mich gestern angerufen.",
+  "tr": "He called me yesterday."
+ },
+ "auf": {
+  "def": "Preposition meaning 'on', 'upon', or 'onto'.",
+  "ex": "Das Glas steht auf dem Tisch.",
+  "tr": "The glass is on the table."
+ },
+ "dass": {
+  "def": "Subordinating conjunction meaning 'that', introduces subordinate clauses.",
+  "ex": "Ich hoffe, dass du bald kommst.",
+  "tr": "I hope that you come soon."
+ },
+ "er": {
+  "def": "Third person singular masculine pronoun, meaning 'he'.",
+  "ex": "Er arbeitet jeden Tag sehr fleißig.",
+  "tr": "He works very diligently every day."
+ },
+ "eine": {
+  "def": "Feminine indefinite article meaning 'a' or 'an'.",
+  "ex": "Sie hat eine neue Wohnung gefunden.",
+  "tr": "She found a new apartment."
+ },
+ "hat": {
+  "def": "Third person singular present tense of 'haben', meaning 'has'.",
+  "ex": "Er hat zwei Kinder und einen Hund.",
+  "tr": "He has two children and a dog."
+ },
+ "so": {
+  "def": "Adverb meaning 'so', 'thus', or 'like this'.",
+  "ex": "Warum bist du heute so müde?",
+  "tr": "Why are you so tired today?"
+ },
+ "sind": {
+  "def": "First/third person plural present tense of 'sein', meaning 'are'.",
+  "ex": "Wir sind seit drei Jahren verheiratet.",
+  "tr": "We have been married for three years."
+ },
+ "von": {
+  "def": "Preposition meaning 'from', 'of', or 'by'.",
+  "ex": "Das ist ein Geschenk von meiner Schwester.",
+  "tr": "That is a gift from my sister."
+ },
+ "dich": {
+  "def": "Accusative form of 'du', meaning 'you' or 'yourself'.",
+  "ex": "Ich habe dich überall gesucht.",
+  "tr": "I looked for you everywhere."
+ },
+ "war": {
+  "def": "First/third person singular past tense of 'sein', meaning 'was'.",
+  "ex": "Das Konzert war wirklich fantastisch.",
+  "tr": "The concert was really fantastic."
+ },
+ "haben": {
+  "def": "Verb meaning 'to have', also used as an auxiliary verb for perfect tenses.",
+  "ex": "Wir haben gestern einen Film gesehen.",
+  "tr": "We watched a movie yesterday."
+ },
+ "für": {
+  "def": "Preposition meaning 'for', always takes the accusative case.",
+  "ex": "Dieses Geschenk ist für dich.",
+  "tr": "This gift is for you."
+ },
+ "ja": {
+  "def": "Adverb meaning 'yes', also used as a modal particle for emphasis.",
+  "ex": "Ja, ich komme gerne zur Party.",
+  "tr": "Yes, I'd love to come to the party."
+ },
+ "hier": {
+  "def": "Adverb meaning 'here'.",
+  "ex": "Komm bitte hier rüber zu mir.",
+  "tr": "Please come over here to me."
+ },
+ "an": {
+  "def": "Preposition meaning 'at', 'on', or 'to' (often referring to vertical surfaces or proximity).",
+  "ex": "Das Bild hängt an der Wand.",
+  "tr": "The picture is hanging on the wall."
+ },
+ "habe": {
+  "def": "First person singular present tense of 'haben', meaning 'have'.",
+  "ex": "Ich habe heute keine Zeit.",
+  "tr": "I don't have time today."
+ },
+ "bin": {
+  "def": "First person singular present tense of 'sein', meaning 'am'.",
+  "ex": "Ich bin gerade auf dem Weg.",
+  "tr": "I am on my way right now."
+ },
+ "wie": {
+  "def": "Adverb/conjunction meaning 'how' or 'like/as'.",
+  "ex": "Wie geht es dir heute?",
+  "tr": "How are you doing today?"
+ },
+ "noch": {
+  "def": "Adverb meaning 'still', 'yet', or 'another'.",
+  "ex": "Möchtest du noch eine Tasse Kaffee?",
+  "tr": "Would you like another cup of coffee?"
+ },
+ "dir": {
+  "def": "Dative form of 'du', meaning 'you' or 'to you'.",
+  "ex": "Ich bringe dir morgen das Buch mit.",
+  "tr": "I'll bring you the book tomorrow."
+ },
+ "uns": {
+  "def": "Dative/accusative form of 'wir', meaning 'us' or 'ourselves'.",
+  "ex": "Besuch uns doch mal am Wochenende.",
+  "tr": "Come visit us sometime on the weekend."
+ },
+ "sich": {
+  "def": "Reflexive pronoun meaning 'himself', 'herself', 'itself', 'themselves', or 'yourself' (formal).",
+  "ex": "Er setzt sich an den Tisch.",
+  "tr": "He sits down at the table."
+ },
+ "nur": {
+  "def": "Adverb meaning 'only', 'just', or 'merely'.",
+  "ex": "Ich wollte nur kurz Hallo sagen.",
+  "tr": "I just wanted to say hello briefly."
+ },
+ "einen": {
+  "def": "Masculine accusative form of the indefinite article 'ein', meaning 'a/an'.",
+  "ex": "Ich möchte einen Kaffee bestellen.",
+  "tr": "I would like to order a coffee."
+ },
+ "nein": {
+  "def": "Adverb meaning 'no'.",
+  "ex": "Nein, das stimmt leider nicht.",
+  "tr": "No, unfortunately that is not correct."
+ },
+ "dem": {
+  "def": "Masculine/neuter dative definite article, meaning 'the'.",
+  "ex": "Nach dem Essen gehen wir spazieren.",
+  "tr": "After the meal we go for a walk."
+ },
+ "ihn": {
+  "def": "Masculine accusative pronoun, meaning 'him' or 'it'.",
+  "ex": "Ich kenne ihn seit vielen Jahren.",
+  "tr": "I have known him for many years."
+ },
+ "auch": {
+  "def": "Adverb meaning 'also', 'too', or 'as well'.",
+  "ex": "Ich möchte auch mitkommen.",
+  "tr": "I would also like to come along."
+ },
+ "hast": {
+  "def": "Second person singular present tense of 'haben', meaning 'have'.",
+  "ex": "Hast du heute schon gegessen?",
+  "tr": "Have you already eaten today?"
+ },
+ "sein": {
+  "def": "Verb meaning 'to be', or possessive pronoun meaning 'his/its'.",
+  "ex": "Das muss sein neues Auto sein.",
+  "tr": "That must be his new car."
+ },
+ "ihr": {
+  "def": "Pronoun meaning 'her' (dative), 'you' (plural informal), or possessive 'her/their'.",
+  "ex": "Gebt ihr mir bitte das Salz?",
+  "tr": "Can you (all) please pass me the salt?"
+ },
+ "da": {
+  "def": "Adverb meaning 'there', 'here', or conjunction meaning 'since/because'.",
+  "ex": "Schau mal, da drüben ist ein Café.",
+  "tr": "Look, over there is a café."
+ },
+ "aus": {
+  "def": "Preposition meaning 'from', 'out of', or 'made of'.",
+  "ex": "Ich komme aus einer kleinen Stadt.",
+  "tr": "I come from a small town."
+ },
+ "kann": {
+  "def": "First/third person singular present tense of 'können', meaning 'can'.",
+  "ex": "Sie kann sehr gut Klavier spielen.",
+  "tr": "She can play the piano very well."
+ },
+ "aber": {
+  "def": "Conjunction meaning 'but' or 'however'.",
+  "ex": "Ich bin müde, aber ich muss arbeiten.",
+  "tr": "I am tired, but I have to work."
+ },
+ "schon": {
+  "def": "Adverb meaning 'already' or used as a modal particle for reassurance.",
+  "ex": "Ich habe das schon erledigt.",
+  "tr": "I have already taken care of that."
+ },
+ "wenn": {
+  "def": "Conjunction meaning 'when', 'if', or 'whenever'.",
+  "ex": "Wenn es regnet, bleibe ich zu Hause.",
+  "tr": "If it rains, I'll stay at home."
+ },
+ "wird": {
+  "def": "Third person singular of 'werden', meaning 'will' or 'becomes'.",
+  "ex": "Es wird morgen bestimmt schöner.",
+  "tr": "It will definitely be nicer tomorrow."
+ },
+ "um": {
+  "def": "Preposition meaning 'around', 'at' (time), or 'in order to'.",
+  "ex": "Wir treffen uns um acht Uhr.",
+  "tr": "We are meeting at eight o'clock."
+ },
+ "als": {
+  "def": "Conjunction meaning 'when' (past), 'than' (comparison), or 'as'.",
+  "ex": "Als Kind habe ich viel gelesen.",
+  "tr": "As a child I read a lot."
+ },
+ "bist": {
+  "def": "Second person singular present tense of 'sein', meaning 'are'.",
+  "ex": "Du bist wirklich sehr nett.",
+  "tr": "You are really very nice."
+ },
+ "im": {
+  "def": "Contraction of 'in dem', meaning 'in the'.",
+  "ex": "Die Kinder spielen im Garten.",
+  "tr": "The children are playing in the garden."
+ },
+ "mal": {
+  "def": "Adverb meaning 'once', 'sometime', or used as a softening particle.",
+  "ex": "Komm doch mal vorbei.",
+  "tr": "Come by sometime."
+ },
+ "doch": {
+  "def": "Modal particle expressing contradiction, emphasis, or encouragement; can also mean 'yet/however'.",
+  "ex": "Das ist doch nicht so schlimm.",
+  "tr": "That's not so bad after all."
+ },
+ "gut": {
+  "def": "Adjective/adverb meaning 'good' or 'well'.",
+  "ex": "Das Essen schmeckt wirklich sehr gut.",
+  "tr": "The food tastes really very good."
+ },
+ "meine": {
+  "def": "Possessive pronoun meaning 'my' (feminine/plural forms).",
+  "ex": "Meine Familie wohnt in Berlin.",
+  "tr": "My family lives in Berlin."
+ },
+ "jetzt": {
+  "def": "Adverb meaning 'now'.",
+  "ex": "Wir müssen jetzt sofort losfahren.",
+  "tr": "We have to leave right now."
+ },
+ "weiß": {
+  "def": "First/third person singular of 'wissen', meaning 'know(s)'. Also means 'white' as adjective.",
+  "ex": "Ich weiß nicht, wo er ist.",
+  "tr": "I don't know where he is."
+ },
+ "werden": {
+  "def": "Verb meaning 'to become' or auxiliary for future tense and passive voice.",
+  "ex": "Wir werden nächstes Jahr umziehen.",
+  "tr": "We will move next year."
+ },
+ "nach": {
+  "def": "Preposition meaning 'after', 'to' (a place), or 'according to'.",
+  "ex": "Nach der Arbeit gehe ich einkaufen.",
+  "tr": "After work I go shopping."
+ },
+ "oder": {
+  "def": "Conjunction meaning 'or'.",
+  "ex": "Möchtest du Tee oder Kaffee trinken?",
+  "tr": "Would you like to drink tea or coffee?"
+ },
+ "dann": {
+  "def": "Adverb meaning 'then' or 'after that'.",
+  "ex": "Erst esse ich, dann gehe ich spazieren.",
+  "tr": "First I eat, then I go for a walk."
+ },
+ "will": {
+  "def": "First/third person singular of 'wollen', meaning 'want(s) to'.",
+  "ex": "Er will im Sommer nach Spanien reisen.",
+  "tr": "He wants to travel to Spain in the summer."
+ },
+ "mein": {
+  "def": "Possessive pronoun meaning 'my' (masculine/neuter nominative).",
+  "ex": "Mein Bruder studiert in München.",
+  "tr": "My brother studies in Munich."
+ },
+ "mehr": {
+  "def": "Adverb/adjective meaning 'more'.",
+  "ex": "Ich brauche mehr Zeit für das Projekt.",
+  "tr": "I need more time for the project."
+ },
+ "keine": {
+  "def": "Negative article meaning 'no', 'not any' (feminine/plural forms).",
+  "ex": "Ich habe heute keine Lust zu kochen.",
+  "tr": "I don't feel like cooking today."
+ },
+ "etwas": {
+  "def": "Indefinite pronoun meaning 'something', 'some', or 'a little'.",
+  "ex": "Möchtest du etwas Wasser trinken?",
+  "tr": "Would you like to drink some water?"
+ },
+ "alles": {
+  "def": "Indefinite pronoun meaning 'everything' or 'all'.",
+  "ex": "Alles wird gut, mach dir keine Sorgen.",
+  "tr": "Everything will be fine, don't worry."
+ },
+ "muss": {
+  "def": "First/third person singular of 'müssen', meaning 'must' or 'have to'.",
+  "ex": "Ich muss morgen früh aufstehen.",
+  "tr": "I have to get up early tomorrow."
+ },
+ "immer": {
+  "def": "Adverb meaning 'always' or 'ever'.",
+  "ex": "Sie kommt immer pünktlich zur Arbeit.",
+  "tr": "She always arrives at work on time."
+ },
+ "nichts": {
+  "def": "Indefinite pronoun meaning 'nothing'.",
+  "ex": "Es gibt hier nichts mehr zu tun.",
+  "tr": "There is nothing more to do here."
+ },
+ "man": {
+  "def": "Indefinite pronoun meaning 'one', 'you', or 'people' in general.",
+  "ex": "Man kann hier sehr gut essen.",
+  "tr": "You can eat very well here."
+ },
+ "wieder": {
+  "def": "Adverb meaning 'again' or 'back'.",
+  "ex": "Wann sehen wir uns wieder?",
+  "tr": "When will we see each other again?"
+ },
+ "bei": {
+  "def": "Preposition meaning 'at', 'near', 'with', or 'during'.",
+  "ex": "Ich übernachte heute bei meiner Freundin.",
+  "tr": "I'm staying overnight at my friend's place today."
+ },
+ "hab": {
+  "def": "Colloquial shortened form of 'habe', meaning 'have' (first person singular).",
+  "ex": "Ich hab dich wirklich sehr vermisst.",
+  "tr": "I really missed you a lot."
+ },
+ "machen": {
+  "def": "Verb meaning 'to make', 'to do', or 'to cause'.",
+  "ex": "Was sollen wir am Wochenende machen?",
+  "tr": "What should we do on the weekend?"
+ },
+ "vor": {
+  "def": "Preposition meaning 'before', 'in front of', or 'ago'.",
+  "ex": "Wir haben uns vor drei Jahren kennengelernt.",
+  "tr": "We met three years ago."
+ },
+ "mann": {
+  "def": "Noun meaning 'man' or 'husband'.",
+  "ex": "Mein Mann kocht heute das Abendessen.",
+  "tr": "My husband is cooking dinner today."
+ },
+ "ihm": {
+  "def": "Masculine/neuter dative pronoun, meaning 'him' or 'it'.",
+  "ex": "Ich habe ihm das Geld zurückgegeben.",
+  "tr": "I returned the money to him."
+ },
+ "einem": {
+  "def": "Masculine/neuter dative form of the indefinite article 'ein'.",
+  "ex": "Ich wohne in einem alten Haus.",
+  "tr": "I live in an old house."
+ },
+ "tun": {
+  "def": "Verb meaning 'to do' or 'to act'.",
+  "ex": "Was kann ich für dich tun?",
+  "tr": "What can I do for you?"
+ },
+ "zum": {
+  "def": "Contraction of 'zu dem', meaning 'to the'.",
+  "ex": "Ich gehe jeden Morgen zum Bäcker.",
+  "tr": "I go to the bakery every morning."
+ },
+ "können": {
+  "def": "Modal verb meaning 'to be able to' or 'can'.",
+  "ex": "Wir können morgen darüber sprechen.",
+  "tr": "We can talk about it tomorrow."
+ },
+ "sagen": {
+  "def": "Verb meaning 'to say' or 'to tell'.",
+  "ex": "Kannst du mir bitte die Wahrheit sagen?",
+  "tr": "Can you please tell me the truth?"
+ },
+ "werde": {
+  "def": "First person singular of 'werden', meaning 'will' or 'become'.",
+  "ex": "Ich werde dich morgen anrufen.",
+  "tr": "I will call you tomorrow."
+ },
+ "denn": {
+  "def": "Conjunction meaning 'because/for', or modal particle adding curiosity to questions.",
+  "ex": "Was ist denn hier passiert?",
+  "tr": "What happened here?"
+ },
+ "warum": {
+  "def": "Interrogative adverb meaning 'why'.",
+  "ex": "Warum bist du heute so spät gekommen?",
+  "tr": "Why did you arrive so late today?"
+ },
+ "einer": {
+  "def": "Feminine genitive/dative or pronoun form of 'ein', meaning 'one' or 'a'.",
+  "ex": "Das ist einer der besten Filme.",
+  "tr": "That is one of the best movies."
+ },
+ "gehen": {
+  "def": "Verb meaning 'to go' or 'to walk'.",
+  "ex": "Sollen wir ein bisschen spazieren gehen?",
+  "tr": "Should we go for a little walk?"
+ },
+ "sehen": {
+  "def": "Verb meaning 'to see' or 'to look'.",
+  "ex": "Wir wollen uns morgen Abend sehen.",
+  "tr": "We want to see each other tomorrow evening."
+ },
+ "sehr": {
+  "def": "Adverb meaning 'very' or 'very much'.",
+  "ex": "Ich freue mich sehr auf den Urlaub.",
+  "tr": "I am very much looking forward to the vacation."
+ },
+ "geht": {
+  "def": "Third person singular of 'gehen', meaning 'goes' or used in 'wie geht's' (how are you).",
+  "ex": "Es geht mir heute wirklich gut.",
+  "tr": "I am doing really well today."
+ },
+ "alle": {
+  "def": "Pronoun/adjective meaning 'all', 'every', or 'everyone'.",
+  "ex": "Alle meine Freunde kommen zur Party.",
+  "tr": "All my friends are coming to the party."
+ },
+ "über": {
+  "def": "Preposition meaning 'over', 'above', or 'about'.",
+  "ex": "Wir sprechen morgen über das Thema.",
+  "tr": "We will talk about the topic tomorrow."
+ },
+ "müssen": {
+  "def": "Modal verb meaning 'must' or 'to have to'.",
+  "ex": "Wir müssen bis morgen fertig werden.",
+  "tr": "We have to be finished by tomorrow."
+ },
+ "diese": {
+  "def": "Demonstrative pronoun meaning 'this' or 'these' (feminine/plural).",
+  "ex": "Diese Blumen sind wirklich wunderschön.",
+  "tr": "These flowers are really beautiful."
+ },
+ "einfach": {
+  "def": "Adjective/adverb meaning 'simple', 'simply', or 'just'.",
+  "ex": "Die Aufgabe war einfach zu lösen.",
+  "tr": "The task was easy to solve."
+ },
+ "euch": {
+  "def": "Dative/accusative form of 'ihr', meaning 'you' (plural informal).",
+  "ex": "Ich wünsche euch einen schönen Abend.",
+  "tr": "I wish you all a nice evening."
+ },
+ "des": {
+  "def": "Masculine/neuter genitive definite article, meaning 'of the'.",
+  "ex": "Das ist der Anfang des neuen Jahres.",
+  "tr": "That is the beginning of the new year."
+ },
+ "nie": {
+  "def": "Adverb meaning 'never'.",
+  "ex": "Ich war noch nie in Japan.",
+  "tr": "I have never been to Japan."
+ },
+ "also": {
+  "def": "Adverb/conjunction meaning 'so', 'therefore', or 'well then'.",
+  "ex": "Also, was machen wir jetzt?",
+  "tr": "So, what do we do now?"
+ },
+ "wo": {
+  "def": "Interrogative adverb meaning 'where'.",
+  "ex": "Wo hast du denn geparkt?",
+  "tr": "Where did you park?"
+ },
+ "los": {
+  "def": "Adverb/adjective meaning 'loose', or used colloquially to mean 'going on' or 'let's go'.",
+  "ex": "Was ist denn hier los?",
+  "tr": "What is going on here?"
+ },
+ "zeit": {
+  "def": "Noun meaning 'time'.",
+  "ex": "Ich habe leider keine Zeit mehr.",
+  "tr": "Unfortunately I don't have any more time."
+ },
+ "ihnen": {
+  "def": "Dative form of 'sie' (plural), meaning 'them'. Capitalized 'Ihnen' is formal 'you'.",
+  "ex": "Ich habe ihnen gestern eine Nachricht geschickt.",
+  "tr": "I sent them a message yesterday."
+ },
+ "gibt": {
+  "def": "Third person singular of 'geben'; 'es gibt' means 'there is/are'.",
+  "ex": "Es gibt heute Abend Pizza zum Essen.",
+  "tr": "There is pizza for dinner this evening."
+ },
+ "wirklich": {
+  "def": "Adverb/adjective meaning 'really' or 'truly'.",
+  "ex": "Das ist wirklich eine tolle Idee.",
+  "tr": "That is really a great idea."
+ },
+ "danke": {
+  "def": "Interjection meaning 'thank you' or 'thanks'.",
+  "ex": "Danke für deine Hilfe heute.",
+  "tr": "Thank you for your help today."
+ },
+ "deine": {
+  "def": "Possessive pronoun meaning 'your' (feminine/plural, informal).",
+  "ex": "Deine Schwester ist wirklich sehr nett.",
+  "tr": "Your sister is really very nice."
+ },
+ "würde": {
+  "def": "Subjunctive form of 'werden', used for conditional 'would'.",
+  "ex": "Ich würde gerne mit dir ins Kino gehen.",
+  "tr": "I would like to go to the cinema with you."
+ },
+ "soll": {
+  "def": "First/third person singular of 'sollen', meaning 'should' or 'is supposed to'.",
+  "ex": "Was soll ich dazu sagen?",
+  "tr": "What am I supposed to say about that?"
+ },
+ "hatte": {
+  "def": "First/third person singular past tense of 'haben', meaning 'had'.",
+  "ex": "Ich hatte gestern einen langen Tag.",
+  "tr": "I had a long day yesterday."
+ },
+ "wissen": {
+  "def": "Verb meaning 'to know' (facts or information).",
+  "ex": "Wir wissen noch nicht, wann es losgeht.",
+  "tr": "We don't know yet when it starts."
+ },
+ "bitte": {
+  "def": "Adverb meaning 'please' or 'you're welcome'.",
+  "ex": "Bitte schließ die Tür hinter dir.",
+  "tr": "Please close the door behind you."
+ },
+ "viel": {
+  "def": "Adjective/adverb meaning 'much', 'a lot', or 'many'.",
+  "ex": "Ich habe heute viel zu tun.",
+  "tr": "I have a lot to do today."
+ },
+ "gesagt": {
+  "def": "Past participle of 'sagen', meaning 'said' or 'told'.",
+  "ex": "Er hat mir nichts davon gesagt.",
+  "tr": "He didn't tell me anything about it."
+ },
+ "am": {
+  "def": "Contraction of 'an dem', meaning 'at the' or 'on the'.",
+  "ex": "Wir treffen uns am Bahnhof.",
+  "tr": "We are meeting at the train station."
+ },
+ "kein": {
+  "def": "Negative article meaning 'no' or 'not a' (masculine/neuter nominative).",
+  "ex": "Das ist kein Problem für mich.",
+  "tr": "That is not a problem for me."
+ },
+ "komm": {
+  "def": "Imperative form of 'kommen', meaning 'come'.",
+  "ex": "Komm, wir gehen zusammen nach Hause.",
+  "tr": "Come on, let's go home together."
+ },
+ "wer": {
+  "def": "Interrogative pronoun meaning 'who'.",
+  "ex": "Wer hat das Fenster offen gelassen?",
+  "tr": "Who left the window open?"
+ },
+ "zurück": {
+  "def": "Adverb meaning 'back' or 'return'.",
+  "ex": "Wann kommst du von der Reise zurück?",
+  "tr": "When are you coming back from the trip?"
+ },
+ "wurde": {
+  "def": "First/third person singular past tense of 'werden', meaning 'became' or 'was' (passive).",
+  "ex": "Das Haus wurde letztes Jahr renoviert.",
+  "tr": "The house was renovated last year."
+ },
+ "wollte": {
+  "def": "First/third person singular past tense of 'wollen', meaning 'wanted to'.",
+  "ex": "Ich wollte dich nur kurz fragen.",
+  "tr": "I just wanted to ask you briefly."
+ },
+ "frau": {
+  "def": "Noun meaning 'woman', 'wife', or 'Mrs./Ms.'.",
+  "ex": "Die Frau an der Kasse war sehr freundlich.",
+  "tr": "The woman at the checkout was very friendly."
+ },
+ "leben": {
+  "def": "Verb meaning 'to live', or noun meaning 'life'.",
+  "ex": "Wir leben seit zehn Jahren in Hamburg.",
+  "tr": "We have been living in Hamburg for ten years."
+ },
+ "wäre": {
+  "def": "Subjunctive form of 'sein', meaning 'would be' or 'were'.",
+  "ex": "Das wäre wirklich sehr nett von dir.",
+  "tr": "That would be really very nice of you."
+ },
+ "damit": {
+  "def": "Conjunction meaning 'so that', or adverb meaning 'with that/it'.",
+  "ex": "Ich lerne Deutsch, damit ich mich verständigen kann.",
+  "tr": "I am learning German so that I can communicate."
+ },
+ "leute": {
+  "def": "Noun (plural) meaning 'people'.",
+  "ex": "Die Leute hier sind alle sehr freundlich.",
+  "tr": "The people here are all very friendly."
+ },
+ "kannst": {
+  "def": "Second person singular of 'können', meaning 'can' or 'are able to'.",
+  "ex": "Du kannst mich jederzeit anrufen.",
+  "tr": "You can call me anytime."
+ },
+ "heute": {
+  "def": "Adverb meaning 'today'.",
+  "ex": "Was hast du heute noch vor?",
+  "tr": "What else do you have planned for today?"
+ },
+ "meinen": {
+  "def": "Verb meaning 'to mean' or 'to think/believe', or possessive 'my' (accusative masculine).",
+  "ex": "Was meinen Sie damit genau?",
+  "tr": "What exactly do you mean by that?"
+ },
+ "dieser": {
+  "def": "Demonstrative pronoun meaning 'this' (masculine nominative or feminine genitive/dative).",
+  "ex": "Dieser Kuchen schmeckt einfach wunderbar.",
+  "tr": "This cake tastes simply wonderful."
+ },
+ "dein": {
+  "def": "Possessive pronoun meaning 'your' (masculine/neuter nominative, informal).",
+  "ex": "Wo ist dein neues Handy?",
+  "tr": "Where is your new phone?"
+ },
+ "kommt": {
+  "def": "Third person singular of 'kommen', meaning 'comes'.",
+  "ex": "Der Bus kommt in fünf Minuten.",
+  "tr": "The bus comes in five minutes."
+ },
+ "kommen": {
+  "def": "Verb meaning 'to come'.",
+  "ex": "Wann wollt ihr zu uns kommen?",
+  "tr": "When do you want to come to our place?"
+ },
+ "willst": {
+  "def": "Second person singular of 'wollen', meaning 'want'.",
+  "ex": "Willst du heute Abend essen gehen?",
+  "tr": "Do you want to go out for dinner tonight?"
+ },
+ "na": {
+  "def": "Colloquial particle used as a greeting or to prompt, meaning 'well' or 'so'.",
+  "ex": "Na, wie war dein Tag?",
+  "tr": "So, how was your day?"
+ },
+ "wollen": {
+  "def": "Modal verb meaning 'to want to'.",
+  "ex": "Wir wollen nächsten Sommer ans Meer fahren.",
+  "tr": "We want to go to the sea next summer."
+ },
+ "sicher": {
+  "def": "Adjective/adverb meaning 'sure', 'certain', 'safe', or 'surely'.",
+  "ex": "Bist du dir da ganz sicher?",
+  "tr": "Are you completely sure about that?"
+ },
+ "ganz": {
+  "def": "Adjective/adverb meaning 'whole', 'entirely', 'quite', or 'very'.",
+  "ex": "Das Essen war ganz in Ordnung.",
+  "tr": "The food was quite all right."
+ },
+ "zur": {
+  "def": "Contraction of 'zu der', meaning 'to the' (feminine dative).",
+  "ex": "Ich bringe dich zur Haltestelle.",
+  "tr": "I'll take you to the bus stop."
+ },
+ "hätte": {
+  "def": "Subjunctive form of 'haben', meaning 'would have' or 'had'.",
+  "ex": "Ich hätte gerne ein Stück Kuchen.",
+  "tr": "I would like a piece of cake."
+ },
+ "weil": {
+  "def": "Subordinating conjunction meaning 'because'.",
+  "ex": "Ich bleibe zu Hause, weil ich krank bin.",
+  "tr": "I'm staying home because I am sick."
+ },
+ "tut": {
+  "def": "Third person singular of 'tun', meaning 'does'. Also used in 'tut mir leid' (I'm sorry).",
+  "ex": "Es tut mir wirklich sehr leid.",
+  "tr": "I am really very sorry."
+ },
+ "hallo": {
+  "def": "Interjection meaning 'hello'.",
+  "ex": "Hallo, schön dich zu sehen!",
+  "tr": "Hello, nice to see you!"
+ },
+ "okay": {
+  "def": "Adjective/interjection meaning 'okay' or 'all right'.",
+  "ex": "Okay, dann machen wir das so.",
+  "tr": "Okay, then we'll do it that way."
+ },
+ "macht": {
+  "def": "Third person singular of 'machen', meaning 'makes/does'. Also noun meaning 'power'.",
+  "ex": "Das macht mir überhaupt nichts aus.",
+  "tr": "That doesn't bother me at all."
+ },
+ "waren": {
+  "def": "First/third person plural past tense of 'sein', meaning 'were'.",
+  "ex": "Wir waren letzten Sommer in Italien.",
+  "tr": "We were in Italy last summer."
+ },
+ "bis": {
+  "def": "Preposition/conjunction meaning 'until', 'till', or 'by'.",
+  "ex": "Ich arbeite heute bis sechs Uhr.",
+  "tr": "I am working until six o'clock today."
+ },
+ "vielleicht": {
+  "def": "Adverb meaning 'maybe', 'perhaps', or 'possibly'.",
+  "ex": "Vielleicht können wir uns morgen treffen.",
+  "tr": "Maybe we can meet tomorrow."
+ },
+ "könnte": {
+  "def": "Subjunctive form of 'können', meaning 'could' or 'might'.",
+  "ex": "Das könnte eine gute Idee sein.",
+  "tr": "That could be a good idea."
+ },
+ "weg": {
+  "def": "Adverb meaning 'away' or 'gone', or noun meaning 'way/path'.",
+  "ex": "Der Schlüssel ist auf einmal weg.",
+  "tr": "The key is suddenly gone."
+ },
+ "seine": {
+  "def": "Possessive pronoun meaning 'his' or 'its' (feminine/plural forms).",
+  "ex": "Seine Schwester lebt jetzt in London.",
+  "tr": "His sister lives in London now."
+ },
+ "lassen": {
+  "def": "Verb meaning 'to let', 'to leave', or 'to have something done'.",
+  "ex": "Lass uns morgen zusammen frühstücken.",
+  "tr": "Let's have breakfast together tomorrow."
+ },
+ "vater": {
+  "def": "Noun meaning 'father'.",
+  "ex": "Mein Vater hat morgen Geburtstag.",
+  "tr": "My father has his birthday tomorrow."
+ },
+ "gesehen": {
+  "def": "Past participle of 'sehen', meaning 'seen'.",
+  "ex": "Hast du den neuen Film schon gesehen?",
+  "tr": "Have you already seen the new movie?"
+ },
+ "nun": {
+  "def": "Adverb meaning 'now' or 'well' (slightly more formal than 'jetzt').",
+  "ex": "Nun müssen wir eine Entscheidung treffen.",
+  "tr": "Now we have to make a decision."
+ },
+ "gerade": {
+  "def": "Adverb meaning 'just now', 'right now', or 'straight'.",
+  "ex": "Ich bin gerade erst nach Hause gekommen.",
+  "tr": "I just got home."
+ },
+ "glaube": {
+  "def": "First person singular of 'glauben', meaning 'believe' or 'think'.",
+  "ex": "Ich glaube, das ist eine gute Idee.",
+  "tr": "I think that is a good idea."
+ },
+ "tag": {
+  "def": "Noun meaning 'day'.",
+  "ex": "Was für ein schöner Tag heute!",
+  "tr": "What a beautiful day today!"
+ },
+ "ab": {
+  "def": "Preposition/adverb meaning 'from', 'off', or 'starting from'.",
+  "ex": "Ab morgen fange ich mit dem Sport an.",
+  "tr": "Starting tomorrow I will begin exercising."
+ },
+ "geld": {
+  "def": "Noun meaning 'money'.",
+  "ex": "Ich habe nicht genug Geld dabei.",
+  "tr": "I don't have enough money with me."
+ },
+ "gemacht": {
+  "def": "Past participle of 'machen', meaning 'made' or 'done'.",
+  "ex": "Du hast das wirklich toll gemacht.",
+  "tr": "You did that really great."
+ },
+ "sollte": {
+  "def": "Subjunctive/past tense of 'sollen', meaning 'should' or 'was supposed to'.",
+  "ex": "Du solltest mehr Wasser trinken.",
+  "tr": "You should drink more water."
+ },
+ "sagte": {
+  "def": "Past tense of 'sagen', meaning 'said'.",
+  "ex": "Sie sagte, sie kommt etwas später.",
+  "tr": "She said she would come a bit later."
+ },
+ "keinen": {
+  "def": "Negative article meaning 'no' or 'not any' (masculine accusative).",
+  "ex": "Ich habe keinen Hunger mehr.",
+  "tr": "I'm not hungry anymore."
+ },
+ "durch": {
+  "def": "Preposition meaning 'through' or 'by means of'.",
+  "ex": "Wir gehen durch den Park nach Hause.",
+  "tr": "We walk through the park to go home."
+ },
+ "zwei": {
+  "def": "Number meaning 'two'.",
+  "ex": "Ich brauche noch zwei Minuten.",
+  "tr": "I need two more minutes."
+ },
+ "diesen": {
+  "def": "Demonstrative pronoun meaning 'this' (masculine accusative or dative plural).",
+  "ex": "Ich kenne diesen Mann nicht.",
+  "tr": "I don't know this man."
+ },
+ "passiert": {
+  "def": "Past participle of 'passieren', meaning 'happened'.",
+  "ex": "Was ist denn hier passiert?",
+  "tr": "What happened here?"
+ },
+ "wohl": {
+  "def": "Adverb meaning 'probably', 'well', or 'I suppose'.",
+  "ex": "Er ist wohl schon nach Hause gegangen.",
+  "tr": "He has probably already gone home."
+ },
+ "ihre": {
+  "def": "Possessive pronoun meaning 'her', 'their', or 'your' (formal) (feminine/plural forms).",
+  "ex": "Ihre Kinder sind sehr gut erzogen.",
+  "tr": "Her children are very well-behaved."
+ },
+ "mutter": {
+  "def": "Noun meaning 'mother'.",
+  "ex": "Meine Mutter ruft mich jeden Abend an.",
+  "tr": "My mother calls me every evening."
+ },
+ "reden": {
+  "def": "Verb meaning 'to talk' or 'to speak'.",
+  "ex": "Wir müssen unbedingt miteinander reden.",
+  "tr": "We absolutely need to talk to each other."
+ },
+ "anderen": {
+  "def": "Adjective/pronoun meaning 'other' or 'others' (declined form).",
+  "ex": "Die anderen warten schon auf uns.",
+  "tr": "The others are already waiting for us."
+ },
+ "dachte": {
+  "def": "Past tense of 'denken', meaning 'thought'.",
+  "ex": "Ich dachte, du kommst erst morgen.",
+  "tr": "I thought you weren't coming until tomorrow."
+ },
+ "möchte": {
+  "def": "Subjunctive of 'mögen', meaning 'would like to'.",
+  "ex": "Ich möchte bitte ein Glas Wasser bestellen.",
+  "tr": "I would like to order a glass of water, please."
+ },
+ "wirst": {
+  "def": "Second person singular of 'werden', meaning 'will' or 'become'.",
+  "ex": "Du wirst das schon schaffen!",
+  "tr": "You will manage that!"
+ },
+ "gehört": {
+  "def": "Past participle of 'hören' (heard) or 'gehören' (to belong to).",
+  "ex": "Das gehört mir nicht, das ist deins.",
+  "tr": "That doesn't belong to me, that's yours."
+ },
+ "weißt": {
+  "def": "Second person singular of 'wissen', meaning 'know'.",
+  "ex": "Weißt du, wo meine Brille ist?",
+  "tr": "Do you know where my glasses are?"
+ },
+ "raus": {
+  "def": "Colloquial adverb meaning 'out' (short for 'heraus/hinaus').",
+  "ex": "Komm raus, das Wetter ist so schön!",
+  "tr": "Come outside, the weather is so nice!"
+ },
+ "paar": {
+  "def": "Indefinite pronoun meaning 'a few' or 'a couple'. As noun 'Paar' means 'pair/couple'.",
+  "ex": "Ich brauche noch ein paar Minuten.",
+  "tr": "I need a few more minutes."
+ },
+ "besser": {
+  "def": "Comparative form of 'gut', meaning 'better'.",
+  "ex": "Heute geht es mir schon viel besser.",
+  "tr": "I'm already feeling much better today."
+ },
+ "ob": {
+  "def": "Conjunction meaning 'whether' or 'if' (in indirect questions).",
+  "ex": "Ich frage mich, ob er noch kommt.",
+  "tr": "I wonder whether he is still coming."
+ },
+ "musst": {
+  "def": "Second person singular of 'müssen', meaning 'must' or 'have to'.",
+  "ex": "Du musst deine Hausaufgaben machen.",
+  "tr": "You have to do your homework."
+ },
+ "ordnung": {
+  "def": "Order, tidiness, or proper arrangement. Also used in the phrase 'in Ordnung' meaning 'okay' or 'alright'.",
+  "ex": "Ist alles in Ordnung bei dir?",
+  "tr": "Is everything okay with you?"
+ },
+ "meiner": {
+  "def": "Possessive pronoun meaning 'mine' or dative/genitive form of 'mein' (my).",
+  "ex": "Meiner Meinung nach ist das eine gute Idee.",
+  "tr": "In my opinion, that's a good idea."
+ },
+ "klar": {
+  "def": "Clear or obvious. Also used colloquially to mean 'sure' or 'of course'.",
+  "ex": "Klar, ich helfe dir gerne dabei.",
+  "tr": "Sure, I'm happy to help you with that."
+ },
+ "diesem": {
+  "def": "Dative form of 'dieser' (this), used with masculine and neuter nouns.",
+  "ex": "In diesem Restaurant kann man gut essen.",
+  "tr": "You can eat well in this restaurant."
+ },
+ "meinem": {
+  "def": "Dative form of 'mein' (my), used with masculine and neuter nouns.",
+  "ex": "Ich wohne mit meinem Bruder zusammen.",
+  "tr": "I live together with my brother."
+ },
+ "lange": {
+  "def": "Long (adjective) or for a long time (adverb).",
+  "ex": "Wir haben uns lange nicht gesehen.",
+  "tr": "We haven't seen each other for a long time."
+ },
+ "lass": {
+  "def": "Imperative form of 'lassen', meaning 'let' or 'leave'.",
+  "ex": "Lass mich bitte in Ruhe.",
+  "tr": "Please leave me alone."
+ },
+ "dieses": {
+  "def": "Nominative/accusative neuter form of 'dieser', meaning 'this'.",
+  "ex": "Dieses Buch ist wirklich interessant.",
+  "tr": "This book is really interesting."
+ },
+ "helfen": {
+  "def": "To help. Takes a dative object.",
+  "ex": "Kann ich dir irgendwie helfen?",
+  "tr": "Can I help you in any way?"
+ },
+ "unsere": {
+  "def": "Possessive pronoun meaning 'our' (feminine/plural nominative/accusative form).",
+  "ex": "Unsere Nachbarn sind sehr freundlich.",
+  "tr": "Our neighbors are very friendly."
+ },
+ "selbst": {
+  "def": "Self, oneself. Used for emphasis or meaning 'even'.",
+  "ex": "Das habe ich selbst gemacht.",
+  "tr": "I made that myself."
+ },
+ "finden": {
+  "def": "To find, or to think/consider something.",
+  "ex": "Ich finde den Film sehr spannend.",
+  "tr": "I find the movie very exciting."
+ },
+ "jemand": {
+  "def": "Someone, somebody.",
+  "ex": "Kennt jemand ein gutes Restaurant hier?",
+  "tr": "Does anyone know a good restaurant here?"
+ },
+ "denke": {
+  "def": "First person singular of 'denken', meaning 'I think'.",
+  "ex": "Ich denke, wir sollten jetzt gehen.",
+  "tr": "I think we should go now."
+ },
+ "nacht": {
+  "def": "Night.",
+  "ex": "Gute Nacht, schlaf gut!",
+  "tr": "Good night, sleep well!"
+ },
+ "genau": {
+  "def": "Exactly, precisely. Also used as an interjection meaning 'exactly!' or 'right!'.",
+  "ex": "Genau das wollte ich auch sagen.",
+  "tr": "That's exactly what I wanted to say too."
+ },
+ "gar": {
+  "def": "At all. Often used with 'nicht' as 'gar nicht' meaning 'not at all'.",
+  "ex": "Das ist gar nicht so schwer.",
+  "tr": "That's not so hard at all."
+ },
+ "sagt": {
+  "def": "Third person singular of 'sagen', meaning 'says'.",
+  "ex": "Er sagt, er kommt heute Abend.",
+  "tr": "He says he's coming this evening."
+ },
+ "welt": {
+  "def": "World.",
+  "ex": "Die Welt ist ein wunderschöner Ort.",
+  "tr": "The world is a beautiful place."
+ },
+ "mädchen": {
+  "def": "Girl. A neuter noun in German despite referring to a female.",
+  "ex": "Das Mädchen spielt gerne im Garten.",
+  "tr": "The girl likes to play in the garden."
+ },
+ "ins": {
+  "def": "Contraction of 'in das', meaning 'into the' (accusative neuter).",
+  "ex": "Wollen wir ins Kino gehen?",
+  "tr": "Shall we go to the cinema?"
+ },
+ "hin": {
+  "def": "Indicates direction away from the speaker, meaning 'there' or 'towards'.",
+  "ex": "Wo willst du denn hin?",
+  "tr": "Where do you want to go?"
+ },
+ "vom": {
+  "def": "Contraction of 'von dem', meaning 'from the' (dative masculine/neuter).",
+  "ex": "Ich komme gerade vom Arzt.",
+  "tr": "I just came from the doctor."
+ },
+ "schön": {
+  "def": "Beautiful, nice, or lovely.",
+  "ex": "Das Wetter ist heute wirklich schön.",
+  "tr": "The weather is really nice today."
+ },
+ "weiter": {
+  "def": "Further, onward, or to continue.",
+  "ex": "Wir müssen einfach weiter machen.",
+  "tr": "We just have to keep going."
+ },
+ "leid": {
+  "def": "Sorrow or suffering. Most commonly used in 'es tut mir leid' meaning 'I'm sorry'.",
+  "ex": "Es tut mir leid, das wollte ich nicht.",
+  "tr": "I'm sorry, I didn't mean to do that."
+ },
+ "gleich": {
+  "def": "Same, equal, or right away/soon.",
+  "ex": "Ich bin gleich wieder da.",
+  "tr": "I'll be right back."
+ },
+ "ohne": {
+  "def": "Without. Takes the accusative case.",
+  "ex": "Ich kann ohne Kaffee nicht aufwachen.",
+  "tr": "I can't wake up without coffee."
+ },
+ "menschen": {
+  "def": "People, human beings (plural of 'Mensch').",
+  "ex": "Viele Menschen gehen gerne spazieren.",
+  "tr": "Many people like to go for walks."
+ },
+ "deinen": {
+  "def": "Accusative masculine or dative plural form of 'dein' (your).",
+  "ex": "Hast du deinen Schlüssel dabei?",
+  "tr": "Do you have your key with you?"
+ },
+ "wieso": {
+  "def": "Why, how come. A common alternative to 'warum'.",
+  "ex": "Wieso hast du mir das nicht gesagt?",
+  "tr": "Why didn't you tell me that?"
+ },
+ "dort": {
+  "def": "There, in that place.",
+  "ex": "Wir waren letztes Jahr dort im Urlaub.",
+  "tr": "We were there on vacation last year."
+ },
+ "hause": {
+  "def": "Used in the phrases 'zu Hause' (at home) and 'nach Hause' (homeward).",
+  "ex": "Ich bleibe heute lieber zu Hause.",
+  "tr": "I'd rather stay at home today."
+ },
+ "sollten": {
+  "def": "Should (plural/formal or past subjunctive of 'sollen').",
+  "ex": "Wir sollten bald eine Entscheidung treffen.",
+  "tr": "We should make a decision soon."
+ },
+ "davon": {
+  "def": "Of it, from it, about it.",
+  "ex": "Ich habe schon davon gehört.",
+  "tr": "I've already heard about it."
+ },
+ "zusammen": {
+  "def": "Together.",
+  "ex": "Wollen wir zusammen etwas essen gehen?",
+  "tr": "Shall we go eat something together?"
+ },
+ "geben": {
+  "def": "To give. Also used impersonally in 'es gibt' meaning 'there is/are'.",
+  "ex": "Es gibt heute Abend Pizza.",
+  "tr": "There is pizza this evening."
+ },
+ "machst": {
+  "def": "Second person singular of 'machen', meaning 'you do/make'.",
+  "ex": "Was machst du am Wochenende?",
+  "tr": "What are you doing on the weekend?"
+ },
+ "freund": {
+  "def": "Friend (male) or boyfriend.",
+  "ex": "Mein bester Freund wohnt in Berlin.",
+  "tr": "My best friend lives in Berlin."
+ },
+ "richtig": {
+  "def": "Right, correct, or really/properly.",
+  "ex": "Das ist die richtige Antwort.",
+  "tr": "That is the correct answer."
+ },
+ "angst": {
+  "def": "Fear, anxiety. Used in 'Angst haben' meaning 'to be afraid'.",
+  "ex": "Hab keine Angst, ich bin bei dir.",
+  "tr": "Don't be afraid, I'm with you."
+ },
+ "viele": {
+  "def": "Many, a lot of.",
+  "ex": "Hier gibt es viele schöne Wanderwege.",
+  "tr": "There are many beautiful hiking trails here."
+ },
+ "sieht": {
+  "def": "Third person singular of 'sehen', meaning 'sees' or 'looks'.",
+  "ex": "Das sieht wirklich gut aus.",
+  "tr": "That looks really good."
+ },
+ "haus": {
+  "def": "House, building.",
+  "ex": "Unser Haus hat einen großen Garten.",
+  "tr": "Our house has a big garden."
+ },
+ "tot": {
+  "def": "Dead.",
+  "ex": "Die Batterie von meinem Handy ist tot.",
+  "tr": "My phone's battery is dead."
+ },
+ "sollen": {
+  "def": "Should, to be supposed to. A modal verb.",
+  "ex": "Was sollen wir heute kochen?",
+  "tr": "What should we cook today?"
+ },
+ "ganze": {
+  "def": "Whole, entire.",
+  "ex": "Ich habe den ganzen Tag gearbeitet.",
+  "tr": "I worked the whole day."
+ },
+ "andere": {
+  "def": "Other, different.",
+  "ex": "Die anderen kommen etwas später.",
+  "tr": "The others are coming a bit later."
+ },
+ "getan": {
+  "def": "Past participle of 'tun', meaning 'done'.",
+  "ex": "Hast du das wirklich getan?",
+  "tr": "Did you really do that?"
+ },
+ "rein": {
+  "def": "In, inside (colloquial for 'herein'), or pure/clean.",
+  "ex": "Komm rein, die Tür ist offen.",
+  "tr": "Come in, the door is open."
+ },
+ "moment": {
+  "def": "Moment, instant.",
+  "ex": "Einen Moment bitte, ich bin gleich da.",
+  "tr": "One moment please, I'll be right there."
+ },
+ "bleiben": {
+  "def": "To stay, to remain.",
+  "ex": "Wir bleiben noch ein paar Tage hier.",
+  "tr": "We're staying here a few more days."
+ },
+ "brauchen": {
+  "def": "To need.",
+  "ex": "Wir brauchen noch Milch und Brot.",
+  "tr": "We still need milk and bread."
+ },
+ "kinder": {
+  "def": "Children (plural of 'Kind').",
+  "ex": "Die Kinder spielen draußen im Park.",
+  "tr": "The children are playing outside in the park."
+ },
+ "unter": {
+  "def": "Under, below, among.",
+  "ex": "Die Katze schläft unter dem Tisch.",
+  "tr": "The cat is sleeping under the table."
+ },
+ "arbeit": {
+  "def": "Work, job, labor.",
+  "ex": "Ich muss morgen früh zur Arbeit.",
+  "tr": "I have to go to work early tomorrow."
+ },
+ "problem": {
+  "def": "Problem.",
+  "ex": "Kein Problem, das schaffen wir schon.",
+  "tr": "No problem, we'll manage."
+ },
+ "dafür": {
+  "def": "For it, for that purpose, in return.",
+  "ex": "Ich bin dafür, dass wir es versuchen.",
+  "tr": "I'm in favor of us trying it."
+ },
+ "herr": {
+  "def": "Mr., sir, gentleman, or lord.",
+  "ex": "Guten Tag, Herr Müller, wie geht es Ihnen?",
+  "tr": "Good day, Mr. Müller, how are you?"
+ },
+ "wegen": {
+  "def": "Because of, due to. Takes the genitive case.",
+  "ex": "Wegen des Regens bleiben wir zu Hause.",
+  "tr": "Because of the rain, we're staying at home."
+ },
+ "liebe": {
+  "def": "Love (noun), or dear (adjective), or first person singular of 'lieben' (to love).",
+  "ex": "Ich liebe es, am Morgen spazieren zu gehen.",
+  "tr": "I love going for walks in the morning."
+ },
+ "genug": {
+  "def": "Enough.",
+  "ex": "Ich habe genug gegessen, danke.",
+  "tr": "I've eaten enough, thank you."
+ },
+ "dabei": {
+  "def": "With it, present, involved, or in the process of.",
+  "ex": "Hast du deinen Ausweis dabei?",
+  "tr": "Do you have your ID with you?"
+ },
+ "bringen": {
+  "def": "To bring, to take somewhere.",
+  "ex": "Ich bringe dir morgen das Buch mit.",
+  "tr": "I'll bring you the book tomorrow."
+ },
+ "gegen": {
+  "def": "Against, around (time). Takes the accusative case.",
+  "ex": "Wir treffen uns gegen sechs Uhr.",
+  "tr": "We'll meet around six o'clock."
+ },
+ "sag": {
+  "def": "Imperative form of 'sagen', meaning 'say' or 'tell'.",
+  "ex": "Sag mir bitte die Wahrheit.",
+  "tr": "Please tell me the truth."
+ },
+ "schnell": {
+  "def": "Fast, quick, quickly.",
+  "ex": "Wir müssen uns schnell fertig machen.",
+  "tr": "We need to get ready quickly."
+ },
+ "eines": {
+  "def": "Genitive neuter/masculine of 'ein', meaning 'of a/one'. Also means 'one day' in 'eines Tages'.",
+  "ex": "Eines Tages werde ich nach Japan reisen.",
+  "tr": "One day I will travel to Japan."
+ },
+ "brauche": {
+  "def": "First person singular of 'brauchen', meaning 'I need'.",
+  "ex": "Ich brauche deine Hilfe bei diesem Projekt.",
+  "tr": "I need your help with this project."
+ },
+ "abend": {
+  "def": "Evening.",
+  "ex": "Was machen wir heute Abend?",
+  "tr": "What are we doing this evening?"
+ },
+ "hatten": {
+  "def": "Past tense (plural/formal) of 'haben', meaning 'had'.",
+  "ex": "Wir hatten gestern viel Spaß.",
+  "tr": "We had a lot of fun yesterday."
+ },
+ "jahre": {
+  "def": "Years (plural of 'Jahr').",
+  "ex": "Sie lebt seit drei Jahren in München.",
+  "tr": "She has been living in Munich for three years."
+ },
+ "mach": {
+  "def": "Imperative form of 'machen', meaning 'do' or 'make'.",
+  "ex": "Mach dir keine Sorgen, es wird schon.",
+  "tr": "Don't worry, it will be fine."
+ },
+ "bruder": {
+  "def": "Brother.",
+  "ex": "Mein Bruder ist zwei Jahre älter als ich.",
+  "tr": "My brother is two years older than me."
+ },
+ "sache": {
+  "def": "Thing, matter, issue.",
+  "ex": "Das ist eine ganz andere Sache.",
+  "tr": "That's a completely different matter."
+ },
+ "hören": {
+  "def": "To hear, to listen.",
+  "ex": "Ich höre gerne Musik beim Kochen.",
+  "tr": "I like to listen to music while cooking."
+ },
+ "sohn": {
+  "def": "Son.",
+  "ex": "Unser Sohn geht schon in die Schule.",
+  "tr": "Our son already goes to school."
+ },
+ "seit": {
+  "def": "Since, for (a duration of time). Takes the dative case.",
+  "ex": "Ich lerne seit einem Jahr Deutsch.",
+  "tr": "I've been learning German for a year."
+ },
+ "morgen": {
+  "def": "Tomorrow, or morning (as noun 'der Morgen').",
+  "ex": "Morgen fahren wir ans Meer.",
+  "tr": "Tomorrow we're going to the sea."
+ },
+ "drei": {
+  "def": "Three.",
+  "ex": "Ich habe drei Geschwister.",
+  "tr": "I have three siblings."
+ },
+ "steht": {
+  "def": "Third person singular of 'stehen', meaning 'stands' or 'is written'.",
+  "ex": "Das steht so in der Zeitung.",
+  "tr": "That's what it says in the newspaper."
+ },
+ "mag": {
+  "def": "First/third person singular of 'mögen', meaning 'like(s)'.",
+  "ex": "Ich mag dieses Lied wirklich sehr.",
+  "tr": "I really like this song a lot."
+ },
+ "sei": {
+  "def": "Subjunctive or imperative form of 'sein' (to be). Used for indirect speech or commands.",
+  "ex": "Sei bitte etwas leiser.",
+  "tr": "Please be a bit quieter."
+ },
+ "unser": {
+  "def": "Our (possessive pronoun, masculine/neuter nominative).",
+  "ex": "Unser Zug fährt in zehn Minuten.",
+  "tr": "Our train leaves in ten minutes."
+ },
+ "konnte": {
+  "def": "Past tense of 'können', meaning 'could' or 'was able to'.",
+  "ex": "Ich konnte gestern leider nicht kommen.",
+  "tr": "Unfortunately I couldn't come yesterday."
+ },
+ "habt": {
+  "def": "Second person plural of 'haben', meaning 'you (all) have'.",
+  "ex": "Habt ihr schon etwas gegessen?",
+  "tr": "Have you all eaten something already?"
+ },
+ "einmal": {
+  "def": "Once, one time. Also used in 'noch einmal' (once more) and 'auf einmal' (all at once).",
+  "ex": "Kannst du das bitte noch einmal sagen?",
+  "tr": "Can you please say that once more?"
+ },
+ "heißt": {
+  "def": "Third person singular of 'heißen', meaning 'is called' or 'means'.",
+  "ex": "Was heißt dieses Wort auf Englisch?",
+  "tr": "What does this word mean in English?"
+ },
+ "kopf": {
+  "def": "Head.",
+  "ex": "Mir tut der Kopf weh.",
+  "tr": "My head hurts."
+ },
+ "hilfe": {
+  "def": "Help, assistance.",
+  "ex": "Vielen Dank für deine Hilfe.",
+  "tr": "Thank you very much for your help."
+ },
+ "familie": {
+  "def": "Family.",
+  "ex": "Meine Familie kommt aus Süddeutschland.",
+  "tr": "My family comes from southern Germany."
+ },
+ "geh": {
+  "def": "Imperative form of 'gehen', meaning 'go'.",
+  "ex": "Geh bitte schon mal vor.",
+  "tr": "Please go on ahead."
+ },
+ "baby": {
+  "def": "Noun meaning 'baby', commonly used in German as a loanword.",
+  "ex": "Das Baby schläft seit einer Stunde ganz ruhig.",
+  "tr": "The baby has been sleeping peacefully for an hour."
+ },
+ "erst": {
+  "def": "First, only, not until. Indicates something hasn't happened yet or happened only recently.",
+  "ex": "Ich bin erst seit einer Stunde hier.",
+  "tr": "I've only been here for an hour."
+ },
+ "fertig": {
+  "def": "Finished, done, ready.",
+  "ex": "Bist du schon fertig mit dem Essen?",
+  "tr": "Are you already done eating?"
+ },
+ "gefunden": {
+  "def": "Past participle of 'finden', meaning 'found'.",
+  "ex": "Ich habe endlich meine Schlüssel gefunden.",
+  "tr": "I finally found my keys."
+ },
+ "seid": {
+  "def": "Second person plural of 'sein', meaning 'you (all) are'.",
+  "ex": "Seid ihr morgen auch dabei?",
+  "tr": "Are you all coming along tomorrow too?"
+ },
+ "kam": {
+  "def": "Past tense of 'kommen', meaning 'came'.",
+  "ex": "Er kam gestern spät nach Hause.",
+  "tr": "He came home late yesterday."
+ },
+ "nehmen": {
+  "def": "To take.",
+  "ex": "Ich nehme einen Kaffee, bitte.",
+  "tr": "I'll have a coffee, please."
+ },
+ "sprechen": {
+  "def": "To speak, to talk.",
+  "ex": "Können wir kurz darüber sprechen?",
+  "tr": "Can we talk about it briefly?"
+ },
+ "sofort": {
+  "def": "Immediately, right away.",
+  "ex": "Ich komme sofort zu dir.",
+  "tr": "I'm coming to you right away."
+ },
+ "jahren": {
+  "def": "Dative plural of 'Jahr', meaning 'years'. Used after prepositions like 'in', 'vor', 'seit'.",
+  "ex": "Vor zehn Jahren war alles noch anders.",
+  "tr": "Ten years ago everything was still different."
+ },
+ "kind": {
+  "def": "Child.",
+  "ex": "Das Kind malt ein schönes Bild.",
+  "tr": "The child is painting a beautiful picture."
+ },
+ "seinen": {
+  "def": "Accusative masculine or dative plural form of 'sein' (his/its).",
+  "ex": "Er hat seinen Geburtstag vergessen.",
+  "tr": "He forgot his birthday."
+ },
+ "daran": {
+  "def": "On it, at it, about it. Often used in 'daran denken' (to think about it).",
+  "ex": "Ich habe nicht daran gedacht.",
+  "tr": "I didn't think of that."
+ },
+ "junge": {
+  "def": "Boy.",
+  "ex": "Der Junge spielt mit seinem Hund.",
+  "tr": "The boy is playing with his dog."
+ },
+ "minuten": {
+  "def": "Minutes (plural of 'Minute').",
+  "ex": "Wir sind in fünf Minuten da.",
+  "tr": "We'll be there in five minutes."
+ },
+ "bevor": {
+  "def": "Before (conjunction introducing a subordinate clause).",
+  "ex": "Ruf mich an, bevor du losgehst.",
+  "tr": "Call me before you leave."
+ },
+ "stadt": {
+  "def": "City, town.",
+  "ex": "Diese Stadt hat ein tolles Nachtleben.",
+  "tr": "This city has a great nightlife."
+ },
+ "beim": {
+  "def": "Contraction of 'bei dem', meaning 'at the' or 'while doing'.",
+  "ex": "Ich war heute beim Zahnarzt.",
+  "tr": "I was at the dentist today."
+ },
+ "sterben": {
+  "def": "To die.",
+  "ex": "Die Pflanzen sterben ohne Wasser.",
+  "tr": "The plants die without water."
+ },
+ "warst": {
+  "def": "Second person singular past tense of 'sein', meaning 'you were'.",
+  "ex": "Wo warst du gestern Abend?",
+  "tr": "Where were you last night?"
+ },
+ "recht": {
+  "def": "Right, correct, or law/right. Used in 'du hast recht' (you are right).",
+  "ex": "Du hast völlig recht damit.",
+  "tr": "You're completely right about that."
+ },
+ "glauben": {
+  "def": "To believe, to think.",
+  "ex": "Ich kann das kaum glauben.",
+  "tr": "I can hardly believe that."
+ },
+ "warte": {
+  "def": "First person singular or imperative of 'warten', meaning 'I wait' or 'wait!'.",
+  "ex": "Warte kurz, ich bin gleich fertig.",
+  "tr": "Wait a moment, I'll be done in a sec."
+ },
+ "darüber": {
+  "def": "About it, over it.",
+  "ex": "Wir müssen noch darüber reden.",
+  "tr": "We still need to talk about it."
+ },
+ "deiner": {
+  "def": "Genitive/dative feminine form of 'dein' (your), or possessive pronoun meaning 'yours'.",
+  "ex": "Ich bin mit deiner Arbeit sehr zufrieden.",
+  "tr": "I'm very satisfied with your work."
+ },
+ "deinem": {
+  "def": "Dative masculine/neuter form of 'dein' (your).",
+  "ex": "Was ist mit deinem Auto passiert?",
+  "tr": "What happened to your car?"
+ },
+ "ende": {
+  "def": "End, ending.",
+  "ex": "Am Ende war alles gut.",
+  "tr": "In the end everything was fine."
+ },
+ "dinge": {
+  "def": "Things (plural of 'Ding').",
+  "ex": "Es gibt wichtigere Dinge im Leben.",
+  "tr": "There are more important things in life."
+ },
+ "namen": {
+  "def": "Name (accusative/dative singular or plural of 'Name').",
+  "ex": "Ich kann mir keine Namen merken.",
+  "tr": "I can't remember names."
+ },
+ "wahr": {
+  "def": "True, real. Used in 'nicht wahr?' meaning 'isn't it?'.",
+  "ex": "Das kann doch nicht wahr sein!",
+  "tr": "That can't be true!"
+ },
+ "allein": {
+  "def": "Alone, by oneself.",
+  "ex": "Ich möchte heute Abend allein sein.",
+  "tr": "I want to be alone this evening."
+ },
+ "natürlich": {
+  "def": "Of course, naturally.",
+  "ex": "Natürlich kannst du mitkommen.",
+  "tr": "Of course you can come along."
+ },
+ "töten": {
+  "def": "To kill.",
+  "ex": "Spinnen töten ist nicht nötig.",
+  "tr": "Killing spiders isn't necessary."
+ },
+ "bekommen": {
+  "def": "To get, to receive.",
+  "ex": "Ich habe ein Paket bekommen.",
+  "tr": "I received a package."
+ },
+ "männer": {
+  "def": "Men (plural of 'Mann').",
+  "ex": "Die Männer reden über Fußball.",
+  "tr": "The men are talking about soccer."
+ },
+ "vergessen": {
+  "def": "To forget, or past participle 'forgotten'.",
+  "ex": "Ich habe meinen Regenschirm vergessen.",
+  "tr": "I forgot my umbrella."
+ },
+ "dazu": {
+  "def": "In addition, for that purpose, to it.",
+  "ex": "Was sagst du dazu?",
+  "tr": "What do you say about that?"
+ },
+ "gab": {
+  "def": "Past tense of 'geben', meaning 'gave' or 'there was' (es gab).",
+  "ex": "Es gab früher hier einen schönen Park.",
+  "tr": "There used to be a nice park here."
+ },
+ "später": {
+  "def": "Later.",
+  "ex": "Wir sehen uns dann später.",
+  "tr": "We'll see each other later then."
+ },
+ "wusste": {
+  "def": "Past tense of 'wissen', meaning 'knew'.",
+  "ex": "Ich wusste nicht, dass du kommst.",
+  "tr": "I didn't know you were coming."
+ },
+ "augen": {
+  "def": "Eyes (plural of 'Auge').",
+  "ex": "Sie hat wunderschöne blaue Augen.",
+  "tr": "She has beautiful blue eyes."
+ },
+ "dank": {
+  "def": "Thanks, gratitude. Also a preposition meaning 'thanks to'.",
+  "ex": "Vielen Dank für das schöne Geschenk.",
+  "tr": "Thank you very much for the lovely gift."
+ },
+ "freunde": {
+  "def": "Friends (plural of 'Freund').",
+  "ex": "Meine Freunde kommen heute zu Besuch.",
+  "tr": "My friends are coming to visit today."
+ },
+ "jungs": {
+  "def": "Boys, guys (informal plural).",
+  "ex": "Die Jungs spielen draußen Fußball.",
+  "tr": "The boys are playing soccer outside."
+ },
+ "halten": {
+  "def": "To hold, to stop, or to keep. Also used in 'halten von' meaning 'to think of'.",
+  "ex": "Was hältst du von diesem Vorschlag?",
+  "tr": "What do you think of this suggestion?"
+ },
+ "warten": {
+  "def": "To wait.",
+  "ex": "Wir warten schon seit einer Stunde.",
+  "tr": "We've been waiting for an hour already."
+ },
+ "glück": {
+  "def": "Luck, happiness, fortune.",
+  "ex": "Viel Glück bei deiner Prüfung!",
+  "tr": "Good luck on your exam!"
+ },
+ "beide": {
+  "def": "Both.",
+  "ex": "Wir haben beide das Gleiche bestellt.",
+  "tr": "We both ordered the same thing."
+ },
+ "gute": {
+  "def": "Good (inflected adjective form).",
+  "ex": "Das ist eine wirklich gute Idee.",
+  "tr": "That's a really good idea."
+ },
+ "kennen": {
+  "def": "To know (a person or place), to be acquainted with.",
+  "ex": "Kennen Sie dieses Restaurant?",
+  "tr": "Do you know this restaurant?"
+ },
+ "auto": {
+  "def": "Car.",
+  "ex": "Mein Auto ist schon ziemlich alt.",
+  "tr": "My car is already quite old."
+ },
+ "sage": {
+  "def": "First person singular of 'sagen', meaning 'I say/tell'.",
+  "ex": "Ich sage dir Bescheid, wenn ich fertig bin.",
+  "tr": "I'll let you know when I'm done."
+ },
+ "gehe": {
+  "def": "First person singular of 'gehen', meaning 'I go'.",
+  "ex": "Ich gehe jeden Morgen joggen.",
+  "tr": "I go jogging every morning."
+ },
+ "komme": {
+  "def": "First person singular of 'kommen', meaning 'I come'.",
+  "ex": "Ich komme ursprünglich aus Hamburg.",
+  "tr": "I originally come from Hamburg."
+ },
+ "mache": {
+  "def": "First person singular of 'machen', meaning 'I do/make'.",
+  "ex": "Ich mache das Frühstück für uns.",
+  "tr": "I'll make breakfast for us."
+ },
+ "uhr": {
+  "def": "Clock, watch, or o'clock (for telling time).",
+  "ex": "Es ist schon acht Uhr morgens.",
+  "tr": "It's already eight o'clock in the morning."
+ },
+ "sehe": {
+  "def": "First person singular of 'sehen', meaning 'I see'.",
+  "ex": "Ich sehe das ganz anders als du.",
+  "tr": "I see that completely differently than you."
+ },
+ "teufel": {
+  "def": "Devil.",
+  "ex": "Was zum Teufel ist hier passiert?",
+  "tr": "What the devil happened here?"
+ },
+ "sonst": {
+  "def": "Otherwise, else, or usually.",
+  "ex": "Brauchst du sonst noch etwas?",
+  "tr": "Do you need anything else?"
+ },
+ "art": {
+  "def": "Type, kind, way, or manner.",
+  "ex": "Das ist eine besondere Art von Musik.",
+  "tr": "That's a special kind of music."
+ },
+ "gern": {
+  "def": "Gladly, with pleasure. Short form of 'gerne'.",
+  "ex": "Ich lese gern vor dem Einschlafen.",
+  "tr": "I like to read before falling asleep."
+ },
+ "jeden": {
+  "def": "Every, each (accusative masculine of 'jeder').",
+  "ex": "Ich gehe jeden Tag zur Arbeit.",
+  "tr": "I go to work every day."
+ },
+ "könnten": {
+  "def": "Could (subjunctive/polite form of 'können').",
+  "ex": "Könnten Sie mir bitte helfen?",
+  "tr": "Could you please help me?"
+ },
+ "ihren": {
+  "def": "Accusative masculine or dative plural form of 'ihr' (her/their/your formal).",
+  "ex": "Sie hat ihren Mantel vergessen.",
+  "tr": "She forgot her coat."
+ },
+ "halt": {
+  "def": "A filler word similar to 'just' or 'simply'. Also means 'stop' as an interjection.",
+  "ex": "Das ist halt so im Leben.",
+  "tr": "That's just how it is in life."
+ },
+ "fall": {
+  "def": "Case, instance. Used in 'auf jeden Fall' (in any case) and 'auf keinen Fall' (no way).",
+  "ex": "Auf jeden Fall solltest du das versuchen.",
+  "tr": "In any case, you should try that."
+ },
+ "film": {
+  "def": "Noun meaning 'film' or 'movie'.",
+  "ex": "Hast du den neuen Film schon gesehen?",
+  "tr": "Have you seen the new film yet?"
+ },
+ "bisschen": {
+  "def": "A little bit. Usually preceded by 'ein'.",
+  "ex": "Kann ich ein bisschen Zucker haben?",
+  "tr": "Can I have a little bit of sugar?"
+ },
+ "eigentlich": {
+  "def": "Actually, really.",
+  "ex": "Was wolltest du eigentlich sagen?",
+  "tr": "What did you actually want to say?"
+ },
+ "weit": {
+  "def": "Far, wide.",
+  "ex": "Wie weit ist es bis zum Bahnhof?",
+  "tr": "How far is it to the train station?"
+ },
+ "gib": {
+  "def": "Imperative form of 'geben', meaning 'give'.",
+  "ex": "Gib mir bitte das Salz.",
+  "tr": "Please pass me the salt."
+ },
+ "vorbei": {
+  "def": "Over, past, finished.",
+  "ex": "Die Party ist leider schon vorbei.",
+  "tr": "The party is unfortunately already over."
+ },
+ "verstehe": {
+  "def": "First person singular of 'verstehen', meaning 'I understand'.",
+  "ex": "Ich verstehe nicht, was du meinst.",
+  "tr": "I don't understand what you mean."
+ },
+ "drin": {
+  "def": "Inside, in it (colloquial for 'darin').",
+  "ex": "Was ist da drin in der Schachtel?",
+  "tr": "What's inside the box?"
+ },
+ "name": {
+  "def": "Name.",
+  "ex": "Mein Name ist Anna, freut mich.",
+  "tr": "My name is Anna, nice to meet you."
+ },
+ "ganzen": {
+  "def": "Whole, entire (inflected form of 'ganz').",
+  "ex": "Ich habe den ganzen Kuchen allein gegessen.",
+  "tr": "I ate the whole cake by myself."
+ },
+ "musik": {
+  "def": "Music.",
+  "ex": "Welche Art von Musik hörst du gerne?",
+  "tr": "What kind of music do you like to listen to?"
+ },
+ "würden": {
+  "def": "Would (subjunctive of 'werden', used to form conditional).",
+  "ex": "Würden Sie mir bitte den Weg zeigen?",
+  "tr": "Would you please show me the way?"
+ },
+ "tür": {
+  "def": "Door.",
+  "ex": "Bitte mach die Tür hinter dir zu.",
+  "tr": "Please close the door behind you."
+ },
+ "verrückt": {
+  "def": "Crazy, insane.",
+  "ex": "Das klingt verrückt, aber es stimmt.",
+  "tr": "That sounds crazy, but it's true."
+ },
+ "solltest": {
+  "def": "Second person singular of 'sollen' (subjunctive), meaning 'you should'.",
+  "ex": "Du solltest heute früher ins Bett gehen.",
+  "tr": "You should go to bed earlier today."
+ },
+ "denken": {
+  "def": "To think.",
+  "ex": "Was denken Sie über dieses Thema?",
+  "tr": "What do you think about this topic?"
+ },
+ "dran": {
+  "def": "Colloquial contraction of 'daran', meaning 'on it' or 'at it'. Also used in 'dran sein' (to be one's turn).",
+  "ex": "Du bist jetzt dran mit Abwaschen.",
+  "tr": "It's your turn to do the dishes now."
+ },
+ "sieh": {
+  "def": "Imperative form of 'sehen', meaning 'look' or 'see'.",
+  "ex": "Sieh mal, wie schön der Sonnenuntergang ist!",
+  "tr": "Look how beautiful the sunset is!"
+ },
+ "lieber": {
+  "def": "Rather, preferably. Comparative form of 'gern'.",
+  "ex": "Ich trinke lieber Tee als Kaffee.",
+  "tr": "I prefer drinking tea over coffee."
+ },
+ "guten": {
+  "def": "Good (inflected accusative masculine form of 'gut').",
+  "ex": "Guten Morgen, wie hast du geschlafen?",
+  "tr": "Good morning, how did you sleep?"
+ },
+ "darauf": {
+  "def": "On it, onto it, for it. Also used in 'darauf warten' (to wait for it).",
+  "ex": "Ich freue mich schon darauf.",
+  "tr": "I'm already looking forward to it."
+ },
+ "stimmt": {
+  "def": "That's right, correct. Third person singular of 'stimmen' (to be correct).",
+  "ex": "Stimmt, das habe ich ganz vergessen.",
+  "tr": "That's right, I completely forgot about that."
+ },
+ "kerl": {
+  "def": "Guy, fellow.",
+  "ex": "Er ist wirklich ein netter Kerl.",
+  "tr": "He's really a nice guy."
+ },
+ "letzte": {
+  "def": "Last, final.",
+  "ex": "Das war das letzte Mal, dass ich das mache.",
+  "tr": "That was the last time I'm doing that."
+ },
+ "job": {
+  "def": "Noun meaning 'job', commonly used in German to refer to employment or a task.",
+  "ex": "Sie hat einen neuen Job in der Stadt gefunden.",
+  "tr": "She found a new job in the city."
+ },
+ "verloren": {
+  "def": "Lost (past participle of 'verlieren').",
+  "ex": "Wir haben das Spiel leider verloren.",
+  "tr": "Unfortunately, we lost the game."
+ },
+ "wurden": {
+  "def": "Past tense plural of 'werden', meaning 'became' or 'were' (passive).",
+  "ex": "Die Gäste wurden herzlich empfangen.",
+  "tr": "The guests were warmly welcomed."
+ },
+ "kenne": {
+  "def": "First person singular of 'kennen', meaning 'I know' (a person/place).",
+  "ex": "Ich kenne einen guten Italiener in der Nähe.",
+  "tr": "I know a good Italian restaurant nearby."
+ },
+ "ahnung": {
+  "def": "Idea, clue. Often used in 'keine Ahnung' (no idea).",
+  "ex": "Ich habe keine Ahnung, wo das ist.",
+  "tr": "I have no idea where that is."
+ },
+ "seiner": {
+  "def": "Genitive/dative feminine of 'sein' (his/its).",
+  "ex": "Er kümmert sich gut um seiner Mutter.",
+  "tr": "He takes good care of his mother."
+ },
+ "grund": {
+  "def": "Reason, ground, basis.",
+  "ex": "Es gibt keinen Grund zur Sorge.",
+  "tr": "There is no reason to worry."
+ },
+ "toll": {
+  "def": "Great, awesome, fantastic.",
+  "ex": "Das Konzert war wirklich toll!",
+  "tr": "The concert was really great!"
+ },
+ "verdammt": {
+  "def": "Damn, damned. Used as an intensifier or exclamation.",
+  "ex": "Das war verdammt knapp!",
+  "tr": "That was really close!"
+ },
+ "bald": {
+  "def": "Soon.",
+  "ex": "Wir sehen uns bald wieder.",
+  "tr": "We'll see each other again soon."
+ },
+ "bereit": {
+  "def": "Ready, prepared.",
+  "ex": "Bist du bereit für den Ausflug?",
+  "tr": "Are you ready for the trip?"
+ },
+ "all": {
+  "def": "All (uninflected form, often used before a determiner).",
+  "ex": "All das gehört der Vergangenheit an.",
+  "tr": "All of that belongs to the past."
+ },
+ "jemanden": {
+  "def": "Someone, somebody (accusative case of 'jemand').",
+  "ex": "Ich muss jemanden fragen, der sich auskennt.",
+  "tr": "I need to ask someone who knows about it."
+ },
+ "hinter": {
+  "def": "Behind, in back of.",
+  "ex": "Der Garten liegt hinter dem Haus.",
+  "tr": "The garden is behind the house."
+ },
+ "hand": {
+  "def": "Hand.",
+  "ex": "Gib mir bitte deine Hand.",
+  "tr": "Please give me your hand."
+ },
+ "darf": {
+  "def": "First/third person singular of 'dürfen', meaning 'may' or 'is allowed to'.",
+  "ex": "Darf ich hier kurz telefonieren?",
+  "tr": "May I make a quick phone call here?"
+ },
+ "frauen": {
+  "def": "Women (plural of 'Frau').",
+  "ex": "Die Frauen in meiner Familie sind sehr stark.",
+  "tr": "The women in my family are very strong."
+ },
+ "idee": {
+  "def": "Idea.",
+  "ex": "Ich habe eine tolle Idee für das Wochenende.",
+  "tr": "I have a great idea for the weekend."
+ },
+ "runter": {
+  "def": "Down (colloquial for 'herunter').",
+  "ex": "Komm bitte runter, das Essen ist fertig.",
+  "tr": "Please come down, the food is ready."
+ },
+ "draußen": {
+  "def": "Outside, outdoors.",
+  "ex": "Es ist heute schön draußen.",
+  "tr": "It's nice outside today."
+ },
+ "lang": {
+  "def": "Long (adjective). Also used after time expressions meaning 'for' (e.g. 'stundenlang').",
+  "ex": "Der Weg zum See ist ziemlich lang.",
+  "tr": "The path to the lake is quite long."
+ },
+ "land": {
+  "def": "Country, land, countryside.",
+  "ex": "In welchem Land bist du geboren?",
+  "tr": "In which country were you born?"
+ },
+ "typ": {
+  "def": "Guy, type, kind.",
+  "ex": "Was für ein Typ ist dein neuer Chef?",
+  "tr": "What kind of person is your new boss?"
+ },
+ "hätten": {
+  "def": "Would have (subjunctive of 'haben').",
+  "ex": "Wir hätten früher losfahren sollen.",
+  "tr": "We should have left earlier."
+ },
+ "egal": {
+  "def": "It doesn't matter, regardless. Used in 'es ist mir egal' (I don't care).",
+  "ex": "Es ist mir egal, was die anderen sagen.",
+  "tr": "I don't care what the others say."
+ },
+ "arbeiten": {
+  "def": "To work.",
+  "ex": "Ich arbeite von zu Hause aus.",
+  "tr": "I work from home."
+ },
+ "spät": {
+  "def": "Late.",
+  "ex": "Es ist schon ziemlich spät geworden.",
+  "tr": "It has gotten quite late already."
+ },
+ "stehen": {
+  "def": "To stand, to be standing.",
+  "ex": "Wir stehen schon lange in der Schlange.",
+  "tr": "We've been standing in line for a long time."
+ },
+ "gekommen": {
+  "def": "Past participle of 'kommen', meaning 'come/arrived'.",
+  "ex": "Schön, dass du gekommen bist.",
+  "tr": "Nice that you came."
+ },
+ "etwa": {
+  "def": "About, approximately, or perhaps (in questions expressing surprise).",
+  "ex": "Es dauert etwa zwei Stunden.",
+  "tr": "It takes about two hours."
+ },
+ "essen": {
+  "def": "To eat, or food/meal (as a noun).",
+  "ex": "Wollen wir zusammen etwas essen?",
+  "tr": "Shall we eat something together?"
+ },
+ "kleine": {
+  "def": "Small, little (inflected form of 'klein').",
+  "ex": "Die kleine Katze schläft auf dem Sofa.",
+  "tr": "The little cat is sleeping on the sofa."
+ },
+ "jeder": {
+  "def": "Every, each, everyone.",
+  "ex": "Das weiß doch jeder hier.",
+  "tr": "Everyone here knows that."
+ },
+ "schwester": {
+  "def": "Sister.",
+  "ex": "Meine Schwester studiert in Wien.",
+  "tr": "My sister studies in Vienna."
+ },
+ "wasser": {
+  "def": "Water.",
+  "ex": "Kann ich bitte ein Glas Wasser haben?",
+  "tr": "Can I please have a glass of water?"
+ },
+ "spielen": {
+  "def": "Verb meaning 'to play' (a game, instrument, or role).",
+  "ex": "Die Kinder spielen jeden Tag im Park.",
+  "tr": "The children play in the park every day."
+ },
+ "geschichte": {
+  "def": "Noun meaning 'story' or 'history'.",
+  "ex": "Erzähl mir bitte die ganze Geschichte.",
+  "tr": "Please tell me the whole story."
+ },
+ "seinem": {
+  "def": "Possessive pronoun meaning 'his' or 'its' (dative form).",
+  "ex": "Er spricht oft mit seinem Bruder.",
+  "tr": "He often talks with his brother."
+ },
+ "liegt": {
+  "def": "Third-person singular of 'liegen', meaning 'lies' or 'is located'.",
+  "ex": "Das Buch liegt auf dem Tisch.",
+  "tr": "The book is lying on the table."
+ },
+ "seite": {
+  "def": "Noun meaning 'side' or 'page'.",
+  "ex": "Öffne bitte das Buch auf Seite zwanzig.",
+  "tr": "Please open the book to page twenty."
+ },
+ "wenig": {
+  "def": "Adjective or adverb meaning 'little' or 'few'.",
+  "ex": "Wir haben nur noch wenig Zeit.",
+  "tr": "We only have a little time left."
+ },
+ "ruhig": {
+  "def": "Adjective meaning 'quiet', 'calm', or 'peaceful'.",
+  "ex": "Die Straße ist heute sehr ruhig.",
+  "tr": "The street is very quiet today."
+ },
+ "frage": {
+  "def": "Noun meaning 'question', or first-person singular of 'fragen' (to ask).",
+  "ex": "Ich habe eine wichtige Frage an dich.",
+  "tr": "I have an important question for you."
+ },
+ "meinst": {
+  "def": "Second-person singular of 'meinen', meaning 'you mean' or 'you think'.",
+  "ex": "Was meinst du damit genau?",
+  "tr": "What exactly do you mean by that?"
+ },
+ "überhaupt": {
+  "def": "Adverb meaning 'at all' or 'in general'.",
+  "ex": "Hast du überhaupt zugehört?",
+  "tr": "Were you listening at all?"
+ },
+ "fahren": {
+  "def": "Verb meaning 'to drive' or 'to travel (by vehicle)'.",
+  "ex": "Wir fahren morgen mit dem Zug nach Berlin.",
+  "tr": "We are traveling to Berlin by train tomorrow."
+ },
+ "ruhe": {
+  "def": "Noun meaning 'quiet', 'peace', or 'calm'.",
+  "ex": "Ich brauche jetzt etwas Ruhe.",
+  "tr": "I need some peace and quiet now."
+ },
+ "echt": {
+  "def": "Adjective or adverb meaning 'real', 'genuine', or colloquially 'really'.",
+  "ex": "Das war echt eine tolle Überraschung.",
+  "tr": "That was really a great surprise."
+ },
+ "versucht": {
+  "def": "Past participle of 'versuchen', meaning 'tried' or 'attempted'.",
+  "ex": "Ich habe versucht, dich anzurufen.",
+  "tr": "I tried to call you."
+ },
+ "tochter": {
+  "def": "Noun meaning 'daughter'.",
+  "ex": "Meine Tochter geht in die dritte Klasse.",
+  "tr": "My daughter is in third grade."
+ },
+ "ging": {
+  "def": "Past tense of 'gehen', meaning 'went'.",
+  "ex": "Er ging langsam durch den Park.",
+  "tr": "He walked slowly through the park."
+ },
+ "jahr": {
+  "def": "Noun meaning 'year'.",
+  "ex": "Letztes Jahr waren wir in Italien.",
+  "tr": "Last year we were in Italy."
+ },
+ "braucht": {
+  "def": "Third-person singular of 'brauchen', meaning 'needs'.",
+  "ex": "Sie braucht noch ein paar Minuten.",
+  "tr": "She needs a few more minutes."
+ },
+ "fast": {
+  "def": "Adverb meaning 'almost' or 'nearly'.",
+  "ex": "Wir sind fast fertig mit der Arbeit.",
+  "tr": "We are almost done with the work."
+ },
+ "neue": {
+  "def": "Adjective meaning 'new' (inflected form).",
+  "ex": "Die neue Wohnung ist wirklich schön.",
+  "tr": "The new apartment is really nice."
+ },
+ "ziemlich": {
+  "def": "Adverb meaning 'quite', 'fairly', or 'pretty'.",
+  "ex": "Das Wetter ist heute ziemlich kalt.",
+  "tr": "The weather is pretty cold today."
+ },
+ "anders": {
+  "def": "Adverb or adjective meaning 'different' or 'differently'.",
+  "ex": "Hier machen wir das etwas anders.",
+  "tr": "Here we do that a bit differently."
+ },
+ "siehst": {
+  "def": "Second-person singular of 'sehen', meaning 'you see'.",
+  "ex": "Siehst du das Schild dort drüben?",
+  "tr": "Do you see the sign over there?"
+ },
+ "polizei": {
+  "def": "Noun meaning 'police'.",
+  "ex": "Jemand hat die Polizei gerufen.",
+  "tr": "Someone called the police."
+ },
+ "stunden": {
+  "def": "Plural noun meaning 'hours'.",
+  "ex": "Wir haben drei Stunden lang gewartet.",
+  "tr": "We waited for three hours."
+ },
+ "musste": {
+  "def": "Past tense of 'müssen', meaning 'had to'.",
+  "ex": "Ich musste gestern lange arbeiten.",
+  "tr": "I had to work late yesterday."
+ },
+ "spiel": {
+  "def": "Noun meaning 'game' or 'play'.",
+  "ex": "Das Spiel fängt um acht Uhr an.",
+  "tr": "The game starts at eight o'clock."
+ },
+ "gewesen": {
+  "def": "Past participle of 'sein', meaning 'been'.",
+  "ex": "Bist du schon einmal in Japan gewesen?",
+  "tr": "Have you ever been to Japan?"
+ },
+ "gerne": {
+  "def": "Adverb meaning 'gladly' or 'with pleasure'; used to express liking something.",
+  "ex": "Ich trinke gerne Kaffee am Morgen.",
+  "tr": "I like to drink coffee in the morning."
+ },
+ "finde": {
+  "def": "First-person singular of 'finden', meaning 'I find' or 'I think'.",
+  "ex": "Ich finde den Film wirklich interessant.",
+  "tr": "I find the movie really interesting."
+ },
+ "erzählt": {
+  "def": "Past participle or third-person singular of 'erzählen', meaning 'told' or 'tells'.",
+  "ex": "Er hat mir eine lustige Geschichte erzählt.",
+  "tr": "He told me a funny story."
+ },
+ "tod": {
+  "def": "Noun meaning 'death'.",
+  "ex": "Der Tod seines Vaters war ein Schock.",
+  "tr": "His father's death was a shock."
+ },
+ "ort": {
+  "def": "Noun meaning 'place' or 'location'.",
+  "ex": "Das ist ein sehr schöner Ort.",
+  "tr": "This is a very beautiful place."
+ },
+ "chance": {
+  "def": "Noun meaning 'chance' or 'opportunity'.",
+  "ex": "Gib mir noch eine letzte Chance.",
+  "tr": "Give me one last chance."
+ },
+ "bedeutet": {
+  "def": "Third-person singular of 'bedeuten', meaning 'means' or 'signifies'.",
+  "ex": "Was bedeutet dieses Wort auf Englisch?",
+  "tr": "What does this word mean in English?"
+ },
+ "sagst": {
+  "def": "Second-person singular of 'sagen', meaning 'you say'.",
+  "ex": "Warum sagst du das erst jetzt?",
+  "tr": "Why are you only saying that now?"
+ },
+ "fragen": {
+  "def": "Verb meaning 'to ask', or plural noun meaning 'questions'.",
+  "ex": "Darf ich dich etwas fragen?",
+  "tr": "May I ask you something?"
+ },
+ "letzten": {
+  "def": "Adjective meaning 'last' or 'most recent' (inflected form).",
+  "ex": "In den letzten Tagen hat es viel geregnet.",
+  "tr": "It has rained a lot in the last few days."
+ },
+ "sogar": {
+  "def": "Adverb meaning 'even' (emphasizing something surprising).",
+  "ex": "Er hat sogar den Chef überzeugt.",
+  "tr": "He even convinced the boss."
+ },
+ "ersten": {
+  "def": "Adjective meaning 'first' (inflected form).",
+  "ex": "Am ersten Tag war alles noch neu.",
+  "tr": "On the first day, everything was still new."
+ },
+ "sachen": {
+  "def": "Plural noun meaning 'things' or 'stuff'.",
+  "ex": "Pack bitte deine Sachen zusammen.",
+  "tr": "Please pack your things."
+ },
+ "wahrheit": {
+  "def": "Noun meaning 'truth'.",
+  "ex": "Sag mir bitte die Wahrheit.",
+  "tr": "Please tell me the truth."
+ },
+ "einzige": {
+  "def": "Adjective meaning 'only' or 'sole'.",
+  "ex": "Du bist die Einzige, der ich vertraue.",
+  "tr": "You are the only one I trust."
+ },
+ "kurz": {
+  "def": "Adjective or adverb meaning 'short' or 'briefly'.",
+  "ex": "Kann ich dich kurz sprechen?",
+  "tr": "Can I speak to you briefly?"
+ },
+ "denen": {
+  "def": "Relative or demonstrative pronoun meaning 'whom' or 'those' (dative plural).",
+  "ex": "Die Leute, mit denen ich arbeite, sind nett.",
+  "tr": "The people I work with are nice."
+ },
+ "spaß": {
+  "def": "Noun meaning 'fun'.",
+  "ex": "Das Spiel hat uns viel Spaß gemacht.",
+  "tr": "The game was a lot of fun for us."
+ },
+ "oben": {
+  "def": "Adverb meaning 'above', 'up', or 'upstairs'.",
+  "ex": "Die Kinder spielen oben im Zimmer.",
+  "tr": "The children are playing upstairs in the room."
+ },
+ "mama": {
+  "def": "Noun meaning 'mom' or 'mama'.",
+  "ex": "Mama, wann gibt es Abendessen?",
+  "tr": "Mom, when is dinner?"
+ },
+ "schwer": {
+  "def": "Adjective meaning 'heavy', 'hard', or 'difficult'.",
+  "ex": "Die Prüfung war wirklich sehr schwer.",
+  "tr": "The exam was really very difficult."
+ },
+ "schule": {
+  "def": "Noun meaning 'school'.",
+  "ex": "Die Schule beginnt um acht Uhr.",
+  "tr": "School starts at eight o'clock."
+ },
+ "je": {
+  "def": "Adverb meaning 'ever' or 'each'.",
+  "ex": "Das ist das Beste, was ich je gesehen habe.",
+  "tr": "That is the best thing I have ever seen."
+ },
+ "eben": {
+  "def": "Adverb meaning 'just (now)', 'simply', or 'exactly'.",
+  "ex": "Das ist eben so, da kann man nichts machen.",
+  "tr": "That's just how it is; nothing can be done."
+ },
+ "gesicht": {
+  "def": "Noun meaning 'face'.",
+  "ex": "Ich sehe es an deinem Gesicht.",
+  "tr": "I can see it on your face."
+ },
+ "bestimmt": {
+  "def": "Adverb meaning 'certainly', 'definitely', or adjective meaning 'specific'.",
+  "ex": "Sie kommt bestimmt noch heute Abend.",
+  "tr": "She will definitely come this evening."
+ },
+ "treffen": {
+  "def": "Verb meaning 'to meet' or 'to hit'.",
+  "ex": "Wir treffen uns morgen um drei.",
+  "tr": "We are meeting tomorrow at three."
+ },
+ "niemand": {
+  "def": "Pronoun meaning 'nobody' or 'no one'.",
+  "ex": "Niemand hat auf meine Nachricht geantwortet.",
+  "tr": "Nobody replied to my message."
+ },
+ "woche": {
+  "def": "Noun meaning 'week'.",
+  "ex": "Nächste Woche habe ich Urlaub.",
+  "tr": "Next week I have vacation."
+ },
+ "entschuldigung": {
+  "def": "Noun meaning 'apology' or 'excuse'; commonly used to say 'excuse me' or 'sorry'.",
+  "ex": "Entschuldigung, können Sie mir helfen?",
+  "tr": "Excuse me, can you help me?"
+ },
+ "sorgen": {
+  "def": "Verb meaning 'to worry' or 'to take care of'; also plural noun meaning 'worries'.",
+  "ex": "Du musst dir keine Sorgen machen.",
+  "tr": "You don't need to worry."
+ },
+ "schlecht": {
+  "def": "Adjective meaning 'bad' or 'poor'.",
+  "ex": "Das Wetter ist heute wirklich schlecht.",
+  "tr": "The weather is really bad today."
+ },
+ "große": {
+  "def": "Adjective meaning 'big', 'large', or 'great' (inflected form).",
+  "ex": "Das ist eine große Überraschung für uns.",
+  "tr": "That is a big surprise for us."
+ },
+ "getötet": {
+  "def": "Past participle of 'töten', meaning 'killed'.",
+  "ex": "Der Sturm hat viele Bäume getötet.",
+  "tr": "The storm killed many trees."
+ },
+ "verstehen": {
+  "def": "Verb meaning 'to understand'.",
+  "ex": "Ich kann dich sehr gut verstehen.",
+  "tr": "I can understand you very well."
+ },
+ "hoffe": {
+  "def": "First-person singular of 'hoffen', meaning 'I hope'.",
+  "ex": "Ich hoffe, du hattest einen schönen Tag.",
+  "tr": "I hope you had a nice day."
+ },
+ "zimmer": {
+  "def": "Noun meaning 'room'.",
+  "ex": "Das Zimmer ist hell und gemütlich.",
+  "tr": "The room is bright and cozy."
+ },
+ "hoch": {
+  "def": "Adjective or adverb meaning 'high' or 'tall'.",
+  "ex": "Der Berg ist über dreitausend Meter hoch.",
+  "tr": "The mountain is over three thousand meters high."
+ },
+ "unserer": {
+  "def": "Possessive pronoun meaning 'our' (genitive or dative feminine form).",
+  "ex": "In unserer Stadt gibt es ein neues Museum.",
+  "tr": "There is a new museum in our city."
+ },
+ "tage": {
+  "def": "Plural noun meaning 'days'.",
+  "ex": "In ein paar Tagen beginnt der Frühling.",
+  "tr": "In a few days, spring begins."
+ },
+ "teil": {
+  "def": "Noun meaning 'part' or 'portion'.",
+  "ex": "Das ist ein wichtiger Teil des Plans.",
+  "tr": "That is an important part of the plan."
+ },
+ "wann": {
+  "def": "Interrogative adverb meaning 'when'.",
+  "ex": "Wann kommst du heute nach Hause?",
+  "tr": "When are you coming home today?"
+ },
+ "suchen": {
+  "def": "Verb meaning 'to search' or 'to look for'.",
+  "ex": "Wir suchen seit einer Stunde den Schlüssel.",
+  "tr": "We have been looking for the key for an hour."
+ },
+ "verlassen": {
+  "def": "Verb meaning 'to leave' or 'to abandon'.",
+  "ex": "Er hat das Haus heute früh verlassen.",
+  "tr": "He left the house early today."
+ },
+ "zeigen": {
+  "def": "Verb meaning 'to show' or 'to point'.",
+  "ex": "Kannst du mir den Weg zeigen?",
+  "tr": "Can you show me the way?"
+ },
+ "wollten": {
+  "def": "Past tense plural of 'wollen', meaning 'wanted'.",
+  "ex": "Wir wollten eigentlich ins Kino gehen.",
+  "tr": "We actually wanted to go to the movies."
+ },
+ "lässt": {
+  "def": "Third-person singular of 'lassen', meaning 'lets' or 'leaves'.",
+  "ex": "Er lässt mich nie ausreden.",
+  "tr": "He never lets me finish speaking."
+ },
+ "wort": {
+  "def": "Noun meaning 'word'.",
+  "ex": "Ich verstehe dieses Wort nicht.",
+  "tr": "I don't understand this word."
+ },
+ "eins": {
+  "def": "Numeral meaning 'one'; also used as pronoun meaning 'one (thing)'.",
+  "ex": "Eins muss ich dir noch sagen.",
+  "tr": "There is one more thing I have to tell you."
+ },
+ "zwischen": {
+  "def": "Preposition meaning 'between' or 'among'.",
+  "ex": "Der Laden ist zwischen der Bank und der Apotheke.",
+  "tr": "The shop is between the bank and the pharmacy."
+ },
+ "woher": {
+  "def": "Interrogative adverb meaning 'from where' or 'where from'.",
+  "ex": "Woher kommst du eigentlich?",
+  "tr": "Where are you from, actually?"
+ },
+ "schatz": {
+  "def": "Noun meaning 'treasure' or a term of endearment ('darling', 'sweetheart').",
+  "ex": "Guten Morgen, mein Schatz!",
+  "tr": "Good morning, my darling!"
+ },
+ "versuchen": {
+  "def": "Verb meaning 'to try' or 'to attempt'.",
+  "ex": "Wir sollten es noch einmal versuchen.",
+  "tr": "We should try it one more time."
+ },
+ "nett": {
+  "def": "Adjective meaning 'nice' or 'kind'.",
+  "ex": "Deine Nachbarn sind wirklich sehr nett.",
+  "tr": "Your neighbors are really very nice."
+ },
+ "kriegen": {
+  "def": "Colloquial verb meaning 'to get' or 'to receive'.",
+  "ex": "Wir kriegen morgen Besuch von Freunden.",
+  "tr": "We are getting visitors from friends tomorrow."
+ },
+ "kleinen": {
+  "def": "Adjective meaning 'small' or 'little' (inflected form).",
+  "ex": "Ich spiele gern mit den kleinen Kätzchen.",
+  "tr": "I like playing with the little kittens."
+ },
+ "erste": {
+  "def": "Adjective meaning 'first'.",
+  "ex": "Das ist mein erstes Mal in dieser Stadt.",
+  "tr": "This is my first time in this city."
+ },
+ "läuft": {
+  "def": "Third-person singular of 'laufen', meaning 'runs' or 'is going/working'.",
+  "ex": "Alles läuft nach Plan.",
+  "tr": "Everything is going according to plan."
+ },
+ "kommst": {
+  "def": "Second-person singular of 'kommen', meaning 'you come'.",
+  "ex": "Wann kommst du zur Party?",
+  "tr": "When are you coming to the party?"
+ },
+ "freundin": {
+  "def": "Noun meaning 'girlfriend' or 'female friend'.",
+  "ex": "Meine Freundin kommt aus München.",
+  "tr": "My girlfriend is from Munich."
+ },
+ "mensch": {
+  "def": "Noun meaning 'person', 'human being'; also an exclamation.",
+  "ex": "Jeder Mensch verdient Respekt.",
+  "tr": "Every person deserves respect."
+ },
+ "beiden": {
+  "def": "Pronoun or adjective meaning 'both'.",
+  "ex": "Wir haben beiden Kindern ein Geschenk gekauft.",
+  "tr": "We bought a gift for both children."
+ },
+ "ding": {
+  "def": "Noun meaning 'thing'.",
+  "ex": "Was ist das für ein komisches Ding?",
+  "tr": "What kind of strange thing is that?"
+ },
+ "niemals": {
+  "def": "Adverb meaning 'never' (emphatic).",
+  "ex": "Ich würde so etwas niemals tun.",
+  "tr": "I would never do something like that."
+ },
+ "endlich": {
+  "def": "Adverb meaning 'finally' or 'at last'.",
+  "ex": "Endlich ist der Sommer da!",
+  "tr": "Finally, summer is here!"
+ },
+ "nimm": {
+  "def": "Imperative form of 'nehmen', meaning 'take'.",
+  "ex": "Nimm dir ruhig noch ein Stück Kuchen.",
+  "tr": "Go ahead and take another piece of cake."
+ },
+ "gehst": {
+  "def": "Second-person singular of 'gehen', meaning 'you go'.",
+  "ex": "Gehst du heute Abend noch aus?",
+  "tr": "Are you going out this evening?"
+ },
+ "denkst": {
+  "def": "Second-person singular of 'denken', meaning 'you think'.",
+  "ex": "Was denkst du über diesen Vorschlag?",
+  "tr": "What do you think about this suggestion?"
+ },
+ "herz": {
+  "def": "Noun meaning 'heart'.",
+  "ex": "Er hat ein gutes Herz.",
+  "tr": "He has a good heart."
+ },
+ "waffe": {
+  "def": "Noun meaning 'weapon'.",
+  "ex": "Die Polizei hat die Waffe sichergestellt.",
+  "tr": "The police secured the weapon."
+ },
+ "tust": {
+  "def": "Second-person singular of 'tun', meaning 'you do'.",
+  "ex": "Warum tust du so, als wäre nichts passiert?",
+  "tr": "Why are you acting as if nothing happened?"
+ },
+ "dollar": {
+  "def": "Noun meaning 'dollar' (currency).",
+  "ex": "Das kostet ungefähr zwanzig Dollar.",
+  "tr": "That costs about twenty dollars."
+ },
+ "nehme": {
+  "def": "First-person singular of 'nehmen', meaning 'I take'.",
+  "ex": "Ich nehme den Kaffee mit Milch.",
+  "tr": "I take the coffee with milk."
+ },
+ "schau": {
+  "def": "Imperative of 'schauen', meaning 'look'.",
+  "ex": "Schau mal, wie schön der Sonnenuntergang ist!",
+  "tr": "Look how beautiful the sunset is!"
+ },
+ "holen": {
+  "def": "Verb meaning 'to fetch', 'to get', or 'to pick up'.",
+  "ex": "Ich muss noch die Kinder von der Schule holen.",
+  "tr": "I still have to pick up the children from school."
+ },
+ "oft": {
+  "def": "Adverb meaning 'often'.",
+  "ex": "Wir gehen oft zusammen spazieren.",
+  "tr": "We often go for walks together."
+ },
+ "drauf": {
+  "def": "Colloquial contraction of 'darauf', meaning 'on it' or 'on top of it'.",
+  "ex": "Ich freue mich schon drauf.",
+  "tr": "I'm already looking forward to it."
+ },
+ "anderes": {
+  "def": "Pronoun or adjective meaning 'other' or 'something else' (neuter form).",
+  "ex": "Hast du vielleicht etwas anderes im Sinn?",
+  "tr": "Do you perhaps have something else in mind?"
+ },
+ "unten": {
+  "def": "Adverb meaning 'below', 'down', or 'downstairs'.",
+  "ex": "Wir warten unten in der Lobby.",
+  "tr": "We are waiting downstairs in the lobby."
+ },
+ "wagen": {
+  "def": "Noun meaning 'car', 'vehicle', or 'wagon'; also a verb meaning 'to dare'.",
+  "ex": "Der Wagen steht direkt vor dem Haus.",
+  "tr": "The car is parked right in front of the house."
+ },
+ "wichtig": {
+  "def": "Adjective meaning 'important'.",
+  "ex": "Das ist eine sehr wichtige Entscheidung.",
+  "tr": "That is a very important decision."
+ },
+ "hättest": {
+  "def": "Subjunctive form of 'haben', meaning 'you would have' or 'you had' (conditional).",
+  "ex": "Du hättest mich vorher fragen sollen.",
+  "tr": "You should have asked me beforehand."
+ },
+ "allen": {
+  "def": "Pronoun or adjective meaning 'all' or 'everyone' (dative plural).",
+  "ex": "Ich wünsche allen ein schönes Wochenende.",
+  "tr": "I wish everyone a nice weekend."
+ },
+ "ihrer": {
+  "def": "Possessive pronoun meaning 'her', 'their', or 'your (formal)' (genitive/dative form).",
+  "ex": "Sie ist mit ihrer Schwester verreist.",
+  "tr": "She went on a trip with her sister."
+ },
+ "gedacht": {
+  "def": "Past participle of 'denken', meaning 'thought'.",
+  "ex": "Ich hätte nie gedacht, dass es so einfach ist.",
+  "tr": "I never would have thought it was so easy."
+ },
+ "nummer": {
+  "def": "Noun meaning 'number'.",
+  "ex": "Kannst du mir deine Nummer geben?",
+  "tr": "Can you give me your number?"
+ },
+ "würdest": {
+  "def": "Subjunctive form of 'werden', meaning 'you would'.",
+  "ex": "Würdest du mir bitte das Salz reichen?",
+  "tr": "Would you please pass me the salt?"
+ },
+ "erzählen": {
+  "def": "Verb meaning 'to tell' or 'to narrate'.",
+  "ex": "Kannst du mir davon erzählen?",
+  "tr": "Can you tell me about it?"
+ },
+ "bleibt": {
+  "def": "Third-person singular of 'bleiben', meaning 'stays' or 'remains'.",
+  "ex": "Das Wetter bleibt die ganze Woche warm.",
+  "tr": "The weather stays warm the whole week."
+ },
+ "hände": {
+  "def": "Plural noun meaning 'hands'.",
+  "ex": "Bitte wasch dir die Hände vor dem Essen.",
+  "tr": "Please wash your hands before eating."
+ },
+ "blut": {
+  "def": "Noun meaning 'blood'.",
+  "ex": "Der Arzt hat mir Blut abgenommen.",
+  "tr": "The doctor took my blood."
+ },
+ "bloß": {
+  "def": "Adverb meaning 'just', 'merely', or 'only'; used for emphasis.",
+  "ex": "Wo ist bloß mein Schlüssel geblieben?",
+  "tr": "Where on earth did my key go?"
+ },
+ "bringt": {
+  "def": "Third-person singular of 'bringen', meaning 'brings'.",
+  "ex": "Er bringt immer gute Laune mit.",
+  "tr": "He always brings good cheer with him."
+ },
+ "bett": {
+  "def": "Noun meaning 'bed'.",
+  "ex": "Ich gehe jetzt ins Bett.",
+  "tr": "I'm going to bed now."
+ },
+ "eltern": {
+  "def": "Plural noun meaning 'parents'.",
+  "ex": "Meine Eltern kommen nächste Woche zu Besuch.",
+  "tr": "My parents are coming to visit next week."
+ },
+ "gefällt": {
+  "def": "Third-person singular of 'gefallen', meaning 'pleases' or 'is liked'.",
+  "ex": "Das Kleid gefällt mir wirklich gut.",
+  "tr": "I really like the dress."
+ },
+ "schuld": {
+  "def": "Noun meaning 'guilt' or 'fault'; adjective meaning 'to blame'.",
+  "ex": "Wer ist daran schuld?",
+  "tr": "Who is to blame for that?"
+ },
+ "eure": {
+  "def": "Possessive pronoun meaning 'your' (informal plural).",
+  "ex": "Sind das eure Taschen dort drüben?",
+  "tr": "Are those your bags over there?"
+ },
+ "plan": {
+  "def": "Noun meaning 'plan'.",
+  "ex": "Hast du schon einen Plan für das Wochenende?",
+  "tr": "Do you already have a plan for the weekend?"
+ },
+ "krieg": {
+  "def": "Noun meaning 'war'.",
+  "ex": "Nach dem Krieg wurde die Stadt wieder aufgebaut.",
+  "tr": "After the war, the city was rebuilt."
+ },
+ "neuen": {
+  "def": "Adjective meaning 'new' (inflected form, accusative/dative).",
+  "ex": "Ich freue mich auf den neuen Job.",
+  "tr": "I'm looking forward to the new job."
+ },
+ "retten": {
+  "def": "Verb meaning 'to save' or 'to rescue'.",
+  "ex": "Die Feuerwehr konnte alle Bewohner retten.",
+  "tr": "The fire department was able to rescue all residents."
+ },
+ "guter": {
+  "def": "Adjective meaning 'good' (masculine nominative inflected form).",
+  "ex": "Das war ein wirklich guter Vorschlag.",
+  "tr": "That was a really good suggestion."
+ },
+ "während": {
+  "def": "Conjunction or preposition meaning 'during' or 'while'.",
+  "ex": "Während des Essens reden wir über den Urlaub.",
+  "tr": "During the meal we talk about the vacation."
+ },
+ "ihrem": {
+  "def": "Possessive pronoun meaning 'her', 'their', or 'your (formal)' (dative form).",
+  "ex": "Sie hat mit ihrem Mann darüber gesprochen.",
+  "tr": "She talked about it with her husband."
+ },
+ "wären": {
+  "def": "Subjunctive form of 'sein', meaning 'would be' or 'were'.",
+  "ex": "Das wären dann fünfzig Euro insgesamt.",
+  "tr": "That would be fifty euros in total."
+ },
+ "fehler": {
+  "def": "Noun meaning 'mistake' or 'error'.",
+  "ex": "Jeder macht mal einen Fehler.",
+  "tr": "Everyone makes a mistake sometimes."
+ },
+ "scheint": {
+  "def": "Third-person singular of 'scheinen', meaning 'seems' or 'shines'.",
+  "ex": "Die Sonne scheint heute den ganzen Tag.",
+  "tr": "The sun is shining all day today."
+ },
+ "lasst": {
+  "def": "Imperative plural or second-person plural of 'lassen', meaning 'let' or 'leave'.",
+  "ex": "Lasst uns morgen zusammen frühstücken.",
+  "tr": "Let's have breakfast together tomorrow."
+ },
+ "gegeben": {
+  "def": "Past participle of 'geben', meaning 'given'.",
+  "ex": "Sie hat mir das Buch gegeben.",
+  "tr": "She gave me the book."
+ },
+ "glücklich": {
+  "def": "Adjective meaning 'happy' or 'fortunate'.",
+  "ex": "Ich bin so glücklich, dich zu sehen.",
+  "tr": "I am so happy to see you."
+ },
+ "alt": {
+  "def": "Adjective meaning 'old'.",
+  "ex": "Das Gebäude ist über zweihundert Jahre alt.",
+  "tr": "The building is over two hundred years old."
+ },
+ "platz": {
+  "def": "Noun meaning 'place', 'space', 'square', or 'seat'.",
+  "ex": "Ist hier noch ein Platz frei?",
+  "tr": "Is there still a free seat here?"
+ },
+ "darum": {
+  "def": "Adverb meaning 'therefore', 'that's why', or 'about it'.",
+  "ex": "Ich war müde, darum bin ich früh gegangen.",
+  "tr": "I was tired, that's why I left early."
+ },
+ "vielen": {
+  "def": "Adjective meaning 'many' (dative plural); also used in 'vielen Dank' (many thanks).",
+  "ex": "Vielen Dank für deine Hilfe.",
+  "tr": "Many thanks for your help."
+ },
+ "falsch": {
+  "def": "Adjective meaning 'wrong', 'false', or 'incorrect'.",
+  "ex": "Das war leider die falsche Antwort.",
+  "tr": "That was unfortunately the wrong answer."
+ },
+ "unseren": {
+  "def": "Possessive pronoun meaning 'our' (accusative masculine or dative plural form).",
+  "ex": "Wir lieben unseren kleinen Garten.",
+  "tr": "We love our little garden."
+ },
+ "schlafen": {
+  "def": "Verb meaning 'to sleep'.",
+  "ex": "Die Kinder schlafen schon seit einer Stunde.",
+  "tr": "The children have been sleeping for an hour."
+ },
+ "nächsten": {
+  "def": "Adjective meaning 'next' (inflected form).",
+  "ex": "Wir sehen uns am nächsten Montag.",
+  "tr": "We'll see each other next Monday."
+ },
+ "fünf": {
+  "def": "Numeral meaning 'five'.",
+  "ex": "In fünf Minuten geht der Zug.",
+  "tr": "The train leaves in five minutes."
+ },
+ "frei": {
+  "def": "Adjective meaning 'free', 'available', or 'off (from work)'.",
+  "ex": "Am Freitag habe ich frei.",
+  "tr": "I'm off on Friday."
+ },
+ "sorge": {
+  "def": "Noun meaning 'worry' or 'concern'; also first-person singular of 'sorgen'.",
+  "ex": "Keine Sorge, das wird schon klappen.",
+  "tr": "No worries, it will work out."
+ },
+ "fest": {
+  "def": "Adjective meaning 'firm', 'solid', or 'fixed'; also a noun meaning 'festival' or 'party'.",
+  "ex": "Halt dich gut fest, es wird kurvig.",
+  "tr": "Hold on tight, it's going to be curvy."
+ },
+ "bereits": {
+  "def": "Adverb meaning 'already'.",
+  "ex": "Ich habe die Aufgabe bereits erledigt.",
+  "tr": "I have already completed the task."
+ },
+ "alleine": {
+  "def": "Adverb meaning 'alone' or 'by oneself'.",
+  "ex": "Sie wohnt seit einem Jahr alleine.",
+  "tr": "She has been living alone for a year."
+ },
+ "möglich": {
+  "def": "Adjective meaning 'possible'.",
+  "ex": "Ist es möglich, den Termin zu verschieben?",
+  "tr": "Is it possible to reschedule the appointment?"
+ },
+ "irgendwie": {
+  "def": "Adverb meaning 'somehow' or 'in some way'.",
+  "ex": "Das kommt mir irgendwie bekannt vor.",
+  "tr": "That seems somehow familiar to me."
+ },
+ "papa": {
+  "def": "Noun meaning 'dad' or 'papa'.",
+  "ex": "Papa bringt uns heute zur Schule.",
+  "tr": "Dad is taking us to school today."
+ },
+ "lernen": {
+  "def": "Verb meaning 'to learn' or 'to study'.",
+  "ex": "Ich möchte gerne Spanisch lernen.",
+  "tr": "I would like to learn Spanish."
+ },
+ "gestern": {
+  "def": "Adverb meaning 'yesterday'.",
+  "ex": "Gestern war das Wetter viel besser.",
+  "tr": "Yesterday the weather was much better."
+ },
+ "hierher": {
+  "def": "Adverb meaning 'here' (indicating motion toward this place).",
+  "ex": "Komm bitte schnell hierher.",
+  "tr": "Please come here quickly."
+ },
+ "schiff": {
+  "def": "Noun meaning 'ship' or 'boat'.",
+  "ex": "Das Schiff fährt morgen früh ab.",
+  "tr": "The ship departs tomorrow morning."
+ },
+ "vier": {
+  "def": "Numeral meaning 'four'.",
+  "ex": "Wir sind zu viert zum Abendessen.",
+  "tr": "There are four of us for dinner."
+ },
+ "irgendwas": {
+  "def": "Colloquial pronoun meaning 'something' or 'anything'.",
+  "ex": "Stimmt irgendwas nicht mit dir?",
+  "tr": "Is something wrong with you?"
+ },
+ "menge": {
+  "def": "Noun meaning 'amount', 'quantity', or 'crowd'.",
+  "ex": "Es gibt eine Menge zu tun heute.",
+  "tr": "There is a lot to do today."
+ },
+ "keiner": {
+  "def": "Pronoun meaning 'no one', 'none', or 'nobody'.",
+  "ex": "Keiner von uns hatte eine Ahnung.",
+  "tr": "None of us had a clue."
+ },
+ "brauchst": {
+  "def": "Second-person singular of 'brauchen', meaning 'you need'.",
+  "ex": "Du brauchst dir keine Sorgen zu machen.",
+  "tr": "You don't need to worry."
+ },
+ "typen": {
+  "def": "Plural noun meaning 'guys', 'types', or 'characters' (colloquial).",
+  "ex": "Wer sind diese beiden Typen dort drüben?",
+  "tr": "Who are those two guys over there?"
+ },
+ "stunde": {
+  "def": "Noun meaning 'hour' or 'lesson'.",
+  "ex": "Die Besprechung dauert ungefähr eine Stunde.",
+  "tr": "The meeting lasts about an hour."
+ },
+ "szene": {
+  "def": "Noun meaning 'scene' (in a film, play, or situation).",
+  "ex": "Diese Szene im Film war sehr bewegend.",
+  "tr": "This scene in the movie was very moving."
+ },
+ "hölle": {
+  "def": "Noun meaning 'hell'.",
+  "ex": "Die Hitze dort war die reinste Hölle.",
+  "tr": "The heat there was absolute hell."
+ },
+ "einige": {
+  "def": "Pronoun or adjective meaning 'some', 'several', or 'a few'.",
+  "ex": "Einige Gäste sind schon angekommen.",
+  "tr": "Some guests have already arrived."
+ },
+ "deshalb": {
+  "def": "Adverb meaning 'therefore' or 'that's why'.",
+  "ex": "Es regnet, deshalb bleiben wir zu Hause.",
+  "tr": "It's raining, that's why we're staying home."
+ },
+ "geworden": {
+  "def": "Past participle of 'werden', meaning 'become'.",
+  "ex": "Es ist spät geworden, lass uns gehen.",
+  "tr": "It has gotten late; let's go."
+ },
+ "telefon": {
+  "def": "Noun meaning 'telephone' or 'phone'.",
+  "ex": "Das Telefon klingelt schon wieder.",
+  "tr": "The phone is ringing again."
+ },
+ "feuer": {
+  "def": "Noun meaning 'fire'.",
+  "ex": "Die Feuerwehr hat das Feuer schnell gelöscht.",
+  "tr": "The fire department put out the fire quickly."
+ },
+ "alter": {
+  "def": "Noun meaning 'age'; also an adjective meaning 'old' (inflected); colloquially an interjection like 'dude'.",
+  "ex": "In deinem Alter war ich genauso.",
+  "tr": "At your age, I was exactly the same."
+ },
+ "captain": {
+  "def": "Noun meaning 'captain' (borrowed from English, used in certain contexts).",
+  "ex": "Der Captain gab den Befehl zum Ablegen.",
+  "tr": "The captain gave the order to cast off."
+ },
+ "probleme": {
+  "def": "Plural noun meaning 'problems'.",
+  "ex": "Wir müssen diese Probleme gemeinsam lösen.",
+  "tr": "We need to solve these problems together."
+ },
+ "verstanden": {
+  "def": "Past participle of 'verstehen', meaning 'understood'.",
+  "ex": "Hast du alles verstanden?",
+  "tr": "Did you understand everything?"
+ },
+ "alten": {
+  "def": "Adjective meaning 'old' (inflected form, dative/accusative).",
+  "ex": "Wir haben das alten Haus renoviert.",
+  "tr": "We renovated the old house."
+ },
+ "sondern": {
+  "def": "Conjunction meaning 'but rather' (used after a negation).",
+  "ex": "Er ist nicht müde, sondern einfach gelangweilt.",
+  "tr": "He is not tired, but rather simply bored."
+ },
+ "zwar": {
+  "def": "Adverb meaning 'indeed' or 'admittedly'; often used with 'aber' (but).",
+  "ex": "Das Essen war zwar teuer, aber sehr gut.",
+  "tr": "The food was admittedly expensive, but very good."
+ },
+ "eigenen": {
+  "def": "Adjective meaning 'own' (inflected form).",
+  "ex": "Jeder hat seine eigenen Probleme.",
+  "tr": "Everyone has their own problems."
+ },
+ "körper": {
+  "def": "Noun meaning 'body'.",
+  "ex": "Sport ist gut für den Körper.",
+  "tr": "Exercise is good for the body."
+ },
+ "hört": {
+  "def": "Third-person singular of 'hören', meaning 'hears' or 'listens'.",
+  "ex": "Er hört gerne Musik beim Kochen.",
+  "tr": "He likes to listen to music while cooking."
+ },
+ "gebe": {
+  "def": "First-person singular of 'geben', meaning 'I give'.",
+  "ex": "Ich gebe dir morgen das Geld zurück.",
+  "tr": "I'll give you the money back tomorrow."
+ },
+ "kumpel": {
+  "def": "Noun meaning 'buddy', 'pal', or 'mate'.",
+  "ex": "Mein Kumpel und ich gehen heute Abend aus.",
+  "tr": "My buddy and I are going out tonight."
+ },
+ "hund": {
+  "def": "Noun meaning 'dog'.",
+  "ex": "Der Hund wartet schon auf seinen Spaziergang.",
+  "tr": "The dog is already waiting for its walk."
+ },
+ "nochmal": {
+  "def": "Adverb meaning 'again' or 'one more time'.",
+  "ex": "Kannst du das bitte nochmal wiederholen?",
+  "tr": "Can you please repeat that one more time?"
+ },
+ "früh": {
+  "def": "Adjective or adverb meaning 'early'.",
+  "ex": "Wir müssen morgen sehr früh aufstehen.",
+  "tr": "We have to get up very early tomorrow."
+ },
+ "trinken": {
+  "def": "Verb meaning 'to drink'.",
+  "ex": "Möchtest du etwas Kaltes trinken?",
+  "tr": "Would you like to drink something cold?"
+ },
+ "besten": {
+  "def": "Superlative of 'gut', meaning 'best' (inflected form).",
+  "ex": "Das ist einer der besten Filme überhaupt.",
+  "tr": "That is one of the best movies ever."
+ },
+ "schaffen": {
+  "def": "Verb meaning 'to manage', 'to create', or 'to accomplish'.",
+  "ex": "Zusammen schaffen wir das bestimmt.",
+  "tr": "Together we will definitely manage it."
+ },
+ "alte": {
+  "def": "Adjective meaning 'old' (inflected form).",
+  "ex": "Die alte Brücke wird bald abgerissen.",
+  "tr": "The old bridge will be torn down soon."
+ },
+ "luft": {
+  "def": "Noun meaning 'air'.",
+  "ex": "Die frische Luft tut mir richtig gut.",
+  "tr": "The fresh air really does me good."
+ },
+ "dürfen": {
+  "def": "Modal verb meaning 'to be allowed to' or 'may'.",
+  "ex": "Darf ich hier meinen Hund mitbringen?",
+  "tr": "Am I allowed to bring my dog here?"
+ },
+ "meister": {
+  "def": "Noun meaning 'master', 'champion', or a title of expertise.",
+  "ex": "Er ist ein wahrer Meister seines Fachs.",
+  "tr": "He is a true master of his craft."
+ },
+ "erde": {
+  "def": "Noun meaning 'earth', 'ground', or 'soil'.",
+  "ex": "Die Erde dreht sich um die Sonne.",
+  "tr": "The Earth revolves around the sun."
+ },
+ "zukunft": {
+  "def": "Noun meaning 'future'.",
+  "ex": "Niemand weiß, was die Zukunft bringt.",
+  "tr": "Nobody knows what the future will bring."
+ },
+ "kaum": {
+  "def": "Adverb meaning 'hardly', 'barely', or 'scarcely'.",
+  "ex": "Ich kann mich kaum noch daran erinnern.",
+  "tr": "I can barely remember it anymore."
+ },
+ "funktioniert": {
+  "def": "Third-person singular of 'funktionieren', meaning 'works' or 'functions'.",
+  "ex": "Das Internet funktioniert heute nicht richtig.",
+  "tr": "The internet is not working properly today."
+ },
+ "voll": {
+  "def": "Adjective meaning 'full'; colloquially used as an intensifier meaning 'totally'.",
+  "ex": "Der Bus ist heute voll besetzt.",
+  "tr": "The bus is fully occupied today."
+ },
+ "bleib": {
+  "def": "Imperative of 'bleiben', meaning 'stay'.",
+  "ex": "Bleib bitte noch ein bisschen länger.",
+  "tr": "Please stay a little longer."
+ },
+ "reicht": {
+  "def": "Third-person singular of 'reichen', meaning 'is enough' or 'suffices'.",
+  "ex": "Das Geld reicht leider nicht für alle.",
+  "tr": "Unfortunately, the money is not enough for everyone."
+ },
+ "weh": {
+  "def": "Adjective used in 'weh tun', meaning 'to hurt' or 'to ache'.",
+  "ex": "Mein Kopf tut mir so weh.",
+  "tr": "My head hurts so much."
+ },
+ "stellen": {
+  "def": "Verb meaning 'to put', 'to place', or 'to set'.",
+  "ex": "Kannst du die Blumen auf den Tisch stellen?",
+  "tr": "Can you put the flowers on the table?"
+ },
+ "kleiner": {
+  "def": "Adjective meaning 'smaller' or 'little' (comparative or masculine nominative).",
+  "ex": "Ein kleiner Junge spielte im Garten.",
+  "tr": "A little boy was playing in the garden."
+ },
+ "großen": {
+  "def": "Adjective meaning 'big', 'large', or 'great' (inflected form).",
+  "ex": "Wir sitzen im großen Saal des Rathauses.",
+  "tr": "We are sitting in the large hall of the town hall."
+ },
+ "waffen": {
+  "def": "Plural noun meaning 'weapons'.",
+  "ex": "Die Waffen wurden von der Polizei beschlagnahmt.",
+  "tr": "The weapons were confiscated by the police."
+ },
+ "büro": {
+  "def": "Noun meaning 'office'.",
+  "ex": "Ich bin den ganzen Tag im Büro.",
+  "tr": "I am at the office all day."
+ },
+ "wahl": {
+  "def": "Noun meaning 'choice' or 'election'.",
+  "ex": "Die Wahl findet nächsten Sonntag statt.",
+  "tr": "The election takes place next Sunday."
+ },
+ "verlieren": {
+  "def": "Verb meaning 'to lose'.",
+  "ex": "Wir dürfen keine Zeit verlieren.",
+  "tr": "We must not lose any time."
+ },
+ "wochen": {
+  "def": "Plural noun meaning 'weeks'.",
+  "ex": "Ich habe ihn seit zwei Wochen nicht gesehen.",
+  "tr": "I haven't seen him for two weeks."
+ },
+ "stück": {
+  "def": "Noun meaning 'piece', 'part', or 'play' (theater).",
+  "ex": "Möchtest du ein Stück Kuchen haben?",
+  "tr": "Would you like to have a piece of cake?"
+ },
+ "lieben": {
+  "def": "Verb meaning 'to love'.",
+  "ex": "Ich werde dich immer lieben.",
+  "tr": "I will always love you."
+ },
+ "allem": {
+  "def": "Dative form of 'alles', meaning 'everything' or 'all'. Often used in 'vor allem' (above all).",
+  "ex": "Vor allem müssen wir ruhig bleiben.",
+  "tr": "Above all, we need to stay calm."
+ },
+ "getroffen": {
+  "def": "Past participle of 'treffen', meaning 'met' or 'hit'.",
+  "ex": "Ich habe gestern einen alten Freund getroffen.",
+  "tr": "I met an old friend yesterday."
+ },
+ "geschafft": {
+  "def": "Past participle of 'schaffen', meaning 'managed', 'accomplished', or 'done it'.",
+  "ex": "Wir haben es endlich geschafft!",
+  "tr": "We finally made it!"
+ },
+ "tue": {
+  "def": "First person singular present tense of 'tun', meaning 'I do'.",
+  "ex": "Ich tue alles, was ich kann.",
+  "tr": "I do everything I can."
+ },
+ "gefallen": {
+  "def": "Verb meaning 'to please' or 'to like'. Also past participle of 'fallen' (fallen).",
+  "ex": "Das Kleid hat mir sehr gut gefallen.",
+  "tr": "I liked the dress very much."
+ },
+ "boss": {
+  "def": "Noun meaning 'boss', used colloquially in German for a superior or manager.",
+  "ex": "Mein Boss hat mir heute frei gegeben.",
+  "tr": "My boss gave me the day off today."
+ },
+ "überall": {
+  "def": "Adverb meaning 'everywhere'.",
+  "ex": "Ich habe überall nach meinem Schlüssel gesucht.",
+  "tr": "I searched everywhere for my key."
+ },
+ "passieren": {
+  "def": "Verb meaning 'to happen' or 'to occur'.",
+  "ex": "So etwas darf nicht wieder passieren.",
+  "tr": "Something like that must not happen again."
+ },
+ "lustig": {
+  "def": "Adjective meaning 'funny' or 'amusing'.",
+  "ex": "Die Geschichte war wirklich sehr lustig.",
+  "tr": "The story was really very funny."
+ },
+ "licht": {
+  "def": "Noun meaning 'light'.",
+  "ex": "Kannst du bitte das Licht anmachen?",
+  "tr": "Can you please turn on the light?"
+ },
+ "gebracht": {
+  "def": "Past participle of 'bringen', meaning 'brought'.",
+  "ex": "Sie hat mir Blumen gebracht.",
+  "tr": "She brought me flowers."
+ },
+ "nennen": {
+  "def": "Verb meaning 'to call' or 'to name'.",
+  "ex": "Alle nennen ihn nur Max.",
+  "tr": "Everyone just calls him Max."
+ },
+ "folge": {
+  "def": "Noun meaning 'consequence' or 'episode'. Also imperative of 'folgen' (to follow).",
+  "ex": "Die nächste Folge kommt nächste Woche.",
+  "tr": "The next episode comes next week."
+ },
+ "gefühl": {
+  "def": "Noun meaning 'feeling' or 'sensation'.",
+  "ex": "Ich habe ein gutes Gefühl bei der Sache.",
+  "tr": "I have a good feeling about this."
+ },
+ "völlig": {
+  "def": "Adverb/adjective meaning 'completely' or 'totally'.",
+  "ex": "Das ist völlig in Ordnung.",
+  "tr": "That is completely fine."
+ },
+ "denkt": {
+  "def": "Third person singular present tense of 'denken', meaning 'thinks'.",
+  "ex": "Er denkt immer nur an sich selbst.",
+  "tr": "He always only thinks about himself."
+ },
+ "schlüssel": {
+  "def": "Noun meaning 'key'.",
+  "ex": "Hast du den Schlüssel für die Haustür?",
+  "tr": "Do you have the key for the front door?"
+ },
+ "drüben": {
+  "def": "Adverb meaning 'over there'.",
+  "ex": "Das Restaurant ist da drüben auf der Ecke.",
+  "tr": "The restaurant is over there on the corner."
+ },
+ "leuten": {
+  "def": "Dative plural of 'Leute', meaning 'people'.",
+  "ex": "Ich muss mit den Leuten noch reden.",
+  "tr": "I still need to talk to the people."
+ },
+ "buch": {
+  "def": "Noun meaning 'book'.",
+  "ex": "Dieses Buch kann ich dir sehr empfehlen.",
+  "tr": "I can highly recommend this book to you."
+ },
+ "laufen": {
+  "def": "Verb meaning 'to run' or 'to walk'.",
+  "ex": "Die Kinder laufen gern im Park.",
+  "tr": "The children like to run in the park."
+ },
+ "spielt": {
+  "def": "Third person singular present tense of 'spielen', meaning 'plays'.",
+  "ex": "Mein Sohn spielt jeden Tag Klavier.",
+  "tr": "My son plays piano every day."
+ },
+ "früher": {
+  "def": "Adverb meaning 'earlier', 'formerly', or 'in the past'.",
+  "ex": "Früher war hier alles ganz anders.",
+  "tr": "In the past, everything here was completely different."
+ },
+ "krank": {
+  "def": "Adjective meaning 'sick' or 'ill'.",
+  "ex": "Ich bin krank und bleibe heute zu Hause.",
+  "tr": "I am sick and am staying home today."
+ },
+ "gegangen": {
+  "def": "Past participle of 'gehen', meaning 'gone' or 'went'.",
+  "ex": "Er ist gestern früh nach Hause gegangen.",
+  "tr": "He went home early yesterday."
+ },
+ "fand": {
+  "def": "Simple past tense of 'finden', meaning 'found'.",
+  "ex": "Ich fand den Film wirklich toll.",
+  "tr": "I found the movie really great."
+ },
+ "pass": {
+  "def": "Noun meaning 'passport' or 'pass'. Also imperative of 'passen' (to fit/be careful).",
+  "ex": "Pass auf dich auf, wenn du gehst!",
+  "tr": "Take care of yourself when you leave!"
+ },
+ "fühle": {
+  "def": "First person singular present tense of 'fühlen', meaning 'I feel'.",
+  "ex": "Ich fühle mich heute viel besser.",
+  "tr": "I feel much better today."
+ },
+ "himmel": {
+  "def": "Noun meaning 'sky' or 'heaven'.",
+  "ex": "Der Himmel ist heute wunderschön blau.",
+  "tr": "The sky is beautifully blue today."
+ },
+ "froh": {
+  "def": "Adjective meaning 'glad', 'happy', or 'pleased'.",
+  "ex": "Ich bin froh, dass du hier bist.",
+  "tr": "I am glad that you are here."
+ },
+ "leicht": {
+  "def": "Adjective meaning 'easy' or 'light' (in weight).",
+  "ex": "Die Prüfung war gar nicht so leicht.",
+  "tr": "The exam was not so easy at all."
+ },
+ "direkt": {
+  "def": "Adjective/adverb meaning 'direct' or 'directly'.",
+  "ex": "Geh direkt nach der Arbeit nach Hause.",
+  "tr": "Go directly home after work."
+ },
+ "langsam": {
+  "def": "Adjective/adverb meaning 'slow' or 'slowly'.",
+  "ex": "Kannst du bitte etwas langsamer sprechen?",
+  "tr": "Can you please speak a bit more slowly?"
+ },
+ "wolltest": {
+  "def": "Second person singular past tense of 'wollen', meaning 'you wanted'.",
+  "ex": "Du wolltest mir doch etwas erzählen.",
+  "tr": "You wanted to tell me something, right?"
+ },
+ "erinnern": {
+  "def": "Verb meaning 'to remember' or 'to remind'.",
+  "ex": "Kannst du mich morgen daran erinnern?",
+  "tr": "Can you remind me of that tomorrow?"
+ },
+ "zuerst": {
+  "def": "Adverb meaning 'first' or 'at first'.",
+  "ex": "Lass uns zuerst etwas essen gehen.",
+  "tr": "Let's go eat something first."
+ },
+ "krankenhaus": {
+  "def": "Noun meaning 'hospital'.",
+  "ex": "Sie liegt seit drei Tagen im Krankenhaus.",
+  "tr": "She has been in the hospital for three days."
+ },
+ "beste": {
+  "def": "Superlative adjective meaning 'best'.",
+  "ex": "Du bist mein bester Freund.",
+  "tr": "You are my best friend."
+ },
+ "welche": {
+  "def": "Interrogative/relative pronoun meaning 'which' or 'what'.",
+  "ex": "Welche Farbe gefällt dir am besten?",
+  "tr": "Which color do you like best?"
+ },
+ "genommen": {
+  "def": "Past participle of 'nehmen', meaning 'taken'.",
+  "ex": "Wer hat mein Buch genommen?",
+  "tr": "Who took my book?"
+ },
+ "arzt": {
+  "def": "Noun meaning 'doctor' or 'physician'.",
+  "ex": "Ich muss morgen zum Arzt gehen.",
+  "tr": "I have to go to the doctor tomorrow."
+ },
+ "unserem": {
+  "def": "Dative form of 'unser', meaning 'our'.",
+  "ex": "Wir treffen uns in unserem Lieblingscafé.",
+  "tr": "We are meeting at our favorite café."
+ },
+ "idiot": {
+  "def": "Noun meaning 'idiot'.",
+  "ex": "So ein Idiot hat meinen Parkplatz genommen.",
+  "tr": "Some idiot took my parking spot."
+ },
+ "glaubst": {
+  "def": "Second person singular present tense of 'glauben', meaning 'you believe'.",
+  "ex": "Glaubst du wirklich, dass das stimmt?",
+  "tr": "Do you really believe that's true?"
+ },
+ "jede": {
+  "def": "Pronoun/adjective meaning 'every' or 'each' (feminine/plural).",
+  "ex": "Jede Minute zählt in dieser Situation.",
+  "tr": "Every minute counts in this situation."
+ },
+ "groß": {
+  "def": "Adjective meaning 'big', 'large', or 'tall'.",
+  "ex": "Unser Garten ist ziemlich groß.",
+  "tr": "Our garden is quite big."
+ },
+ "hattest": {
+  "def": "Second person singular past tense of 'haben', meaning 'you had'.",
+  "ex": "Du hattest doch gesagt, du kommst mit.",
+  "tr": "You had said you would come along."
+ },
+ "jungen": {
+  "def": "Noun meaning 'boys' (plural) or 'boy' (accusative/dative singular). Also adjective 'young' (inflected).",
+  "ex": "Die Jungen spielen draußen im Garten.",
+  "tr": "The boys are playing outside in the garden."
+ },
+ "rest": {
+  "def": "Noun meaning 'rest', 'remainder', or 'leftover'.",
+  "ex": "Den Rest können wir morgen erledigen.",
+  "tr": "We can take care of the rest tomorrow."
+ },
+ "versuche": {
+  "def": "First person singular of 'versuchen', meaning 'I try'. Also plural noun 'attempts'.",
+  "ex": "Ich versuche, so schnell wie möglich zu kommen.",
+  "tr": "I am trying to come as quickly as possible."
+ },
+ "tagen": {
+  "def": "Dative plural of 'Tag', meaning 'days'. Used in phrases like 'in drei Tagen'.",
+  "ex": "In ein paar Tagen fliegen wir in den Urlaub.",
+  "tr": "In a few days, we are flying on vacation."
+ },
+ "nächste": {
+  "def": "Adjective meaning 'next'.",
+  "ex": "Die nächste Haltestelle ist am Marktplatz.",
+  "tr": "The next stop is at the marketplace."
+ },
+ "entschuldigen": {
+  "def": "Verb meaning 'to excuse' or 'to apologize'.",
+  "ex": "Ich möchte mich bei dir entschuldigen.",
+  "tr": "I would like to apologize to you."
+ },
+ "doktor": {
+  "def": "Noun meaning 'doctor' (title or medical professional).",
+  "ex": "Der Doktor hat gesagt, ich soll mich ausruhen.",
+  "tr": "The doctor said I should rest."
+ },
+ "spricht": {
+  "def": "Third person singular present tense of 'sprechen', meaning 'speaks'.",
+  "ex": "Sie spricht fließend drei Sprachen.",
+  "tr": "She speaks three languages fluently."
+ },
+ "könnt": {
+  "def": "Second person plural present tense of 'können', meaning 'you (all) can'.",
+  "ex": "Ihr könnt gern morgen vorbeikommen.",
+  "tr": "You are welcome to come by tomorrow."
+ },
+ "hält": {
+  "def": "Third person singular present tense of 'halten', meaning 'holds' or 'stops'.",
+  "ex": "Der Bus hält direkt vor der Schule.",
+  "tr": "The bus stops right in front of the school."
+ },
+ "team": {
+  "def": "Noun meaning 'team', widely used in German workplaces and sports.",
+  "ex": "Unser Team hat das Projekt erfolgreich abgeschlossen.",
+  "tr": "Our team successfully completed the project."
+ },
+ "kämpfen": {
+  "def": "Verb meaning 'to fight' or 'to struggle'.",
+  "ex": "Wir müssen für unsere Rechte kämpfen.",
+  "tr": "We have to fight for our rights."
+ },
+ "heiraten": {
+  "def": "Verb meaning 'to marry' or 'to get married'.",
+  "ex": "Die beiden wollen im Sommer heiraten.",
+  "tr": "The two of them want to get married in the summer."
+ },
+ "könntest": {
+  "def": "Subjunctive/conditional form of 'können', meaning 'you could'.",
+  "ex": "Du könntest mir bitte dabei helfen.",
+  "tr": "You could please help me with that."
+ },
+ "straße": {
+  "def": "Noun meaning 'street' or 'road'.",
+  "ex": "Die Straße ist wegen Bauarbeiten gesperrt.",
+  "tr": "The street is closed due to construction."
+ },
+ "mist": {
+  "def": "Interjection/noun meaning 'darn' or 'rubbish'. Mild expletive.",
+  "ex": "Mist, ich habe meinen Geldbeutel vergessen!",
+  "tr": "Darn, I forgot my wallet!"
+ },
+ "könig": {
+  "def": "Noun meaning 'king'.",
+  "ex": "Der König lebte in einem großen Schloss.",
+  "tr": "The king lived in a large castle."
+ },
+ "redest": {
+  "def": "Second person singular present tense of 'reden', meaning 'you talk/speak'.",
+  "ex": "Wovon redest du eigentlich gerade?",
+  "tr": "What are you actually talking about right now?"
+ },
+ "kleines": {
+  "def": "Inflected form of 'klein', meaning 'small' or 'little' (neuter nominative/accusative).",
+  "ex": "Wir haben ein kleines Problem mit dem Auto.",
+  "tr": "We have a small problem with the car."
+ },
+ "lebt": {
+  "def": "Third person singular present tense of 'leben', meaning 'lives'.",
+  "ex": "Meine Schwester lebt seit Jahren in Berlin.",
+  "tr": "My sister has been living in Berlin for years."
+ },
+ "erklären": {
+  "def": "Verb meaning 'to explain'.",
+  "ex": "Kannst du mir das bitte genauer erklären?",
+  "tr": "Can you please explain that to me in more detail?"
+ },
+ "worden": {
+  "def": "Past participle of 'werden' used in passive constructions, meaning 'been'.",
+  "ex": "Das Haus ist komplett renoviert worden.",
+  "tr": "The house has been completely renovated."
+ },
+ "millionen": {
+  "def": "Noun meaning 'millions'.",
+  "ex": "Millionen Menschen sahen das Spiel im Fernsehen.",
+  "tr": "Millions of people watched the game on television."
+ },
+ "wiedersehen": {
+  "def": "Noun/verb meaning 'reunion' or 'to see again'. Common in 'auf Wiedersehen' (goodbye).",
+  "ex": "Auf Wiedersehen und bis zum nächsten Mal!",
+  "tr": "Goodbye and until next time!"
+ },
+ "onkel": {
+  "def": "Noun meaning 'uncle'.",
+  "ex": "Mein Onkel kommt nächste Woche zu Besuch.",
+  "tr": "My uncle is coming to visit next week."
+ },
+ "kennst": {
+  "def": "Second person singular present tense of 'kennen', meaning 'you know' (a person or thing).",
+  "ex": "Kennst du das Restaurant am Marktplatz?",
+  "tr": "Do you know the restaurant at the marketplace?"
+ },
+ "sitzen": {
+  "def": "Verb meaning 'to sit'.",
+  "ex": "Wir sitzen gern abends auf dem Balkon.",
+  "tr": "We like to sit on the balcony in the evenings."
+ },
+ "dies": {
+  "def": "Demonstrative pronoun meaning 'this'.",
+  "ex": "Dies ist eine sehr wichtige Entscheidung.",
+  "tr": "This is a very important decision."
+ },
+ "weniger": {
+  "def": "Adverb/adjective meaning 'less' or 'fewer'.",
+  "ex": "Ich versuche, weniger Zucker zu essen.",
+  "tr": "I am trying to eat less sugar."
+ },
+ "kaffee": {
+  "def": "Noun meaning 'coffee'.",
+  "ex": "Morgens trinke ich immer eine Tasse Kaffee.",
+  "tr": "In the morning, I always drink a cup of coffee."
+ },
+ "ernst": {
+  "def": "Adjective/noun meaning 'serious' or 'seriousness'.",
+  "ex": "Meinst du das wirklich ernst?",
+  "tr": "Do you really mean that seriously?"
+ },
+ "wollt": {
+  "def": "Second person plural present or past tense of 'wollen', meaning 'you (all) want/wanted'.",
+  "ex": "Wollt ihr heute Abend mit uns essen?",
+  "tr": "Do you all want to eat with us tonight?"
+ },
+ "tragen": {
+  "def": "Verb meaning 'to carry' or 'to wear'.",
+  "ex": "Heute möchte ich mein neues Kleid tragen.",
+  "tr": "Today I want to wear my new dress."
+ },
+ "zeug": {
+  "def": "Noun meaning 'stuff' or 'things' (colloquial).",
+  "ex": "Was ist das für ein Zeug auf dem Tisch?",
+  "tr": "What is that stuff on the table?"
+ },
+ "trotzdem": {
+  "def": "Adverb/conjunction meaning 'nevertheless' or 'anyway'.",
+  "ex": "Es regnet, aber wir gehen trotzdem spazieren.",
+  "tr": "It's raining, but we're going for a walk anyway."
+ },
+ "kaufen": {
+  "def": "Verb meaning 'to buy'.",
+  "ex": "Ich möchte mir ein neues Fahrrad kaufen.",
+  "tr": "I would like to buy myself a new bicycle."
+ },
+ "liste": {
+  "def": "Noun meaning 'list'.",
+  "ex": "Ich schreibe alles auf eine Liste.",
+  "tr": "I write everything on a list."
+ },
+ "ändern": {
+  "def": "Verb meaning 'to change' or 'to alter'.",
+  "ex": "Daran können wir leider nichts ändern.",
+  "tr": "Unfortunately, we can't change anything about that."
+ },
+ "kampf": {
+  "def": "Noun meaning 'fight', 'battle', or 'struggle'.",
+  "ex": "Der Kampf um den ersten Platz war spannend.",
+  "tr": "The fight for first place was exciting."
+ },
+ "hasse": {
+  "def": "First person singular present tense of 'hassen', meaning 'I hate'.",
+  "ex": "Ich hasse es, wenn der Bus zu spät kommt.",
+  "tr": "I hate it when the bus arrives late."
+ },
+ "person": {
+  "def": "Noun meaning 'person'.",
+  "ex": "Sie ist eine wirklich nette Person.",
+  "tr": "She is a really nice person."
+ },
+ "mund": {
+  "def": "Noun meaning 'mouth'.",
+  "ex": "Mach bitte den Mund auf und sag Ah.",
+  "tr": "Please open your mouth and say Ah."
+ },
+ "umbringen": {
+  "def": "Verb meaning 'to kill' (separable: um|bringen).",
+  "ex": "Dieser Lärm bringt mich noch um!",
+  "tr": "This noise is going to drive me crazy!"
+ },
+ "präsident": {
+  "def": "Noun meaning 'president'.",
+  "ex": "Der Präsident hält morgen eine wichtige Rede.",
+  "tr": "The president is giving an important speech tomorrow."
+ },
+ "boden": {
+  "def": "Noun meaning 'floor', 'ground', or 'soil'.",
+  "ex": "Das Glas ist auf den Boden gefallen.",
+  "tr": "The glass fell on the floor."
+ },
+ "wohin": {
+  "def": "Interrogative adverb meaning 'where to' (with motion).",
+  "ex": "Wohin fahrt ihr diesen Sommer?",
+  "tr": "Where are you going this summer?"
+ },
+ "machte": {
+  "def": "Simple past tense of 'machen', meaning 'made' or 'did'.",
+  "ex": "Er machte das Fenster auf und schaute hinaus.",
+  "tr": "He opened the window and looked outside."
+ },
+ "party": {
+  "def": "Noun meaning 'party' (celebration), commonly used in German.",
+  "ex": "Am Samstag gehen wir auf eine Party.",
+  "tr": "On Saturday we are going to a party."
+ },
+ "gefragt": {
+  "def": "Past participle of 'fragen', meaning 'asked'.",
+  "ex": "Hast du sie schon gefragt, ob sie kommt?",
+  "tr": "Have you already asked her if she's coming?"
+ },
+ "seht": {
+  "def": "Second person plural present tense of 'sehen', meaning 'you (all) see'.",
+  "ex": "Seht ihr das große Gebäude da vorne?",
+  "tr": "Do you all see the big building up ahead?"
+ },
+ "irgendwo": {
+  "def": "Adverb meaning 'somewhere'.",
+  "ex": "Ich habe meine Brille irgendwo liegen lassen.",
+  "tr": "I left my glasses somewhere."
+ },
+ "kümmern": {
+  "def": "Verb meaning 'to take care of' or 'to worry about'. Reflexive: sich kümmern um.",
+  "ex": "Ich kümmere mich um alles, keine Sorge.",
+  "tr": "I'll take care of everything, don't worry."
+ },
+ "kennt": {
+  "def": "Third person singular present tense of 'kennen', meaning 'knows' (a person or thing).",
+  "ex": "Jeder kennt dieses berühmte Lied.",
+  "tr": "Everyone knows this famous song."
+ },
+ "verletzt": {
+  "def": "Past participle/adjective meaning 'hurt' or 'injured'.",
+  "ex": "Zum Glück wurde bei dem Unfall niemand verletzt.",
+  "tr": "Fortunately, no one was injured in the accident."
+ },
+ "nachricht": {
+  "def": "Noun meaning 'message' or 'news'.",
+  "ex": "Ich habe dir eine Nachricht geschickt.",
+  "tr": "I sent you a message."
+ },
+ "willkommen": {
+  "def": "Adjective meaning 'welcome'.",
+  "ex": "Herzlich willkommen in unserem neuen Haus!",
+  "tr": "Welcome to our new house!"
+ },
+ "hart": {
+  "def": "Adjective/adverb meaning 'hard' or 'tough'.",
+  "ex": "Das war ein wirklich harter Tag.",
+  "tr": "That was a really tough day."
+ },
+ "lasse": {
+  "def": "First person singular present tense of 'lassen', meaning 'I let' or 'I leave'.",
+  "ex": "Ich lasse die Tür offen für dich.",
+  "tr": "I'll leave the door open for you."
+ },
+ "total": {
+  "def": "Adjective/adverb meaning 'totally' or 'completely' (colloquial).",
+  "ex": "Das Konzert war total super!",
+  "tr": "The concert was totally great!"
+ },
+ "gefängnis": {
+  "def": "Noun meaning 'prison' or 'jail'.",
+  "ex": "Er wurde zu fünf Jahren Gefängnis verurteilt.",
+  "tr": "He was sentenced to five years in prison."
+ },
+ "außer": {
+  "def": "Preposition/conjunction meaning 'except', 'besides', or 'apart from'.",
+  "ex": "Alle waren da, außer meinem Bruder.",
+  "tr": "Everyone was there, except my brother."
+ },
+ "sicherheit": {
+  "def": "Noun meaning 'safety', 'security', or 'certainty'.",
+  "ex": "Die Sicherheit der Kinder hat oberste Priorität.",
+  "tr": "The safety of the children is the top priority."
+ },
+ "wem": {
+  "def": "Dative interrogative pronoun meaning 'whom' or 'to whom'.",
+  "ex": "Mit wem hast du gerade telefoniert?",
+  "tr": "With whom were you just on the phone?"
+ },
+ "ehrlich": {
+  "def": "Adjective/adverb meaning 'honest' or 'honestly'.",
+  "ex": "Ehrlich gesagt, weiß ich es auch nicht.",
+  "tr": "Honestly, I don't know either."
+ },
+ "interessiert": {
+  "def": "Past participle/adjective meaning 'interested'.",
+  "ex": "Ich bin sehr an dem Angebot interessiert.",
+  "tr": "I am very interested in the offer."
+ },
+ "sex": {
+  "def": "Noun meaning 'sex', used in German the same as in English.",
+  "ex": "Das Thema Sex wird im Unterricht besprochen.",
+  "tr": "The topic of sex is discussed in class."
+ },
+ "sagten": {
+  "def": "Past tense (plural/formal) of 'sagen', meaning 'said'.",
+  "ex": "Sie sagten, dass sie morgen kommen würden.",
+  "tr": "They said that they would come tomorrow."
+ },
+ "ziehen": {
+  "def": "Verb meaning 'to pull' or 'to move' (to a new place).",
+  "ex": "Wir ziehen nächsten Monat in eine neue Wohnung.",
+  "tr": "We are moving to a new apartment next month."
+ },
+ "augenblick": {
+  "def": "Noun meaning 'moment' or 'instant'.",
+  "ex": "Einen Augenblick bitte, ich komme gleich.",
+  "tr": "One moment please, I'll be right there."
+ },
+ "angerufen": {
+  "def": "Past participle of 'anrufen', meaning 'called' (on the phone).",
+  "ex": "Hast du schon bei der Firma angerufen?",
+  "tr": "Have you already called the company?"
+ },
+ "aufhören": {
+  "def": "Verb meaning 'to stop' or 'to cease'.",
+  "ex": "Kannst du bitte damit aufhören?",
+  "tr": "Can you please stop doing that?"
+ },
+ "klasse": {
+  "def": "Noun meaning 'class' (school or category). Also colloquial adjective meaning 'great'.",
+  "ex": "In unserer Klasse sind dreißig Schüler.",
+  "tr": "There are thirty students in our class."
+ },
+ "bild": {
+  "def": "Noun meaning 'picture', 'image', or 'painting'.",
+  "ex": "Dieses Bild hängt schon lange an der Wand.",
+  "tr": "This picture has been hanging on the wall for a long time."
+ },
+ "stark": {
+  "def": "Adjective meaning 'strong' or 'powerful'.",
+  "ex": "Der Wind ist heute besonders stark.",
+  "tr": "The wind is especially strong today."
+ },
+ "zehn": {
+  "def": "Number meaning 'ten'.",
+  "ex": "In zehn Minuten sind wir da.",
+  "tr": "In ten minutes, we'll be there."
+ },
+ "sinn": {
+  "def": "Noun meaning 'sense', 'meaning', or 'purpose'.",
+  "ex": "Das ergibt für mich keinen Sinn.",
+  "tr": "That doesn't make any sense to me."
+ },
+ "vorstellen": {
+  "def": "Verb meaning 'to introduce' or 'to imagine'. Reflexive: sich vorstellen.",
+  "ex": "Darf ich Ihnen meinen Kollegen vorstellen?",
+  "tr": "May I introduce my colleague to you?"
+ },
+ "traum": {
+  "def": "Noun meaning 'dream'.",
+  "ex": "Ich hatte letzte Nacht einen seltsamen Traum.",
+  "tr": "I had a strange dream last night."
+ },
+ "länger": {
+  "def": "Comparative adverb/adjective meaning 'longer'.",
+  "ex": "Ich kann nicht länger auf dich warten.",
+  "tr": "I can't wait for you any longer."
+ },
+ "manchmal": {
+  "def": "Adverb meaning 'sometimes'.",
+  "ex": "Manchmal gehe ich nach der Arbeit joggen.",
+  "tr": "Sometimes I go jogging after work."
+ },
+ "anrufen": {
+  "def": "Verb meaning 'to call' (on the phone).",
+  "ex": "Ich werde dich heute Abend anrufen.",
+  "tr": "I will call you this evening."
+ },
+ "sechs": {
+  "def": "Number meaning 'six'.",
+  "ex": "Wir treffen uns um sechs Uhr am Bahnhof.",
+  "tr": "We are meeting at six o'clock at the train station."
+ },
+ "sollst": {
+  "def": "Second person singular present tense of 'sollen', meaning 'you should' or 'you are supposed to'.",
+  "ex": "Du sollst pünktlich zum Unterricht kommen.",
+  "tr": "You are supposed to come to class on time."
+ },
+ "gestorben": {
+  "def": "Past participle of 'sterben', meaning 'died'.",
+  "ex": "Mein Großvater ist letztes Jahr gestorben.",
+  "tr": "My grandfather died last year."
+ },
+ "tages": {
+  "def": "Genitive form of 'Tag', meaning 'of the day'. Used in phrases like 'eines Tages' (one day).",
+  "ex": "Eines Tages werde ich nach Japan reisen.",
+  "tr": "One day, I will travel to Japan."
+ },
+ "verschwinden": {
+  "def": "Verb meaning 'to disappear' or 'to vanish'.",
+  "ex": "Die Katze kann manchmal einfach verschwinden.",
+  "tr": "The cat can sometimes just disappear."
+ },
+ "kraft": {
+  "def": "Noun meaning 'strength', 'force', or 'power'.",
+  "ex": "Ich habe nicht mehr die Kraft dafür.",
+  "tr": "I don't have the strength for that anymore."
+ },
+ "gesprochen": {
+  "def": "Past participle of 'sprechen', meaning 'spoken'.",
+  "ex": "Wir haben gestern lange miteinander gesprochen.",
+  "tr": "We spoke with each other for a long time yesterday."
+ },
+ "heraus": {
+  "def": "Adverb meaning 'out' or 'forth'.",
+  "ex": "Die Wahrheit kommt immer irgendwann heraus.",
+  "tr": "The truth always comes out at some point."
+ },
+ "genauso": {
+  "def": "Adverb meaning 'just as' or 'equally'.",
+  "ex": "Das ist genauso wichtig wie alles andere.",
+  "tr": "That is just as important as everything else."
+ },
+ "wärst": {
+  "def": "Subjunctive form of 'sein', meaning 'you would be'.",
+  "ex": "Wenn du hier wärst, wäre alles einfacher.",
+  "tr": "If you were here, everything would be easier."
+ },
+ "damals": {
+  "def": "Adverb meaning 'back then' or 'at that time'.",
+  "ex": "Damals waren die Dinge noch ganz anders.",
+  "tr": "Back then, things were still quite different."
+ },
+ "heißen": {
+  "def": "Verb meaning 'to be called/named' or 'to mean'.",
+  "ex": "Was soll das heißen?",
+  "tr": "What is that supposed to mean?"
+ },
+ "liebling": {
+  "def": "Noun meaning 'darling', 'favorite', or 'sweetheart'.",
+  "ex": "Guten Morgen, Liebling, hast du gut geschlafen?",
+  "tr": "Good morning, darling, did you sleep well?"
+ },
+ "wahrscheinlich": {
+  "def": "Adverb meaning 'probably' or 'likely'.",
+  "ex": "Er kommt wahrscheinlich erst morgen zurück.",
+  "tr": "He probably won't come back until tomorrow."
+ },
+ "stelle": {
+  "def": "Noun meaning 'place', 'spot', 'position', or 'job'. Also first person singular of 'stellen'.",
+  "ex": "An deiner Stelle würde ich das anders machen.",
+  "tr": "In your place, I would do that differently."
+ },
+ "solche": {
+  "def": "Pronoun/adjective meaning 'such' (plural or feminine).",
+  "ex": "Solche Probleme hatten wir noch nie.",
+  "tr": "We have never had such problems."
+ },
+ "meisten": {
+  "def": "Superlative form meaning 'most'. Used in 'die meisten' (most people/things).",
+  "ex": "Die meisten Leute gehen um acht zur Arbeit.",
+  "tr": "Most people go to work at eight."
+ },
+ "bringe": {
+  "def": "First person singular present tense of 'bringen', meaning 'I bring'.",
+  "ex": "Ich bringe dir morgen das Buch zurück.",
+  "tr": "I'll bring the book back to you tomorrow."
+ },
+ "still": {
+  "def": "Adjective/adverb meaning 'quiet', 'still', or 'silent'.",
+  "ex": "Sei bitte still, das Baby schläft gerade.",
+  "tr": "Please be quiet, the baby is sleeping right now."
+ },
+ "umgebracht": {
+  "def": "Past participle of 'umbringen', meaning 'killed'.",
+  "ex": "In dem Film wurde niemand umgebracht.",
+  "tr": "Nobody was killed in the movie."
+ },
+ "stimme": {
+  "def": "Noun meaning 'voice' or 'vote'. Also first person singular of 'stimmen' (to be correct).",
+  "ex": "Ich erkenne deine Stimme sofort.",
+  "tr": "I recognize your voice immediately."
+ },
+ "general": {
+  "def": "Noun meaning 'general' (military rank).",
+  "ex": "Der General gab den Soldaten einen Befehl.",
+  "tr": "The general gave the soldiers an order."
+ },
+ "entschuldige": {
+  "def": "Imperative/first person form of 'entschuldigen', meaning 'excuse me' or 'sorry'.",
+  "ex": "Entschuldige, das wollte ich nicht sagen.",
+  "tr": "Sorry, I didn't mean to say that."
+ },
+ "vergiss": {
+  "def": "Imperative of 'vergessen', meaning 'forget' or 'don't forget'.",
+  "ex": "Vergiss nicht, die Tür abzuschließen!",
+  "tr": "Don't forget to lock the door!"
+ },
+ "rede": {
+  "def": "Noun meaning 'speech' or 'talk'. Also first person singular of 'reden' (to talk).",
+  "ex": "Ich rede morgen mit meinem Chef darüber.",
+  "tr": "I'll talk to my boss about it tomorrow."
+ },
+ "führen": {
+  "def": "Verb meaning 'to lead', 'to guide', or 'to conduct'.",
+  "ex": "Dieser Weg führt direkt zum See.",
+  "tr": "This path leads directly to the lake."
+ },
+ "bewegung": {
+  "def": "Noun meaning 'movement' or 'exercise'.",
+  "ex": "Du brauchst mehr Bewegung an der frischen Luft.",
+  "tr": "You need more exercise in the fresh air."
+ },
+ "höre": {
+  "def": "First person singular present tense of 'hören', meaning 'I hear'.",
+  "ex": "Ich höre gern Musik beim Kochen.",
+  "tr": "I like listening to music while cooking."
+ },
+ "geschäft": {
+  "def": "Noun meaning 'shop', 'store', or 'business'.",
+  "ex": "Das Geschäft an der Ecke hat gute Preise.",
+  "tr": "The shop on the corner has good prices."
+ },
+ "werdet": {
+  "def": "Second person plural future auxiliary of 'werden', meaning 'you (all) will'.",
+  "ex": "Ihr werdet das schon schaffen, keine Sorge!",
+  "tr": "You all will manage it, don't worry!"
+ },
+ "konnten": {
+  "def": "Past tense plural of 'können', meaning 'could' or 'were able to'.",
+  "ex": "Wir konnten leider nicht früher kommen.",
+  "tr": "Unfortunately, we couldn't come earlier."
+ },
+ "wartet": {
+  "def": "Third person singular or second person plural of 'warten', meaning 'waits' or 'wait'.",
+  "ex": "Er wartet schon seit einer Stunde auf dich.",
+  "tr": "He has been waiting for you for an hour."
+ },
+ "anfangen": {
+  "def": "Verb meaning 'to begin' or 'to start'.",
+  "ex": "Wann sollen wir mit der Arbeit anfangen?",
+  "tr": "When should we start working?"
+ },
+ "hinten": {
+  "def": "Adverb meaning 'in the back' or 'behind'.",
+  "ex": "Setzt euch bitte hinten in den Bus.",
+  "tr": "Please sit in the back of the bus."
+ },
+ "fällt": {
+  "def": "Third person singular present tense of 'fallen', meaning 'falls'.",
+  "ex": "Mir fällt gerade nichts Besseres ein.",
+  "tr": "Nothing better comes to mind right now."
+ },
+ "wen": {
+  "def": "Accusative interrogative pronoun meaning 'whom'.",
+  "ex": "Wen hast du zur Party eingeladen?",
+  "tr": "Whom did you invite to the party?"
+ },
+ "sekunden": {
+  "def": "Plural noun meaning 'seconds'.",
+  "ex": "Warte bitte noch ein paar Sekunden.",
+  "tr": "Please wait a few more seconds."
+ },
+ "gerettet": {
+  "def": "Past participle of 'retten', meaning 'saved' or 'rescued'.",
+  "ex": "Die Feuerwehr hat alle Bewohner gerettet.",
+  "tr": "The fire department rescued all the residents."
+ },
+ "jemals": {
+  "def": "Adverb meaning 'ever'.",
+  "ex": "Hast du jemals daran gedacht aufzugeben?",
+  "tr": "Have you ever thought about giving up?"
+ },
+ "meinung": {
+  "def": "Noun meaning 'opinion'.",
+  "ex": "Meiner Meinung nach ist das eine gute Idee.",
+  "tr": "In my opinion, that's a good idea."
+ },
+ "geschehen": {
+  "def": "Verb meaning 'to happen' or 'to occur' (formal).",
+  "ex": "Was ist hier geschehen?",
+  "tr": "What happened here?"
+ },
+ "antwort": {
+  "def": "Noun meaning 'answer' or 'reply'.",
+  "ex": "Ich warte immer noch auf eine Antwort.",
+  "tr": "I am still waiting for an answer."
+ },
+ "schlimm": {
+  "def": "Adjective meaning 'bad', 'terrible', or 'serious'.",
+  "ex": "So schlimm ist es nun auch wieder nicht.",
+  "tr": "It's not that bad after all."
+ },
+ "findet": {
+  "def": "Third person singular present tense of 'finden', meaning 'finds' or 'thinks'.",
+  "ex": "Sie findet den neuen Film wirklich gut.",
+  "tr": "She thinks the new movie is really good."
+ },
+ "gewinnen": {
+  "def": "Verb meaning 'to win'.",
+  "ex": "Wir wollen das Spiel unbedingt gewinnen.",
+  "tr": "We absolutely want to win the game."
+ },
+ "tu": {
+  "def": "Imperative or colloquial first person form of 'tun', meaning 'do'.",
+  "ex": "Tu mir bitte einen Gefallen.",
+  "tr": "Please do me a favor."
+ },
+ "gedanken": {
+  "def": "Plural noun meaning 'thoughts'.",
+  "ex": "Ich mache mir große Gedanken um dich.",
+  "tr": "I am very worried about you."
+ },
+ "erinnere": {
+  "def": "First person singular of 'erinnern', meaning 'I remember' or 'I remind'.",
+  "ex": "Ich erinnere mich noch gut an den Tag.",
+  "tr": "I still remember that day well."
+ },
+ "mögen": {
+  "def": "Verb meaning 'to like'. Also used as modal verb expressing possibility.",
+  "ex": "Die Kinder mögen am liebsten Schokoladeneis.",
+  "tr": "The children like chocolate ice cream the most."
+ },
+ "klingt": {
+  "def": "Third person singular present tense of 'klingen', meaning 'sounds'.",
+  "ex": "Das klingt nach einem tollen Plan!",
+  "tr": "That sounds like a great plan!"
+ },
+ "vorher": {
+  "def": "Adverb meaning 'before', 'beforehand', or 'previously'.",
+  "ex": "Sag mir bitte vorher Bescheid.",
+  "tr": "Please let me know beforehand."
+ },
+ "auge": {
+  "def": "Noun meaning 'eye'.",
+  "ex": "Er hat ein blaues Auge vom Fußball.",
+  "tr": "He has a black eye from soccer."
+ },
+ "setzen": {
+  "def": "Verb meaning 'to set', 'to put', or 'to sit down' (reflexive: sich setzen).",
+  "ex": "Bitte setzen Sie sich doch hierhin.",
+  "tr": "Please have a seat here."
+ },
+ "cool": {
+  "def": "Adjective meaning 'cool' or 'great', widely used as a loanword in colloquial German.",
+  "ex": "Das neue Spiel ist echt cool.",
+  "tr": "The new game is really cool."
+ },
+ "anfang": {
+  "def": "Noun meaning 'beginning' or 'start'.",
+  "ex": "Am Anfang war es schwer, aber jetzt geht es.",
+  "tr": "At the beginning it was hard, but now it's fine."
+ },
+ "danach": {
+  "def": "Adverb meaning 'after that' or 'afterwards'.",
+  "ex": "Wir essen zuerst und danach gehen wir spazieren.",
+  "tr": "We eat first and afterwards we go for a walk."
+ },
+ "monate": {
+  "def": "Plural noun meaning 'months'.",
+  "ex": "Es dauert noch ein paar Monate bis Weihnachten.",
+  "tr": "It's still a few months until Christmas."
+ },
+ "lebens": {
+  "def": "Genitive form of 'Leben', meaning 'of life'. Used in compounds like 'des Lebens'.",
+  "ex": "Das war der schönste Tag meines Lebens.",
+  "tr": "That was the most beautiful day of my life."
+ },
+ "benutzen": {
+  "def": "Verb meaning 'to use'.",
+  "ex": "Du kannst gern mein Telefon benutzen.",
+  "tr": "You are welcome to use my phone."
+ },
+ "fühlen": {
+  "def": "Verb meaning 'to feel'. Reflexive: sich fühlen.",
+  "ex": "Wie fühlen Sie sich heute?",
+  "tr": "How do you feel today?"
+ },
+ "ärger": {
+  "def": "Noun meaning 'trouble', 'annoyance', or 'anger'.",
+  "ex": "Ich will keinen Ärger mit der Polizei.",
+  "tr": "I don't want any trouble with the police."
+ },
+ "arbeite": {
+  "def": "First person singular present tense of 'arbeiten', meaning 'I work'.",
+  "ex": "Ich arbeite seit fünf Jahren bei dieser Firma.",
+  "tr": "I have been working at this company for five years."
+ },
+ "rolle": {
+  "def": "Noun meaning 'role' or 'part'. Also 'roll' (of paper, etc.).",
+  "ex": "Er spielt die Hauptrolle in dem neuen Film.",
+  "tr": "He plays the main role in the new movie."
+ },
+ "gefährlich": {
+  "def": "Adjective meaning 'dangerous'.",
+  "ex": "Diese Straße ist nachts ziemlich gefährlich.",
+  "tr": "This street is quite dangerous at night."
+ },
+ "gelernt": {
+  "def": "Past participle of 'lernen', meaning 'learned'.",
+  "ex": "Ich habe viel von dieser Erfahrung gelernt.",
+  "tr": "I learned a lot from this experience."
+ },
+ "fallen": {
+  "def": "Verb meaning 'to fall'.",
+  "ex": "Pass auf, dass du nicht die Treppe hinunterfällst.",
+  "tr": "Be careful not to fall down the stairs."
+ },
+ "böse": {
+  "def": "Adjective meaning 'angry', 'evil', or 'bad'.",
+  "ex": "Bist du noch böse auf mich?",
+  "tr": "Are you still angry with me?"
+ },
+ "nähe": {
+  "def": "Noun meaning 'vicinity', 'proximity', or 'nearness'.",
+  "ex": "Gibt es ein Restaurant in der Nähe?",
+  "tr": "Is there a restaurant nearby?"
+ },
+ "geschickt": {
+  "def": "Past participle of 'schicken', meaning 'sent'. Also adjective meaning 'skillful'.",
+  "ex": "Ich habe dir gestern eine E-Mail geschickt.",
+  "tr": "I sent you an email yesterday."
+ },
+ "liebt": {
+  "def": "Third person singular present tense of 'lieben', meaning 'loves'.",
+  "ex": "Sie liebt es, am Wochenende zu verreisen.",
+  "tr": "She loves traveling on weekends."
+ },
+ "tisch": {
+  "def": "Noun meaning 'table'.",
+  "ex": "Das Essen steht schon auf dem Tisch.",
+  "tr": "The food is already on the table."
+ },
+ "ziel": {
+  "def": "Noun meaning 'goal', 'target', or 'destination'.",
+  "ex": "Mein Ziel ist es, fließend Deutsch zu sprechen.",
+  "tr": "My goal is to speak German fluently."
+ },
+ "raum": {
+  "def": "Noun meaning 'room', 'space', or 'area'.",
+  "ex": "Der Raum ist groß genug für zwanzig Leute.",
+  "tr": "The room is big enough for twenty people."
+ },
+ "jedem": {
+  "def": "Dative form of 'jeder', meaning 'every' or 'each' (to everyone).",
+  "ex": "Das kann doch jedem mal passieren.",
+  "tr": "That can happen to anyone."
+ },
+ "fliegen": {
+  "def": "Verb meaning 'to fly'.",
+  "ex": "Wir fliegen morgen nach Spanien.",
+  "tr": "We are flying to Spain tomorrow."
+ },
+ "wohnung": {
+  "def": "Noun meaning 'apartment' or 'flat'.",
+  "ex": "Die Wohnung hat drei Zimmer und einen Balkon.",
+  "tr": "The apartment has three rooms and a balcony."
+ },
+ "erfahren": {
+  "def": "Verb meaning 'to find out' or 'to learn'; also adjective meaning 'experienced'.",
+  "ex": "Wann hast du davon erfahren?",
+  "tr": "When did you find out about it?"
+ },
+ "dumm": {
+  "def": "Adjective meaning 'stupid' or 'dumb'.",
+  "ex": "Das war eine wirklich dumme Idee.",
+  "tr": "That was a really stupid idea."
+ },
+ "eher": {
+  "def": "Adverb meaning 'rather', 'sooner', or 'more likely'.",
+  "ex": "Ich würde eher zu Hause bleiben.",
+  "tr": "I would rather stay at home."
+ },
+ "vorsichtig": {
+  "def": "Adjective meaning 'careful' or 'cautious'.",
+  "ex": "Sei vorsichtig auf der nassen Straße.",
+  "tr": "Be careful on the wet road."
+ },
+ "herum": {
+  "def": "Adverb meaning 'around' or 'about'.",
+  "ex": "Die Kinder laufen im Garten herum.",
+  "tr": "The children are running around in the garden."
+ },
+ "klappe": {
+  "def": "Noun meaning 'flap' or 'hatch'; colloquially used in 'Klappe halten' meaning 'shut up'.",
+  "ex": "Halt die Klappe und hör mir zu.",
+  "tr": "Shut up and listen to me."
+ },
+ "schicken": {
+  "def": "Verb meaning 'to send'.",
+  "ex": "Ich werde dir morgen eine Nachricht schicken.",
+  "tr": "I will send you a message tomorrow."
+ },
+ "laden": {
+  "def": "Verb meaning 'to load' or 'to charge'; also noun meaning 'shop' or 'store'.",
+  "ex": "Ich muss mein Handy noch laden.",
+  "tr": "I still need to charge my phone."
+ },
+ "großer": {
+  "def": "Inflected form of 'groß', meaning 'big', 'great', or 'tall'.",
+  "ex": "Er ist ein großer Mann mit breiten Schultern.",
+  "tr": "He is a tall man with broad shoulders."
+ },
+ "arbeitet": {
+  "def": "Third person singular present tense of 'arbeiten', meaning 'works'.",
+  "ex": "Sie arbeitet jeden Tag bis sechs Uhr.",
+  "tr": "She works every day until six o'clock."
+ },
+ "euer": {
+  "def": "Possessive pronoun meaning 'your' (informal plural).",
+  "ex": "Ist das euer neues Auto?",
+  "tr": "Is that your new car?"
+ },
+ "worte": {
+  "def": "Plural noun meaning 'words', especially in a literary or meaningful context.",
+  "ex": "Seine Worte haben mich sehr berührt.",
+  "tr": "His words touched me very much."
+ },
+ "richtige": {
+  "def": "Inflected form of 'richtig', meaning 'right', 'correct', or 'proper'.",
+  "ex": "Das ist die richtige Antwort auf die Frage.",
+  "tr": "That is the correct answer to the question."
+ },
+ "flugzeug": {
+  "def": "Noun meaning 'airplane' or 'aircraft'.",
+  "ex": "Das Flugzeug landet in einer halben Stunde.",
+  "tr": "The airplane lands in half an hour."
+ },
+ "firma": {
+  "def": "Noun meaning 'company' or 'firm'.",
+  "ex": "Er hat eine eigene Firma gegründet.",
+  "tr": "He founded his own company."
+ },
+ "bezahlen": {
+  "def": "Verb meaning 'to pay'.",
+  "ex": "Kann ich mit Karte bezahlen?",
+  "tr": "Can I pay by card?"
+ },
+ "falls": {
+  "def": "Conjunction meaning 'in case' or 'if'.",
+  "ex": "Falls es regnet, bleiben wir zu Hause.",
+  "tr": "In case it rains, we'll stay at home."
+ },
+ "schreiben": {
+  "def": "Verb meaning 'to write'.",
+  "ex": "Ich muss noch einen Brief schreiben.",
+  "tr": "I still have to write a letter."
+ },
+ "tat": {
+  "def": "Noun meaning 'deed' or 'act'; also past tense of 'tun' (to do).",
+  "ex": "Er tat so, als ob nichts passiert wäre.",
+  "tr": "He acted as if nothing had happened."
+ },
+ "starb": {
+  "def": "Past tense of 'sterben', meaning 'died'.",
+  "ex": "Sein Großvater starb letztes Jahr im Herbst.",
+  "tr": "His grandfather died last year in the fall."
+ },
+ "schluss": {
+  "def": "Noun meaning 'end', 'conclusion', or 'finish'.",
+  "ex": "Jetzt ist Schluss mit dem Lärm!",
+  "tr": "Now that's enough of the noise!"
+ },
+ "fenster": {
+  "def": "Noun meaning 'window'.",
+  "ex": "Kannst du bitte das Fenster öffnen?",
+  "tr": "Can you please open the window?"
+ },
+ "liegen": {
+  "def": "Verb meaning 'to lie' (in a position) or 'to be located'.",
+  "ex": "Die Bücher liegen auf dem Tisch.",
+  "tr": "The books are lying on the table."
+ },
+ "verzeihung": {
+  "def": "Noun meaning 'pardon' or 'forgiveness', used as an apology.",
+  "ex": "Verzeihung, können Sie mir den Weg zeigen?",
+  "tr": "Pardon me, can you show me the way?"
+ },
+ "niemanden": {
+  "def": "Pronoun meaning 'nobody' or 'no one' (accusative case).",
+  "ex": "Ich habe dort niemanden gesehen.",
+  "tr": "I didn't see anyone there."
+ },
+ "neues": {
+  "def": "Inflected form of 'neu', meaning 'new' (neuter nominative/accusative).",
+  "ex": "Gibt es etwas Neues bei dir?",
+  "tr": "Is there anything new with you?"
+ },
+ "benutzt": {
+  "def": "Past participle or third person singular of 'benutzen', meaning 'used' or 'uses'.",
+  "ex": "Er hat mein Telefon ohne Erlaubnis benutzt.",
+  "tr": "He used my phone without permission."
+ },
+ "jedes": {
+  "def": "Determiner meaning 'every' or 'each' (neuter nominative/accusative).",
+  "ex": "Jedes Kind bekommt ein kleines Geschenk.",
+  "tr": "Every child gets a small gift."
+ },
+ "schätze": {
+  "def": "First person singular of 'schätzen', meaning 'I guess' or 'I estimate'; also plural noun meaning 'treasures'.",
+  "ex": "Ich schätze, wir sollten jetzt losgehen.",
+  "tr": "I guess we should get going now."
+ },
+ "finger": {
+  "def": "Noun meaning 'finger'.",
+  "ex": "Er hat sich am Finger geschnitten.",
+  "tr": "He cut his finger."
+ },
+ "wert": {
+  "def": "Adjective meaning 'worth' or 'worthy'; also noun meaning 'value'.",
+  "ex": "Das Buch ist jeden Cent wert.",
+  "tr": "The book is worth every cent."
+ },
+ "rüber": {
+  "def": "Colloquial adverb meaning 'over' or 'across' (short for 'herüber/hinüber').",
+  "ex": "Komm doch mal rüber zu uns.",
+  "tr": "Come on over to our place."
+ },
+ "halte": {
+  "def": "First person singular of 'halten', meaning 'I hold', 'I keep', or 'I stop'.",
+  "ex": "Ich halte das für eine gute Idee.",
+  "tr": "I consider that a good idea."
+ },
+ "besonders": {
+  "def": "Adverb meaning 'especially' or 'particularly'.",
+  "ex": "Das Essen war heute besonders lecker.",
+  "tr": "The food was especially delicious today."
+ },
+ "witz": {
+  "def": "Noun meaning 'joke'.",
+  "ex": "Kennst du einen guten Witz?",
+  "tr": "Do you know a good joke?"
+ },
+ "nachdem": {
+  "def": "Conjunction meaning 'after' (temporal).",
+  "ex": "Nachdem wir gegessen hatten, gingen wir spazieren.",
+  "tr": "After we had eaten, we went for a walk."
+ },
+ "nimmt": {
+  "def": "Third person singular of 'nehmen', meaning 'takes'.",
+  "ex": "Sie nimmt jeden Morgen den Bus zur Arbeit.",
+  "tr": "She takes the bus to work every morning."
+ },
+ "kontrolle": {
+  "def": "Noun meaning 'control', 'check', or 'inspection'.",
+  "ex": "Er hat die Kontrolle über das Auto verloren.",
+  "tr": "He lost control of the car."
+ },
+ "großartig": {
+  "def": "Adjective meaning 'great', 'magnificent', or 'wonderful'.",
+  "ex": "Das Konzert war wirklich großartig.",
+  "tr": "The concert was really great."
+ },
+ "herzen": {
+  "def": "Dative plural of 'Herz' (heart); also verb meaning 'to hug' or 'to embrace'.",
+  "ex": "Sie hat das Kind liebevoll geherzt.",
+  "tr": "She lovingly hugged the child."
+ },
+ "gutes": {
+  "def": "Inflected form of 'gut', meaning 'good' (neuter nominative/accusative).",
+  "ex": "Er hat ein gutes Gefühl bei der Sache.",
+  "tr": "He has a good feeling about the matter."
+ },
+ "gewonnen": {
+  "def": "Past participle of 'gewinnen', meaning 'won'.",
+  "ex": "Unsere Mannschaft hat das Spiel gewonnen.",
+  "tr": "Our team won the game."
+ },
+ "bier": {
+  "def": "Noun meaning 'beer'.",
+  "ex": "Möchtest du ein kühles Bier trinken?",
+  "tr": "Would you like to drink a cold beer?"
+ },
+ "kamen": {
+  "def": "Past tense of 'kommen', meaning 'came' (plural).",
+  "ex": "Die Gäste kamen pünktlich um acht Uhr.",
+  "tr": "The guests came on time at eight o'clock."
+ },
+ "stolz": {
+  "def": "Adjective meaning 'proud'; also noun meaning 'pride'.",
+  "ex": "Wir sind sehr stolz auf unsere Tochter.",
+  "tr": "We are very proud of our daughter."
+ },
+ "komisch": {
+  "def": "Adjective meaning 'funny', 'strange', or 'odd'.",
+  "ex": "Das klingt wirklich komisch, findest du nicht?",
+  "tr": "That sounds really strange, don't you think?"
+ },
+ "bitten": {
+  "def": "Verb meaning 'to ask' or 'to request'.",
+  "ex": "Darf ich Sie um einen Gefallen bitten?",
+  "tr": "May I ask you for a favor?"
+ },
+ "plötzlich": {
+  "def": "Adverb meaning 'suddenly' or 'all of a sudden'.",
+  "ex": "Plötzlich fing es an zu regnen.",
+  "tr": "Suddenly it started to rain."
+ },
+ "bring": {
+  "def": "Imperative form of 'bringen', meaning 'bring'.",
+  "ex": "Bring mir bitte ein Glas Wasser.",
+  "tr": "Please bring me a glass of water."
+ },
+ "informationen": {
+  "def": "Plural noun meaning 'information'.",
+  "ex": "Wir brauchen mehr Informationen über das Projekt.",
+  "tr": "We need more information about the project."
+ },
+ "neu": {
+  "def": "Adjective meaning 'new'.",
+  "ex": "Ich habe mir ein neues Fahrrad gekauft.",
+  "tr": "I bought myself a new bicycle."
+ },
+ "glaubt": {
+  "def": "Third person singular of 'glauben', meaning 'believes'.",
+  "ex": "Er glaubt, dass alles gut wird.",
+  "tr": "He believes that everything will be fine."
+ },
+ "hörte": {
+  "def": "Past tense of 'hören', meaning 'heard'.",
+  "ex": "Ich hörte ein seltsames Geräusch im Garten.",
+  "tr": "I heard a strange noise in the garden."
+ },
+ "rum": {
+  "def": "Colloquial form of 'herum', meaning 'around'.",
+  "ex": "Hör auf, so rum zu rennen!",
+  "tr": "Stop running around like that!"
+ },
+ "lage": {
+  "def": "Noun meaning 'situation', 'position', or 'location'.",
+  "ex": "Die Lage ist im Moment sehr ernst.",
+  "tr": "The situation is very serious at the moment."
+ },
+ "sowieso": {
+  "def": "Adverb meaning 'anyway' or 'in any case'.",
+  "ex": "Ich wollte dich sowieso anrufen.",
+  "tr": "I was going to call you anyway."
+ },
+ "bekommt": {
+  "def": "Third person singular of 'bekommen', meaning 'gets' or 'receives'.",
+  "ex": "Sie bekommt nächste Woche ihr Ergebnis.",
+  "tr": "She gets her result next week."
+ },
+ "ruf": {
+  "def": "Imperative of 'rufen' meaning 'call'; also noun meaning 'reputation' or 'call'.",
+  "ex": "Ruf mich an, wenn du zu Hause bist.",
+  "tr": "Call me when you are home."
+ },
+ "dagegen": {
+  "def": "Adverb meaning 'against it' or 'on the other hand'.",
+  "ex": "Ich habe nichts dagegen, wenn du kommst.",
+  "tr": "I have nothing against it if you come."
+ },
+ "richtung": {
+  "def": "Noun meaning 'direction'.",
+  "ex": "Wir fahren in Richtung Süden.",
+  "tr": "We are driving in the direction of south."
+ },
+ "nötig": {
+  "def": "Adjective meaning 'necessary' or 'needed'.",
+  "ex": "Das war wirklich nicht nötig gewesen.",
+  "tr": "That really wasn't necessary."
+ },
+ "minute": {
+  "def": "Noun meaning 'minute' (unit of time).",
+  "ex": "Warte bitte noch eine Minute auf mich.",
+  "tr": "Please wait one more minute for me."
+ },
+ "lesen": {
+  "def": "Verb meaning 'to read'.",
+  "ex": "Ich lese gerade ein spannendes Buch.",
+  "tr": "I am currently reading an exciting book."
+ },
+ "behalten": {
+  "def": "Verb meaning 'to keep' or 'to retain'.",
+  "ex": "Du kannst das Buch gerne behalten.",
+  "tr": "You are welcome to keep the book."
+ },
+ "selber": {
+  "def": "Pronoun meaning 'oneself' or 'myself/yourself' (colloquial form of 'selbst').",
+  "ex": "Das habe ich selber gemacht.",
+  "tr": "I made that myself."
+ },
+ "verkaufen": {
+  "def": "Verb meaning 'to sell'.",
+  "ex": "Wir wollen unser altes Auto verkaufen.",
+  "tr": "We want to sell our old car."
+ },
+ "geschrieben": {
+  "def": "Past participle of 'schreiben', meaning 'written'.",
+  "ex": "Wer hat diesen Brief geschrieben?",
+  "tr": "Who wrote this letter?"
+ },
+ "entscheidung": {
+  "def": "Noun meaning 'decision'.",
+  "ex": "Das war eine schwierige Entscheidung für uns alle.",
+  "tr": "That was a difficult decision for all of us."
+ },
+ "unterwegs": {
+  "def": "Adverb meaning 'on the way' or 'out and about'.",
+  "ex": "Ich bin gerade unterwegs und rufe später an.",
+  "tr": "I am on the way right now and will call later."
+ },
+ "insel": {
+  "def": "Noun meaning 'island'.",
+  "ex": "Wir verbringen den Urlaub auf einer kleinen Insel.",
+  "tr": "We are spending the vacation on a small island."
+ },
+ "hotel": {
+  "def": "Noun meaning 'hotel', used the same as in English.",
+  "ex": "Das Hotel liegt direkt am Strand.",
+  "tr": "The hotel is right on the beach."
+ },
+ "voller": {
+  "def": "Adjective meaning 'full of'.",
+  "ex": "Der Raum war voller Menschen.",
+  "tr": "The room was full of people."
+ },
+ "monat": {
+  "def": "Noun meaning 'month'.",
+  "ex": "Nächsten Monat fahren wir in den Urlaub.",
+  "tr": "Next month we are going on vacation."
+ },
+ "rufe": {
+  "def": "First person singular of 'rufen', meaning 'I call'.",
+  "ex": "Ich rufe dich heute Abend an.",
+  "tr": "I will call you this evening."
+ },
+ "verdient": {
+  "def": "Past participle of 'verdienen', meaning 'earned' or 'deserved'.",
+  "ex": "Sie hat eine Pause wirklich verdient.",
+  "tr": "She really deserved a break."
+ },
+ "gearbeitet": {
+  "def": "Past participle of 'arbeiten', meaning 'worked'.",
+  "ex": "Ich habe den ganzen Tag hart gearbeitet.",
+  "tr": "I worked hard all day."
+ },
+ "wenigstens": {
+  "def": "Adverb meaning 'at least'.",
+  "ex": "Ruf mich wenigstens einmal pro Woche an.",
+  "tr": "Call me at least once a week."
+ },
+ "wünschte": {
+  "def": "Past tense or subjunctive of 'wünschen', meaning 'wished'.",
+  "ex": "Ich wünschte, ich hätte mehr Zeit.",
+  "tr": "I wish I had more time."
+ },
+ "schöne": {
+  "def": "Inflected form of 'schön', meaning 'beautiful' or 'nice'.",
+  "ex": "Was für eine schöne Aussicht von hier oben!",
+  "tr": "What a beautiful view from up here!"
+ },
+ "seele": {
+  "def": "Noun meaning 'soul'.",
+  "ex": "Musik ist Nahrung für die Seele.",
+  "tr": "Music is nourishment for the soul."
+ },
+ "stand": {
+  "def": "Past tense of 'stehen', meaning 'stood'; also noun meaning 'stand' or 'state'.",
+  "ex": "Er stand allein vor dem großen Gebäude.",
+  "tr": "He stood alone in front of the large building."
+ },
+ "geist": {
+  "def": "Noun meaning 'spirit', 'ghost', or 'mind'.",
+  "ex": "Der Geist der Weihnacht besucht ihn jede Nacht.",
+  "tr": "The ghost of Christmas visits him every night."
+ },
+ "gefahr": {
+  "def": "Noun meaning 'danger' or 'risk'.",
+  "ex": "Die Kinder sind hier in großer Gefahr.",
+  "tr": "The children are in great danger here."
+ },
+ "unmöglich": {
+  "def": "Adjective meaning 'impossible'.",
+  "ex": "Das ist völlig unmöglich in so kurzer Zeit.",
+  "tr": "That is completely impossible in such a short time."
+ },
+ "gelesen": {
+  "def": "Past participle of 'lesen', meaning 'read' (past tense).",
+  "ex": "Hast du die Nachricht schon gelesen?",
+  "tr": "Have you read the message yet?"
+ },
+ "glaub": {
+  "def": "Colloquial shortened form of 'glaube', meaning 'I believe' or 'I think'.",
+  "ex": "Ich glaub, wir haben uns verlaufen.",
+  "tr": "I think we got lost."
+ },
+ "bezahlt": {
+  "def": "Past participle of 'bezahlen', meaning 'paid'.",
+  "ex": "Die Rechnung ist schon bezahlt worden.",
+  "tr": "The bill has already been paid."
+ },
+ "schicksal": {
+  "def": "Noun meaning 'fate' or 'destiny'.",
+  "ex": "Manchmal kann man sein Schicksal nicht ändern.",
+  "tr": "Sometimes you cannot change your fate."
+ },
+ "verstehst": {
+  "def": "Second person singular of 'verstehen', meaning 'you understand'.",
+  "ex": "Verstehst du, was ich damit meine?",
+  "tr": "Do you understand what I mean by that?"
+ },
+ "leider": {
+  "def": "Adverb meaning 'unfortunately'.",
+  "ex": "Leider kann ich morgen nicht kommen.",
+  "tr": "Unfortunately, I can't come tomorrow."
+ },
+ "monaten": {
+  "def": "Dative plural of 'Monat', meaning 'months'.",
+  "ex": "In drei Monaten sind wir fertig mit dem Projekt.",
+  "tr": "In three months we will be finished with the project."
+ },
+ "weile": {
+  "def": "Noun meaning 'while' or 'a while'.",
+  "ex": "Es dauert noch eine Weile bis wir ankommen.",
+  "tr": "It will still be a while until we arrive."
+ },
+ "verheiratet": {
+  "def": "Adjective meaning 'married'.",
+  "ex": "Sie sind seit zehn Jahren glücklich verheiratet.",
+  "tr": "They have been happily married for ten years."
+ },
+ "mussten": {
+  "def": "Past tense of 'müssen', meaning 'had to' (plural).",
+  "ex": "Wir mussten lange auf den Bus warten.",
+  "tr": "We had to wait a long time for the bus."
+ },
+ "agent": {
+  "def": "Noun meaning 'agent', typically a secret agent or intelligence operative.",
+  "ex": "Der Agent hatte einen geheimen Auftrag.",
+  "tr": "The agent had a secret mission."
+ },
+ "rufen": {
+  "def": "Verb meaning 'to call' or 'to shout'.",
+  "ex": "Wir sollten einen Arzt rufen.",
+  "tr": "We should call a doctor."
+ },
+ "jemandem": {
+  "def": "Dative form of 'jemand', meaning 'someone' or 'somebody'.",
+  "ex": "Kannst du jemandem eine Nachricht schicken?",
+  "tr": "Can you send someone a message?"
+ },
+ "beispiel": {
+  "def": "Noun meaning 'example'.",
+  "ex": "Kannst du mir ein Beispiel dafür geben?",
+  "tr": "Can you give me an example of that?"
+ },
+ "kalt": {
+  "def": "Adjective meaning 'cold'.",
+  "ex": "Draußen ist es heute wirklich sehr kalt.",
+  "tr": "It is really very cold outside today."
+ },
+ "sitzt": {
+  "def": "Third person singular of 'sitzen', meaning 'sits' or 'is sitting'.",
+  "ex": "Die Katze sitzt auf dem warmen Sofa.",
+  "tr": "The cat is sitting on the warm sofa."
+ },
+ "anruf": {
+  "def": "Noun meaning 'phone call'.",
+  "ex": "Ich erwarte einen wichtigen Anruf von meinem Chef.",
+  "tr": "I am expecting an important call from my boss."
+ },
+ "sekunde": {
+  "def": "Noun meaning 'second' (unit of time).",
+  "ex": "Warte eine Sekunde, ich bin gleich fertig.",
+  "tr": "Wait a second, I'll be done right away."
+ },
+ "schneller": {
+  "def": "Comparative form of 'schnell', meaning 'faster'.",
+  "ex": "Wir müssen schneller laufen, sonst verpassen wir den Zug.",
+  "tr": "We have to walk faster, or we'll miss the train."
+ },
+ "verdammte": {
+  "def": "Adjective meaning 'damned' or 'cursed', used as a mild expletive.",
+  "ex": "Wo ist der verdammte Schlüssel schon wieder?",
+  "tr": "Where is the damned key again?"
+ },
+ "hole": {
+  "def": "First person singular of 'holen', meaning 'I fetch' or 'I get'.",
+  "ex": "Ich hole uns etwas zu trinken.",
+  "tr": "I'll get us something to drink."
+ },
+ "bauer": {
+  "def": "Noun meaning 'farmer' or 'peasant'.",
+  "ex": "Der Bauer verkauft frisches Gemüse auf dem Markt.",
+  "tr": "The farmer sells fresh vegetables at the market."
+ },
+ "karte": {
+  "def": "Noun meaning 'card', 'ticket', or 'map'.",
+  "ex": "Hast du eine Karte von der Stadt?",
+  "tr": "Do you have a map of the city?"
+ },
+ "aller": {
+  "def": "Genitive/dative form of 'alle', meaning 'of all' or 'all'.",
+  "ex": "Das ist das beste Buch aller Zeiten.",
+  "tr": "That is the best book of all time."
+ },
+ "befehl": {
+  "def": "Noun meaning 'command' or 'order'.",
+  "ex": "Der Soldat befolgte den Befehl ohne zu zögern.",
+  "tr": "The soldier followed the order without hesitation."
+ },
+ "darfst": {
+  "def": "Second person singular of 'dürfen', meaning 'you may' or 'you are allowed to'.",
+  "ex": "Du darfst heute länger aufbleiben.",
+  "tr": "You may stay up longer today."
+ },
+ "bekannt": {
+  "def": "Adjective meaning 'known', 'well-known', or 'famous'.",
+  "ex": "Diese Stadt ist bekannt für ihre schöne Altstadt.",
+  "tr": "This city is known for its beautiful old town."
+ },
+ "opfer": {
+  "def": "Noun meaning 'victim' or 'sacrifice'.",
+  "ex": "Die Opfer des Unfalls wurden ins Krankenhaus gebracht.",
+  "tr": "The victims of the accident were taken to the hospital."
+ },
+ "unglaublich": {
+  "def": "Adjective meaning 'unbelievable' or 'incredible'.",
+  "ex": "Die Aussicht von hier oben ist unglaublich schön.",
+  "tr": "The view from up here is incredibly beautiful."
+ },
+ "steckt": {
+  "def": "Third person singular of 'stecken', meaning 'is stuck' or 'is hidden'.",
+  "ex": "Der Schlüssel steckt noch im Schloss.",
+  "tr": "The key is still in the lock."
+ },
+ "unbedingt": {
+  "def": "Adverb meaning 'absolutely' or 'by all means'.",
+  "ex": "Du musst unbedingt diesen Film sehen.",
+  "tr": "You absolutely must see this film."
+ },
+ "zug": {
+  "def": "Noun meaning 'train'; also 'move' (in a game) or 'pull'.",
+  "ex": "Der nächste Zug kommt in zehn Minuten.",
+  "tr": "The next train arrives in ten minutes."
+ },
+ "perfekt": {
+  "def": "Adjective meaning 'perfect'.",
+  "ex": "Das Wetter ist heute einfach perfekt.",
+  "tr": "The weather is simply perfect today."
+ },
+ "witzig": {
+  "def": "Adjective meaning 'funny' or 'witty'.",
+  "ex": "Der Film war wirklich sehr witzig.",
+  "tr": "The movie was really very funny."
+ },
+ "kamera": {
+  "def": "Noun meaning 'camera'.",
+  "ex": "Ich habe meine Kamera zu Hause vergessen.",
+  "tr": "I forgot my camera at home."
+ },
+ "geht's": {
+  "def": "Contraction of 'geht es', meaning 'how's it going' or 'is it okay'.",
+  "ex": "Wie geht's dir heute?",
+  "tr": "How are you doing today?"
+ },
+ "'ne": {
+  "def": "Colloquial contraction of 'eine', meaning 'a' (feminine article).",
+  "ex": "Hast du 'ne Idee, was wir machen können?",
+  "tr": "Do you have an idea what we can do?"
+ },
+ "sir": {
+  "def": "Title of address meaning 'sir', borrowed from English and used in German when addressing English-speakers or in formal/military contexts.",
+  "ex": "Ja, Sir, der Bericht ist fertig.",
+  "tr": "Yes, sir, the report is ready."
+ },
+ "miss": {
+  "def": "Title meaning 'Miss', used in German as a form of address borrowed from English.",
+  "ex": "Miss Johnson unterrichtet Englisch an unserer Schule.",
+  "tr": "Miss Johnson teaches English at our school."
+ },
+ "her": {
+  "def": "Adverb meaning 'here' (towards the speaker), or 'ago' in time expressions.",
+  "ex": "Komm her und setz dich zu uns.",
+  "tr": "Come here and sit with us."
+ },
+ "ach": {
+  "def": "Interjection expressing surprise, realization, or resignation, meaning 'oh' or 'ah'.",
+  "ex": "Ach, das habe ich ganz vergessen!",
+  "tr": "Oh, I completely forgot about that!"
+ },
+ "hör": {
+  "def": "Imperative form of 'hören' (to hear/listen), meaning 'listen!'.",
+  "ex": "Hör mal, ich muss dir etwas sagen.",
+  "tr": "Listen, I have to tell you something."
+ },
+ "sah": {
+  "def": "Past tense (first/third person singular) of 'sehen', meaning 'saw'.",
+  "ex": "Er sah sie zum ersten Mal im Park.",
+  "tr": "He saw her for the first time in the park."
+ },
+ "weiss": {
+  "def": "Alternate spelling of 'weiß', meaning 'know' (verb) or 'white' (adjective).",
+  "ex": "Ich weiss nicht, was ich tun soll.",
+  "tr": "I don't know what I should do."
+ },
+ "meines": {
+  "def": "Genitive form of 'mein', meaning 'of my' or 'mine'.",
+  "ex": "Das ist die Meinung meines Bruders.",
+  "tr": "That is the opinion of my brother."
+ },
+ "erwartet": {
+  "def": "Past participle or third person present of 'erwarten', meaning 'expected' or 'expects'.",
+  "ex": "Niemand hat das erwartet.",
+  "tr": "Nobody expected that."
+ },
+ "herren": {
+  "def": "Plural of 'Herr', meaning 'gentlemen' or 'lords'.",
+  "ex": "Meine Damen und Herren, willkommen!",
+  "tr": "Ladies and gentlemen, welcome!"
+ },
+ "werd": {
+  "def": "Colloquial contraction of 'werde' (will/become).",
+  "ex": "Ich werd das morgen erledigen.",
+  "tr": "I'll take care of that tomorrow."
+ },
+ "aufs": {
+  "def": "Contraction of 'auf das', meaning 'onto the' or 'for the'.",
+  "ex": "Wir gehen aufs Dach.",
+  "tr": "We are going onto the roof."
+ }
+}
