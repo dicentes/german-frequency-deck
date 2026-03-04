@@ -19,3 +19,6 @@ word_list.json
 
 # Environment
 .env
+
+# Private instructions (contains API key)
+INSTRUCTIONS.md
