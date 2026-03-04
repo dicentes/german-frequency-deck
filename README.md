@@ -43,6 +43,16 @@ python build_deck.py
 
 Audio is generated via ElevenLabs TTS (`eleven_multilingual_v2` model, German language). The build processes ~960 words and takes about 45 minutes due to API rate limits. Expect to use ~40,000 characters of ElevenLabs credit.
 
+### Patching specific cards
+
+To regenerate audio for just a few words (e.g. after merging a PR that fixes definitions), use the patch script instead of a full rebuild:
+
+```bash
+python patch_deck.py gehen machen sprechen
+```
+
+This regenerates audio only for the listed words, then rebuilds the `.apkg` using existing audio for everything else. Fixes 3 words for ~500 characters instead of 40,000.
+
 ## Card structure
 
 - **Front**: Word audio (with 500ms lead-in silence) → Example sentence audio
